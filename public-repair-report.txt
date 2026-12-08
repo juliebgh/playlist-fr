@@ -6,7 +6,23 @@ NO_REPLACEMENT | like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="01 - T
 NO_REPLACEMENT | TVM 3 (1080p)
 NO_REPLACEMENT | CNA (360p) [Not 24/7]
 NO_REPLACEMENT | CNews (1080p)
-NO_REPLACEMENT | Filinfo TV (1080p)
+NO_REPLACEMENT | Euronews
+TEST | Filinfo TV (1080p) | https://d3t1ss6x7vm1uz.cloudfront.net/hls/master.m3u8 | OK | video,854,480
+audio
+
+video,1280,720
+audio
+
+video,640,360
+audio
+
+video,854,480
+audio
+video,1280,720
+audio
+video,640,360
+audio
+APPLIED | Filinfo TV (1080p) | https://d2iqjnqfr8pv3b.cloudfront.net/out/v1/d09d2fc718404cd8bccd3eba2444dd70/index.m3u8 -> https://d3t1ss6x7vm1uz.cloudfront.net/hls/master.m3u8
 NO_REPLACEMENT | like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - INFOS",BFM Alsace (1080p)
 NO_REPLACEMENT | like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - INFOS",BFM DICI Alpes du Sud (1080p)
 NO_REPLACEMENT | like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - INFOS",BFM DICI Haute-Provence (1080p)
@@ -19,12 +35,12 @@ NO_REPLACEMENT | like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - I
 NO_REPLACEMENT | like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - INFOS",BFM Tech & Co (1080p)
 NO_REPLACEMENT | like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - INFOS",BFM Toulon Var (1080p)
 NO_REPLACEMENT | NW Info FR (576p)
+NO_REPLACEMENT | Trailers From Hell
 NO_REPLACEMENT | Crime Beat TV
 NO_REPLACEMENT | Crime Scene TV
 NO_REPLACEMENT | Enquêtes Criminelles
 NO_REPLACEMENT | Love Crime & History
 NO_REPLACEMENT | 100% Docs Crime
-NO_REPLACEMENT | Afroculture TV
 NO_REPLACEMENT | Culture Pub
 NO_REPLACEMENT | Documentary+
 NO_REPLACEMENT | Evasion TV
@@ -32,6 +48,7 @@ NO_REPLACEMENT | Les secrets de nos régions
 NO_REPLACEMENT | NatureTime
 NO_REPLACEMENT | Popular Science
 NO_REPLACEMENT | Stingray Naturescape
+NO_REPLACEMENT | True History
 NO_REPLACEMENT | TV5MONDE Voyage
 NO_REPLACEMENT | WildEarth
 NO_REPLACEMENT | Cap Terre
@@ -44,10 +61,9 @@ NO_REPLACEMENT | TV5Monde Europe (1080p)
 NO_REPLACEMENT | TV5Monde Info (1080p) [Geo-blocked]
 NO_REPLACEMENT | TV5Monde Latin America (720p)
 NO_REPLACEMENT | TV5Monde Pacifique (1080p) [Geo-blocked]
-TEST | TV5Monde Style (1080p) [Geo-blocked] | http://103.190.232.129/stream/tvb/style/master.m3u8?p=967e33767f592e1aaf3d4019f38f380bf784e113b193d89c412d047059d6300d&u=Oleg | FAIL | 
-NO_REPLACEMENT | TV5Monde Style (1080p) [Geo-blocked]
 NO_REPLACEMENT | Ça Chauffe en Cuisine
 NO_REPLACEMENT | Cooking Panda
+NO_REPLACEMENT | NEW KFOOD
 TEST | TV5MONDE Chefs | https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8 | OK | video,1920,1080
 audio
 data
@@ -69,9 +85,10 @@ audio
 data
 data
 sub
-APPLIED | TV5MONDE Chefs | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-68b74890b5b437bf872b6b72/?X-Plex-Token=opWQyZJbWF6M4kfLsE8_ -> https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
+APPLIED | TV5MONDE Chefs | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-68b74890b5b437bf872b6b72/?X-Plex-Token=qVfhdcVBWvs8m7vpPHi2 -> https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
 NO_REPLACEMENT | 123GO!
 NO_REPLACEMENT | 5-Minute Crafts
+NO_REPLACEMENT | CraftsyTV
 NO_REPLACEMENT | Creator Television
 NO_REPLACEMENT | Million Dollar Dream Home
 NO_REPLACEMENT | 100% Cinema
@@ -84,11 +101,9 @@ NO_REPLACEMENT | CINEPRIDE
 NO_REPLACEMENT | Death Valley Days
 NO_REPLACEMENT | Dick Van Dyke
 NO_REPLACEMENT | FilmRise Série Populaire
-NO_REPLACEMENT | Grjngo - Western Movies
-NO_REPLACEMENT | Hot Ones
 NO_REPLACEMENT | like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="09 - CINEMA",Cine+ Classic
 NO_REPLACEMENT | like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="09 - CINEMA",Cine+ Frisson (1080p)
-NO_REPLACEMENT | Movie Music by Stingray
+NO_REPLACEMENT | Maverick Black Cinema
 NO_REPLACEMENT | Moviesphere
 NO_REPLACEMENT | MOVIESPHERE
 NO_REPLACEMENT | MyTime Movie Network
@@ -127,7 +142,6 @@ APPLIED | Sony One HITS Comédie | https://jmp2.uk/stvp-FR300009JQ -> https://7a
 NO_REPLACEMENT | Sony One | Séries Comédie
 NO_REPLACEMENT | Sony One | Séries Thriller
 NO_REPLACEMENT | Surf Cinema
-NO_REPLACEMENT | The Wiggles
 NO_REPLACEMENT | Top Action
 NO_REPLACEMENT | Zylo Ciné Western (1080p)
 NO_REPLACEMENT | like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="09 - CINEMA & SERIES",Syfy
@@ -142,6 +156,7 @@ NO_REPLACEMENT | Génération Sitcoms TV
 NO_REPLACEMENT | Serie Max
 NO_REPLACEMENT | Soap
 NO_REPLACEMENT | Zylo Fréquence Novelas (1080p)
+NO_REPLACEMENT | Animation+
 NO_REPLACEMENT | Boss Brothers TV (1080p)
 TEST | Caillou | https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8 | FAIL | 
 NO_REPLACEMENT | Caillou
@@ -149,12 +164,16 @@ NO_REPLACEMENT | Disney Jr. (1080p)
 NO_REPLACEMENT | Le Meilleur des Jeux TV
 NO_REPLACEMENT | SenJeunes TV (480p) [Not 24/7]
 NO_REPLACEMENT | TG Junior
+NO_REPLACEMENT | Champion TV
 NO_REPLACEMENT | Equidia (1080p)
 NO_REPLACEMENT | Foot+
+NO_REPLACEMENT | FTF Sports
 NO_REPLACEMENT | GFN Football TV
 NO_REPLACEMENT | like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="12 - SPORT",RMC Sport 1
 NO_REPLACEMENT | like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="12 - SPORT",Canal+ Sport 360
+NO_REPLACEMENT | Poker Night TV
 NO_REPLACEMENT | PokerGO
+NO_REPLACEMENT | Racing America
 NO_REPLACEMENT | SportsGrid
 NO_REPLACEMENT | The World Poker Tour
 NO_REPLACEMENT | The World Poker Tour
@@ -184,6 +203,7 @@ NO_REPLACEMENT | Radio Contact (1080p)
 NO_REPLACEMENT | Radio Télé Amen FM (360p) [Not 24/7]
 NO_REPLACEMENT | Radio Tele Ginen
 NO_REPLACEMENT | Radio Télé Kajou (480p) [Not 24/7]
+NO_REPLACEMENT | Radio Tele Planet Compas (720p) [Not 24/7]
 NO_REPLACEMENT | Radio Tele Puissance
 NO_REPLACEMENT | Radio Télé Wisdom (360p) [Not 24/7]
 NO_REPLACEMENT | Radio Télévision Shilo (720p) [Not 24/7]
@@ -217,27 +237,31 @@ audio
 video,1280,720
 audio
 video,192
-APPLIED | FashionTV | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6490c01f3b3ce9e1aaad95be/?X-Plex-Token=opWQyZJbWF6M4kfLsE8_ -> http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
+APPLIED | FashionTV | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6490c01f3b3ce9e1aaad95be/?X-Plex-Token=qVfhdcVBWvs8m7vpPHi2 -> http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 NO_REPLACEMENT | Guide Love TV (720p)
 NO_REPLACEMENT | Luxe TV (1080p)
 NO_REPLACEMENT | Dynamic Gospel TV (480p) [Not 24/7]
 NO_REPLACEMENT | Ecclesia TV
 TEST | KTO (504p) | https://live-kto.akamaized.net/hls/live/2033284/KTO/master.m3u8 | FAIL | 
 NO_REPLACEMENT | KTO (504p)
-NO_REPLACEMENT | Maná Église Online (1080p) [Not 24/7]
 NO_REPLACEMENT | Miracle TV+ (720p)
 NO_REPLACEMENT | MTA1 World (720p)
 NO_REPLACEMENT | MTA2 Europe (720p)
 NO_REPLACEMENT | Trace Gospel Africa Franco (1080p)
 NO_REPLACEMENT | Trace Gospel Southern Africa (1080p)
+NO_REPLACEMENT | 21 Jump Street
+NO_REPLACEMENT | ACL Cornhole TV
 NO_REPLACEMENT | AddictaTV
+NO_REPLACEMENT | AfroLandTV
 NO_REPLACEMENT | Alerte à Malibu TV
 NO_REPLACEMENT | Alternative
 NO_REPLACEMENT | Baby Einstein
+NO_REPLACEMENT | Bassmaster
 NO_REPLACEMENT | Billiard TV
 NO_REPLACEMENT | Bizaar
 NO_REPLACEMENT | Blacklist
 NO_REPLACEMENT | Bondi Rescue
+NO_REPLACEMENT | BOOT
 NO_REPLACEMENT | Bowling TV
 NO_REPLACEMENT | Brat TV
 NO_REPLACEMENT | C4 en Alerta
@@ -257,16 +281,19 @@ NO_REPLACEMENT | Echos du Monde
 NO_REPLACEMENT | Eddie's Wonderland
 NO_REPLACEMENT | El Conflicto TV
 NO_REPLACEMENT | Éxitos del Momento
+NO_REPLACEMENT | Farscape
 NO_REPLACEMENT | Fight Network
 NO_REPLACEMENT | Flashback 70s
 NO_REPLACEMENT | FUEL TV
 NO_REPLACEMENT | Galxy TV
 NO_REPLACEMENT | Glewed TV
+NO_REPLACEMENT | GLORY Kickboxing
 NO_REPLACEMENT | GrowthDay Network
 NO_REPLACEMENT | GUSTOTV
 NO_REPLACEMENT | H2O & Friends
 NO_REPLACEMENT | Hard Knocks
 NO_REPLACEMENT | Hit List
+NO_REPLACEMENT | Hunter
 NO_REPLACEMENT | Ice Pilots NWT
 NO_REPLACEMENT | Ideas En 5 Minutos
 NO_REPLACEMENT | ITV Deportes
@@ -275,6 +302,7 @@ NO_REPLACEMENT | JDS.TV
 NO_REPLACEMENT | Johnny Carson TV
 NO_REPLACEMENT | Journy
 NO_REPLACEMENT | Judge Nosey
+NO_REPLACEMENT | Just For Laughs Gags
 NO_REPLACEMENT | Kidoodle TV
 NO_REPLACEMENT | Legacy
 NO_REPLACEMENT | Léman Bleu (1080p)
@@ -282,21 +310,24 @@ NO_REPLACEMENT | Les filles d’à côtés TV
 NO_REPLACEMENT | Life Down Under
 NO_REPLACEMENT | Lone Star
 NO_REPLACEMENT | Lucha Plus
+NO_REPLACEMENT | Made In Hollywood
 NO_REPLACEMENT | Monster Jam
 NO_REPLACEMENT | More U
 NO_REPLACEMENT | MOTUS La Chaine
 NO_REPLACEMENT | Newsmax2
 NO_REPLACEMENT | NewsWorld
+NO_REPLACEMENT | NHRA TV
 NO_REPLACEMENT | Nolly Africa HD
 NO_REPLACEMENT | Nosey
 NO_REPLACEMENT | Nosey Escándalos
-NO_REPLACEMENT | Nothin' But 90s
-NO_REPLACEMENT | Novelisima
+NO_REPLACEMENT | Operation Repo
 NO_REPLACEMENT | Pac-12 Insider
+NO_REPLACEMENT | PeliMex
 NO_REPLACEMENT | PickleTV
 NO_REPLACEMENT | Pitufo TV
 NO_REPLACEMENT | PLL Network
 NO_REPLACEMENT | Powernation
+NO_REPLACEMENT | PursuitUP
 NO_REPLACEMENT | Qwest TV
 NO_REPLACEMENT | RACER International
 NO_REPLACEMENT | RCM
@@ -306,14 +337,27 @@ NO_REPLACEMENT | RTS 3 (720p)
 NO_REPLACEMENT | RTS Info (1080p)
 NO_REPLACEMENT | Shemaroo Bollywood
 NO_REPLACEMENT | SKWAD
+NO_REPLACEMENT | Smooth Jazz
 NO_REPLACEMENT | Smurf TV
+NO_REPLACEMENT | Sonic TV
+NO_REPLACEMENT | SPEEDVISION
+NO_REPLACEMENT | Startalk TV
+NO_REPLACEMENT | Stingray Classica Stream
+NO_REPLACEMENT | Stingray Greatest Hits
 NO_REPLACEMENT | Stingray Holidayscapes
 NO_REPLACEMENT | Stingray Hot Country
 NO_REPLACEMENT | Stingray Karaoke
 NO_REPLACEMENT | Stingray Soul Storm
+NO_REPLACEMENT | Strongman Champions
+NO_REPLACEMENT | The Bob Ross Channel
+NO_REPLACEMENT | The Bold and the Beautiful
 NO_REPLACEMENT | The Carol Burnett Show
 NO_REPLACEMENT | The Design Network
+NO_REPLACEMENT | The Ed Sullivan Show
+NO_REPLACEMENT | The Emeril Lagasse Channel
+NO_REPLACEMENT | The Martha Stewart Channel
 NO_REPLACEMENT | The Pet Collective
+NO_REPLACEMENT | The Prof G Channel
 NO_REPLACEMENT | The Spa
 NO_REPLACEMENT | TNA Wrestling Channel
 NO_REPLACEMENT | Today's K-Pop
@@ -331,7 +375,10 @@ NO_REPLACEMENT | Wasabi
 NO_REPLACEMENT | Watch it Kid
 NO_REPLACEMENT | Watch it SCREAM
 NO_REPLACEMENT | Waypoint TV
+NO_REPLACEMENT | WeatherSpy
+NO_REPLACEMENT | Wired2Fish
 NO_REPLACEMENT | World Billiards TV
+NO_REPLACEMENT | World Surf League 24/7
 NO_REPLACEMENT | XFC TV
 NO_REPLACEMENT | Y2K
 NO_REPLACEMENT | Ya Que La Vérité La Chaine
@@ -372,6 +419,7 @@ NO_REPLACEMENT | TVCARiB (720p) [Not 24/7]
 NO_REPLACEMENT | ViàATV (1080p) [Geo-blocked]
 NO_REPLACEMENT | A2i Naija (720p) [Not 24/7]
 NO_REPLACEMENT | ADO TV (720p)
+NO_REPLACEMENT | Afrik Info TV
 NO_REPLACEMENT | Afrique Media (720p)
 NO_REPLACEMENT | Afrique54 TV (720p)
 NO_REPLACEMENT | Afro Magic Channel
@@ -407,8 +455,6 @@ NO_REPLACEMENT | Les Marseillais
 NO_REPLACEMENT | Turbo (720p)
 NO_REPLACEMENT | Zone Interdite
 NO_REPLACEMENT | 100% Kidz
-NO_REPLACEMENT | ADN
-NO_REPLACEMENT | Au coeur du danger
 NO_REPLACEMENT | Dhar Mann TV
 NO_REPLACEMENT | Émotion
 NO_REPLACEMENT | Familles en Scène
@@ -427,7 +473,7 @@ NO_REPLACEMENT | Top Barça
 NO_REPLACEMENT | Trailers
 NO_REPLACEMENT | Antenne A
 NO_REPLACEMENT | Canal 3
-NO_REPLACEMENT | Esaie 45 Tele
+NO_REPLACEMENT | Chandel TV (720p)
 NO_REPLACEMENT | Natural TV (720p) [Not 24/7]
 NO_REPLACEMENT | NW Economie (576p)
 NO_REPLACEMENT | NW Magazine (576p)
@@ -455,6 +501,7 @@ NO_REPLACEMENT | Chabiba TV (360p) [Not 24/7]
 NO_REPLACEMENT | Dega TV (720p) [Not 24/7]
 NO_REPLACEMENT | GTV (540p)
 NO_REPLACEMENT | HC2 TV
+NO_REPLACEMENT | Laura Dave Media TV (720p)
 NO_REPLACEMENT | LBFD RTV (1080p)
 NO_REPLACEMENT | Mikuba TV (480p) [Not 24/7]
 NO_REPLACEMENT | NETALKOLE TV (720p) [Not 24/7]
