@@ -6,6 +6,7 @@ TIMEOUT | 01 - TNT & GENERALISTES | like Gecko) Chrome/149.0.0.0 Safari/537.36" 
 FAIL | 01 - TNT & GENERALISTES | TVM 3 (1080p)
 403 | 02 - INFOS | CNA (360p) [Not 24/7]
 TIMEOUT | 02 - INFOS | CNews (1080p)
+403 | 02 - INFOS | Euronews
 404 | 02 - INFOS | Filinfo TV (1080p)
 403 | 02 - INFOS | like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - INFOS",BFM Alsace (1080p)
 403 | 02 - INFOS | like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - INFOS",BFM DICI Alpes du Sud (1080p)
@@ -19,24 +20,25 @@ TIMEOUT | 02 - INFOS | CNews (1080p)
 403 | 02 - INFOS | like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - INFOS",BFM Tech & Co (1080p)
 403 | 02 - INFOS | like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - INFOS",BFM Toulon Var (1080p)
 403 | 02 - INFOS | NW Info FR (576p)
-404 | 03 - CRIME & ENQUETES | Crime Beat TV
-404 | 03 - CRIME & ENQUETES | Crime Scene TV
+403 | 02 - INFOS | Trailers From Hell
+403 | 03 - CRIME & ENQUETES | Crime Beat TV
+403 | 03 - CRIME & ENQUETES | Crime Scene TV
 404 | 03 - CRIME & ENQUETES | Enquêtes Criminelles
 FAIL | 03 - CRIME & ENQUETES | Love Crime & History
 FAIL | 04 - REPORTAGES & DOCS | 100% Docs Crime
-404 | 04 - REPORTAGES & DOCS | Afroculture TV
 404 | 04 - REPORTAGES & DOCS | Culture Pub
-404 | 04 - REPORTAGES & DOCS | Documentary+
-FAIL | 04 - REPORTAGES & DOCS | Evasion TV
+403 | 04 - REPORTAGES & DOCS | Documentary+
+TIMEOUT | 04 - REPORTAGES & DOCS | Evasion TV
 FAIL | 04 - REPORTAGES & DOCS | Les secrets de nos régions
 FAIL | 04 - REPORTAGES & DOCS | NatureTime
-FAIL | 04 - REPORTAGES & DOCS | Popular Science
-404 | 04 - REPORTAGES & DOCS | Stingray Naturescape
-404 | 04 - REPORTAGES & DOCS | TV5MONDE Voyage
-FAIL | 04 - REPORTAGES & DOCS | WildEarth
+403 | 04 - REPORTAGES & DOCS | Popular Science
+403 | 04 - REPORTAGES & DOCS | Stingray Naturescape
+403 | 04 - REPORTAGES & DOCS | True History
+403 | 04 - REPORTAGES & DOCS | TV5MONDE Voyage
+403 | 04 - REPORTAGES & DOCS | WildEarth
 FAIL | 05 - ANIMAUX & NATURE | Cap Terre
 403 | 05 - ANIMAUX & NATURE | Ici Radio-Canada Télé Terre-Neuve-et-Labrador (CBAFT-DT) [Geo-blocked]
-404 | 05 - ANIMAUX & NATURE | Nature Time
+403 | 05 - ANIMAUX & NATURE | Nature Time
 403 | 05 - ANIMAUX & NATURE | Trace Urban Caribbean and Indian Ocean (1080p)
 404 | 06 - VOYAGE & DECOUVERTE | Le Monde en 24h
 403 | 06 - VOYAGE & DECOUVERTE | TiVi5 Monde [Geo-blocked]
@@ -45,38 +47,40 @@ TIMEOUT | 06 - VOYAGE & DECOUVERTE | TV5Monde Europe (1080p)
 FAIL | 06 - VOYAGE & DECOUVERTE | TV5Monde Info (1080p) [Geo-blocked]
 TIMEOUT | 06 - VOYAGE & DECOUVERTE | TV5Monde Latin America (720p)
 403 | 06 - VOYAGE & DECOUVERTE | TV5Monde Pacifique (1080p) [Geo-blocked]
-TIMEOUT | 06 - VOYAGE & DECOUVERTE | TV5Monde Style (1080p) [Geo-blocked]
 FAIL | 07 - CUISINE | Ça Chauffe en Cuisine
-404 | 07 - CUISINE | Cooking Panda
-404 | 07 - CUISINE | TV5MONDE Chefs
-FAIL | 08 - MAISON BRICOLAGE DECO | 123GO!
-FAIL | 08 - MAISON BRICOLAGE DECO | 5-Minute Crafts
-FAIL | 08 - MAISON BRICOLAGE DECO | Creator Television
-FAIL | 08 - MAISON BRICOLAGE DECO | Million Dollar Dream Home
+403 | 07 - CUISINE | Cooking Panda
+403 | 07 - CUISINE | NEW KFOOD
+403 | 07 - CUISINE | TV5MONDE Chefs
+403 | 08 - MAISON BRICOLAGE DECO | 123GO!
+403 | 08 - MAISON BRICOLAGE DECO | 5-Minute Crafts
+403 | 08 - MAISON BRICOLAGE DECO | CraftsyTV
+403 | 08 - MAISON BRICOLAGE DECO | Creator Television
+403 | 08 - MAISON BRICOLAGE DECO | Million Dollar Dream Home
 FAIL | 09 - CINEMA | 100% Cinema
 FAIL | 09 - CINEMA | 100% Comedy
-FAIL | 09 - CINEMA | Action Hollywood Movies
+403 | 09 - CINEMA | Action Hollywood Movies
 404 | 09 - CINEMA | Action Totale
 TIMEOUT | 09 - CINEMA | Canal+ Cinemas (720p)
 403 | 09 - CINEMA | Cine+ Emotion (720p)
-404 | 09 - CINEMA | CINEPRIDE
-FAIL | 09 - CINEMA | Death Valley Days
-FAIL | 09 - CINEMA | Dick Van Dyke
-404 | 09 - CINEMA | FilmRise Série Populaire
-FAIL | 09 - CINEMA | Grjngo - Western Movies
-FAIL | 09 - CINEMA | Hot Ones
+403 | 09 - CINEMA | CINEPRIDE
+403 | 09 - CINEMA | Death Valley Days
+403 | 09 - CINEMA | Dick Van Dyke
+403 | 09 - CINEMA | FilmRise Série Populaire
+403 | 09 - CINEMA | Grjngo - Western Movies
+403 | 09 - CINEMA | Hot Ones
 TIMEOUT | 09 - CINEMA | like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="09 - CINEMA",Cine+ Classic
 TIMEOUT | 09 - CINEMA | like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="09 - CINEMA",Cine+ Frisson (1080p)
-FAIL | 09 - CINEMA | Movie Music by Stingray
+403 | 09 - CINEMA | Maverick Black Cinema
+403 | 09 - CINEMA | Movie Music by Stingray
 403 | 09 - CINEMA | Moviesphere
-404 | 09 - CINEMA | MOVIESPHERE
+403 | 09 - CINEMA | MOVIESPHERE
 FAIL | 09 - CINEMA | MyTime Movie Network
 FAIL | 09 - CINEMA | Sony One Action HITS
 FAIL | 09 - CINEMA | Sony One HITS Comédie
-404 | 09 - CINEMA | Sony One | Séries Comédie
-404 | 09 - CINEMA | Sony One | Séries Thriller
-404 | 09 - CINEMA | Surf Cinema
-FAIL | 09 - CINEMA | The Wiggles
+403 | 09 - CINEMA | Sony One | Séries Comédie
+403 | 09 - CINEMA | Sony One | Séries Thriller
+403 | 09 - CINEMA | Surf Cinema
+403 | 09 - CINEMA | The Wiggles
 FAIL | 09 - CINEMA | Top Action
 FAIL | 09 - CINEMA | Zylo Ciné Western (1080p)
 TIMEOUT | 09 - CINEMA & SERIES | like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="09 - CINEMA & SERIES",Syfy
@@ -85,29 +89,33 @@ TIMEOUT | 09 - CINEMA & SERIES | like Gecko) Chrome/149.0.0.0 Safari/537.3" grou
 404 | 09 - CINEMA & SERIES | SciFi (720p)
 FAIL | 09 - CINEMA & SERIES | Zylo Emotion' L (1080p)
 FAIL | 09 - CINEMA & SERIES | Zylo ScreamIN (1080p)
-FAIL | 10 - SERIES | Asian Drama
+403 | 10 - SERIES | Asian Drama
 FAIL | 10 - SERIES | Banijay Mr Bean Animé (1080p)
-404 | 10 - SERIES | Génération Sitcoms TV
+403 | 10 - SERIES | Génération Sitcoms TV
 404 | 10 - SERIES | Serie Max
-404 | 10 - SERIES | Soap
+403 | 10 - SERIES | Soap
 FAIL | 10 - SERIES | Zylo Fréquence Novelas (1080p)
+403 | 11 - EMISSIONS & DIVERTISSEMENT | Animation+
 TIMEOUT | 11 - EMISSIONS & DIVERTISSEMENT | Boss Brothers TV (1080p)
 FAIL | 11 - EMISSIONS & DIVERTISSEMENT | Caillou
 TIMEOUT | 11 - EMISSIONS & DIVERTISSEMENT | Disney Jr. (1080p)
 FAIL | 11 - EMISSIONS & DIVERTISSEMENT | Le Meilleur des Jeux TV
 404 | 11 - EMISSIONS & DIVERTISSEMENT | SenJeunes TV (480p) [Not 24/7]
-404 | 11 - EMISSIONS & DIVERTISSEMENT | TG Junior
+403 | 11 - EMISSIONS & DIVERTISSEMENT | TG Junior
+FAIL | 12 - SPORT | Champion TV
 TIMEOUT | 12 - SPORT | Equidia (1080p)
 403 | 12 - SPORT | Foot+
-FAIL | 12 - SPORT | FTF Sports
-404 | 12 - SPORT | GFN Football TV
+403 | 12 - SPORT | FTF Sports
+403 | 12 - SPORT | GFN Football TV
 403 | 12 - SPORT | like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="12 - SPORT",RMC Sport 1
 404 | 12 - SPORT | like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="12 - SPORT",Canal+ Sport 360
-FAIL | 12 - SPORT | PokerGO
-FAIL | 12 - SPORT | SportsGrid
-FAIL | 12 - SPORT | The World Poker Tour
-FAIL | 12 - SPORT | The World Poker Tour
-FAIL | 12 - SPORT | Women's Sports Network
+403 | 12 - SPORT | Poker Night TV
+403 | 12 - SPORT | PokerGO
+403 | 12 - SPORT | Racing America
+403 | 12 - SPORT | SportsGrid
+403 | 12 - SPORT | The World Poker Tour
+403 | 12 - SPORT | The World Poker Tour
+403 | 12 - SPORT | Women's Sports Network
 TIMEOUT | 14 - MUSIQUE | Congo Planet Télévision (1080p) [Not 24/7]
 403 | 14 - MUSIQUE | Couleur 3 (720p)
 403 | 14 - MUSIQUE | Ici Radio-Canada Télé Colombie-Britannique/Yukon (CBUFT-DT) [Geo-blocked]
@@ -127,11 +135,12 @@ TIMEOUT | 14 - MUSIQUE | Littoral FM (720p)
 TIMEOUT | 14 - MUSIQUE | MCM Top (1080p)
 FAIL | 14 - MUSIQUE | Museum TV [Geo-blocked]
 FAIL | 14 - MUSIQUE | NRJ Hits
-404 | 14 - MUSIQUE | Qello Concerts
+403 | 14 - MUSIQUE | Qello Concerts
 FAIL | 14 - MUSIQUE | Radio Contact (1080p)
 TIMEOUT | 14 - MUSIQUE | Radio Télé Amen FM (360p) [Not 24/7]
 404 | 14 - MUSIQUE | Radio Tele Ginen
 404 | 14 - MUSIQUE | Radio Télé Kajou (480p) [Not 24/7]
+404 | 14 - MUSIQUE | Radio Tele Planet Compas (720p) [Not 24/7]
 403 | 14 - MUSIQUE | Radio Tele Puissance
 404 | 14 - MUSIQUE | Radio Télé Wisdom (360p) [Not 24/7]
 FAIL | 14 - MUSIQUE | Radio Télévision Shilo (720p) [Not 24/7]
@@ -140,134 +149,159 @@ FAIL | 14 - MUSIQUE | RFM TV [Not 24/7]
 403 | 14 - MUSIQUE | Trace Urban France (1080p)
 403 | 14 - MUSIQUE | Trace Urban Southern Africa (1080p)
 404 | 15 - CULTURE | TeleMusik Senegal (720p)
-FAIL | 16 - LIFESTYLE & BIEN-ETRE | FashionTV
+403 | 16 - LIFESTYLE & BIEN-ETRE | FashionTV
 404 | 16 - LIFESTYLE & BIEN-ETRE | Guide Love TV (720p)
 TIMEOUT | 16 - LIFESTYLE & BIEN-ETRE | Luxe TV (1080p)
 FAIL | 17 - SPIRITUALITE | Dynamic Gospel TV (480p) [Not 24/7]
 404 | 17 - SPIRITUALITE | Ecclesia TV
 403 | 17 - SPIRITUALITE | KTO (504p)
-TIMEOUT | 17 - SPIRITUALITE | Maná Église Online (1080p) [Not 24/7]
 403 | 17 - SPIRITUALITE | Miracle TV+ (720p)
 TIMEOUT | 17 - SPIRITUALITE | MTA1 World (720p)
 FAIL | 17 - SPIRITUALITE | MTA2 Europe (720p)
 403 | 17 - SPIRITUALITE | Trace Gospel Africa Franco (1080p)
 403 | 17 - SPIRITUALITE | Trace Gospel Southern Africa (1080p)
-FAIL | 20 - SUISSE FR | ACL Cornhole TV
-FAIL | 20 - SUISSE FR | AddictaTV
-404 | 20 - SUISSE FR | Alerte à Malibu TV
-FAIL | 20 - SUISSE FR | Alternative
-FAIL | 20 - SUISSE FR | Baby Einstein
-FAIL | 20 - SUISSE FR | Billiard TV
-FAIL | 20 - SUISSE FR | Bizaar
-404 | 20 - SUISSE FR | Blacklist
-FAIL | 20 - SUISSE FR | Bondi Rescue
-FAIL | 20 - SUISSE FR | Bowling TV
-FAIL | 20 - SUISSE FR | Brat TV
-FAIL | 20 - SUISSE FR | C4 en Alerta
-FAIL | 20 - SUISSE FR | Camp Spoopy
+403 | 20 - SUISSE FR | 21 Jump Street
+403 | 20 - SUISSE FR | ACL Cornhole TV
+403 | 20 - SUISSE FR | AddictaTV
+403 | 20 - SUISSE FR | AfroLandTV
+403 | 20 - SUISSE FR | Alerte à Malibu TV
+403 | 20 - SUISSE FR | Alternative
+403 | 20 - SUISSE FR | Baby Einstein
+403 | 20 - SUISSE FR | Bassmaster
+403 | 20 - SUISSE FR | Billiard TV
+403 | 20 - SUISSE FR | Bizaar
+403 | 20 - SUISSE FR | Blacklist
+403 | 20 - SUISSE FR | Bondi Rescue
+403 | 20 - SUISSE FR | BOOT
+403 | 20 - SUISSE FR | Bowling TV
+403 | 20 - SUISSE FR | Brat TV
+403 | 20 - SUISSE FR | C4 en Alerta
+403 | 20 - SUISSE FR | Camp Spoopy
 403 | 20 - SUISSE FR | Canal 9 en Français (1080p)
-FAIL | 20 - SUISSE FR | CBC News
-FAIL | 20 - SUISSE FR | Cesar's Pack Leader TV
-FAIL | 20 - SUISSE FR | Classic Rock
-FAIL | 20 - SUISSE FR | CombaTV
-404 | 20 - SUISSE FR | COPS
-404 | 20 - SUISSE FR | Cosmic Frontiers
-FAIL | 20 - SUISSE FR | Dr. Phil
+403 | 20 - SUISSE FR | CBC News
+403 | 20 - SUISSE FR | Cesar's Pack Leader TV
+403 | 20 - SUISSE FR | Classic Rock
+403 | 20 - SUISSE FR | CombaTV
+403 | 20 - SUISSE FR | COPS
+403 | 20 - SUISSE FR | Cosmic Frontiers
+403 | 20 - SUISSE FR | Dr. Phil
 FAIL | 20 - SUISSE FR | Drive TV
-404 | 20 - SUISSE FR | Dude Perfect
-FAIL | 20 - SUISSE FR | Easy Listening
-404 | 20 - SUISSE FR | Echos du Monde
-404 | 20 - SUISSE FR | Eddie's Wonderland
-404 | 20 - SUISSE FR | El Conflicto TV
-FAIL | 20 - SUISSE FR | Éxitos del Momento
-404 | 20 - SUISSE FR | Fight Network
-FAIL | 20 - SUISSE FR | Flashback 70s
-404 | 20 - SUISSE FR | FUEL TV
-404 | 20 - SUISSE FR | Galxy TV
-FAIL | 20 - SUISSE FR | Glewed TV
-404 | 20 - SUISSE FR | GrowthDay Network
-FAIL | 20 - SUISSE FR | GUSTOTV
+403 | 20 - SUISSE FR | Dude Perfect
+403 | 20 - SUISSE FR | Easy Listening
+403 | 20 - SUISSE FR | Echos du Monde
+403 | 20 - SUISSE FR | Eddie's Wonderland
+403 | 20 - SUISSE FR | El Conflicto TV
+403 | 20 - SUISSE FR | Éxitos del Momento
+403 | 20 - SUISSE FR | Farscape
+403 | 20 - SUISSE FR | Fight Network
+403 | 20 - SUISSE FR | Flashback 70s
+403 | 20 - SUISSE FR | FUEL TV
+403 | 20 - SUISSE FR | Galxy TV
+403 | 20 - SUISSE FR | Glewed TV
+403 | 20 - SUISSE FR | GLORY Kickboxing
+403 | 20 - SUISSE FR | GrowthDay Network
+403 | 20 - SUISSE FR | GUSTOTV
 FAIL | 20 - SUISSE FR | H2O & Friends
-FAIL | 20 - SUISSE FR | Hard Knocks
-FAIL | 20 - SUISSE FR | Hit List
-FAIL | 20 - SUISSE FR | Ice Pilots NWT
-FAIL | 20 - SUISSE FR | Ideas En 5 Minutos
+403 | 20 - SUISSE FR | Hard Knocks
+403 | 20 - SUISSE FR | Hit List
+403 | 20 - SUISSE FR | Hunter
+403 | 20 - SUISSE FR | Ice Pilots NWT
+403 | 20 - SUISSE FR | Ideas En 5 Minutos
 FAIL | 20 - SUISSE FR | INTER 24/7
-FAIL | 20 - SUISSE FR | ITV Deportes
-404 | 20 - SUISSE FR | JAIL
-404 | 20 - SUISSE FR | JDS.TV
-FAIL | 20 - SUISSE FR | Johnny Carson TV
-404 | 20 - SUISSE FR | Journy
-FAIL | 20 - SUISSE FR | Judge Nosey
-404 | 20 - SUISSE FR | Kidoodle TV
-FAIL | 20 - SUISSE FR | Legacy
+403 | 20 - SUISSE FR | ITV Deportes
+403 | 20 - SUISSE FR | JAIL
+403 | 20 - SUISSE FR | JDS.TV
+403 | 20 - SUISSE FR | Johnny Carson TV
+403 | 20 - SUISSE FR | Journy
+403 | 20 - SUISSE FR | Judge Nosey
+403 | 20 - SUISSE FR | Just For Laughs Gags
+403 | 20 - SUISSE FR | Kidoodle TV
+403 | 20 - SUISSE FR | Legacy
 403 | 20 - SUISSE FR | Léman Bleu (1080p)
-404 | 20 - SUISSE FR | Les filles d’à côtés TV
-404 | 20 - SUISSE FR | Life Down Under
-FAIL | 20 - SUISSE FR | Lone Star
-FAIL | 20 - SUISSE FR | Lucha Plus
+403 | 20 - SUISSE FR | Les filles d’à côtés TV
+403 | 20 - SUISSE FR | Life Down Under
+403 | 20 - SUISSE FR | Lone Star
+403 | 20 - SUISSE FR | Lucha Plus
+403 | 20 - SUISSE FR | Made In Hollywood
 403 | 20 - SUISSE FR | Metal.Rocks
-FAIL | 20 - SUISSE FR | Monster Jam
-FAIL | 20 - SUISSE FR | More U
-404 | 20 - SUISSE FR | MOTUS La Chaine
-404 | 20 - SUISSE FR | Newsmax2
-404 | 20 - SUISSE FR | NewsWorld
-FAIL | 20 - SUISSE FR | Nolly Africa HD
-FAIL | 20 - SUISSE FR | Nosey
-FAIL | 20 - SUISSE FR | Nosey Escándalos
-FAIL | 20 - SUISSE FR | Nothin' But 90s
-FAIL | 20 - SUISSE FR | Novelisima
-FAIL | 20 - SUISSE FR | Pac-12 Insider
-FAIL | 20 - SUISSE FR | People are Awesome
-FAIL | 20 - SUISSE FR | PFL MMA
-404 | 20 - SUISSE FR | PickleTV
-404 | 20 - SUISSE FR | Pitufo TV
-404 | 20 - SUISSE FR | PLL Network
-FAIL | 20 - SUISSE FR | Pop Adult
-FAIL | 20 - SUISSE FR | Powernation
-FAIL | 20 - SUISSE FR | Qwest TV
-404 | 20 - SUISSE FR | RACER International
-FAIL | 20 - SUISSE FR | RCM
-FAIL | 20 - SUISSE FR | Remember the ‘80s
-404 | 20 - SUISSE FR | Revry
-FAIL | 20 - SUISSE FR | Robot Wars by Mech+
+403 | 20 - SUISSE FR | Monster Jam
+403 | 20 - SUISSE FR | More U
+403 | 20 - SUISSE FR | MOTUS La Chaine
+403 | 20 - SUISSE FR | Newsmax2
+403 | 20 - SUISSE FR | NewsWorld
+403 | 20 - SUISSE FR | NHRA TV
+403 | 20 - SUISSE FR | Nolly Africa HD
+403 | 20 - SUISSE FR | Nosey
+403 | 20 - SUISSE FR | Nosey Escándalos
+403 | 20 - SUISSE FR | Nothin' But 90s
+403 | 20 - SUISSE FR | Novelisima
+TIMEOUT | 20 - SUISSE FR | Operation Repo
+403 | 20 - SUISSE FR | Pac-12 Insider
+403 | 20 - SUISSE FR | PeliMex
+403 | 20 - SUISSE FR | People are Awesome
+403 | 20 - SUISSE FR | PFL MMA
+403 | 20 - SUISSE FR | PickleTV
+403 | 20 - SUISSE FR | Pitufo TV
+403 | 20 - SUISSE FR | PLL Network
+403 | 20 - SUISSE FR | Pop Adult
+403 | 20 - SUISSE FR | Powernation
+403 | 20 - SUISSE FR | PursuitUP
+403 | 20 - SUISSE FR | Qwest TV
+403 | 20 - SUISSE FR | RACER International
+403 | 20 - SUISSE FR | RCM
+403 | 20 - SUISSE FR | Remember the ‘80s
+403 | 20 - SUISSE FR | Revry
+403 | 20 - SUISSE FR | Robot Wars by Mech+
 403 | 20 - SUISSE FR | RTS 3 (720p)
 403 | 20 - SUISSE FR | RTS Info (1080p)
-FAIL | 20 - SUISSE FR | Shemaroo Bollywood
-404 | 20 - SUISSE FR | SKWAD
-FAIL | 20 - SUISSE FR | SLOPES
-FAIL | 20 - SUISSE FR | Smooth Jazz
-404 | 20 - SUISSE FR | Smurf TV
-FAIL | 20 - SUISSE FR | Sonic TV
-FAIL | 20 - SUISSE FR | Stingray Classica Stream
-FAIL | 20 - SUISSE FR | Stingray Holidayscapes
-FAIL | 20 - SUISSE FR | Stingray Hot Country
-404 | 20 - SUISSE FR | Stingray Karaoke
-FAIL | 20 - SUISSE FR | Stingray Soul Storm
-FAIL | 20 - SUISSE FR | The Carol Burnett Show
-FAIL | 20 - SUISSE FR | The Design Network
-FAIL | 20 - SUISSE FR | The Pet Collective
-FAIL | 20 - SUISSE FR | The Spa
-FAIL | 20 - SUISSE FR | TNA Wrestling Channel
-FAIL | 20 - SUISSE FR | Today's K-Pop
-404 | 20 - SUISSE FR | Toon Goggles
+403 | 20 - SUISSE FR | Shemaroo Bollywood
+403 | 20 - SUISSE FR | SKWAD
+403 | 20 - SUISSE FR | SLOPES
+403 | 20 - SUISSE FR | Smooth Jazz
+403 | 20 - SUISSE FR | Smurf TV
+403 | 20 - SUISSE FR | Sonic TV
+403 | 20 - SUISSE FR | SPEEDVISION
+403 | 20 - SUISSE FR | Startalk TV
+403 | 20 - SUISSE FR | Stingray Classica Stream
+403 | 20 - SUISSE FR | Stingray Greatest Hits
+403 | 20 - SUISSE FR | Stingray Holidayscapes
+403 | 20 - SUISSE FR | Stingray Hot Country
+403 | 20 - SUISSE FR | Stingray Karaoke
+403 | 20 - SUISSE FR | Stingray Soul Storm
+403 | 20 - SUISSE FR | Strongman Champions
+403 | 20 - SUISSE FR | The Bob Ross Channel
+403 | 20 - SUISSE FR | The Bold and the Beautiful
+403 | 20 - SUISSE FR | The Carol Burnett Show
+403 | 20 - SUISSE FR | The Design Network
+403 | 20 - SUISSE FR | The Ed Sullivan Show
+403 | 20 - SUISSE FR | The Emeril Lagasse Channel
+403 | 20 - SUISSE FR | The Martha Stewart Channel
+403 | 20 - SUISSE FR | The Pet Collective
+403 | 20 - SUISSE FR | The Prof G Channel
+403 | 20 - SUISSE FR | The Spa
+403 | 20 - SUISSE FR | TNA Wrestling Channel
+403 | 20 - SUISSE FR | Today's K-Pop
+403 | 20 - SUISSE FR | Toon Goggles
 FAIL | 20 - SUISSE FR | Top Sci-Fi
-FAIL | 20 - SUISSE FR | TRACE Brazuca
-404 | 20 - SUISSE FR | TRACE UK
+403 | 20 - SUISSE FR | TRACE Brazuca
+403 | 20 - SUISSE FR | TRACE UK
 403 | 20 - SUISSE FR | TV5Monde France Belgique Suisse Monaco (1080p) [Geo-blocked]
-404 | 20 - SUISSE FR | TV5MONDE Info
-404 | 20 - SUISSE FR | Unbeaten
-FAIL | 20 - SUISSE FR | USA TODAY
+403 | 20 - SUISSE FR | TV5MONDE Info
+403 | 20 - SUISSE FR | Unbeaten
+403 | 20 - SUISSE FR | USA TODAY
 FAIL | 20 - SUISSE FR | Wasabi
-404 | 20 - SUISSE FR | Watch it Kid
-FAIL | 20 - SUISSE FR | Watch it SCREAM
-FAIL | 20 - SUISSE FR | Waypoint TV
-FAIL | 20 - SUISSE FR | World Billiards TV
-404 | 20 - SUISSE FR | XFC TV
-FAIL | 20 - SUISSE FR | Y2K
-404 | 20 - SUISSE FR | Ya Que La Vérité La Chaine
-FAIL | 20 - SUISSE FR | Yahoo Finance
-404 | 20 - SUISSE FR | ZenLIFE by Stingray
+403 | 20 - SUISSE FR | Watch it Kid
+403 | 20 - SUISSE FR | Watch it SCREAM
+403 | 20 - SUISSE FR | Waypoint TV
+403 | 20 - SUISSE FR | WeatherSpy
+403 | 20 - SUISSE FR | Wired2Fish
+403 | 20 - SUISSE FR | World Billiards TV
+403 | 20 - SUISSE FR | World Surf League 24/7
+403 | 20 - SUISSE FR | XFC TV
+403 | 20 - SUISSE FR | Y2K
+403 | 20 - SUISSE FR | Ya Que La Vérité La Chaine
+403 | 20 - SUISSE FR | Yahoo Finance
+403 | 20 - SUISSE FR | ZenLIFE by Stingray
 TIMEOUT | 21 - BELGIQUE FR | ACTV (504p)
 FAIL | 21 - BELGIQUE FR | Bel RTL (1080p)
 TIMEOUT | 21 - BELGIQUE FR | Bouke (504p)
@@ -303,14 +337,15 @@ FAIL | 24 - OUTRE-MER & CARAIBES | TNTV (1080p)
 FAIL | 24 - OUTRE-MER & CARAIBES | ViàATV (1080p) [Geo-blocked]
 404 | 25 - AFRIQUE FRANCOPHONE | A2i Naija (720p) [Not 24/7]
 403 | 25 - AFRIQUE FRANCOPHONE | ADO TV (720p)
+TIMEOUT | 25 - AFRIQUE FRANCOPHONE | Afrik Info TV
 403 | 25 - AFRIQUE FRANCOPHONE | Afrique Media (720p)
 404 | 25 - AFRIQUE FRANCOPHONE | Afrique54 TV (720p)
 404 | 25 - AFRIQUE FRANCOPHONE | Afro Magic Channel
 FAIL | 25 - AFRIQUE FRANCOPHONE | Amani TV (1080p) [Not 24/7]
 404 | 25 - AFRIQUE FRANCOPHONE | Baraka Television (720p) [Not 24/7]
 FAIL | 25 - AFRIQUE FRANCOPHONE | CRTV (576p)
-TIMEOUT | 25 - AFRIQUE FRANCOPHONE | Digital Congo TV
-404 | 25 - AFRIQUE FRANCOPHONE | DRTV International
+403 | 25 - AFRIQUE FRANCOPHONE | Digital Congo TV
+TIMEOUT | 25 - AFRIQUE FRANCOPHONE | DRTV International
 404 | 25 - AFRIQUE FRANCOPHONE | Exploits TV
 TIMEOUT | 25 - AFRIQUE FRANCOPHONE | Francophonie24 (1080p)
 TIMEOUT | 25 - AFRIQUE FRANCOPHONE | Impact TV
@@ -337,8 +372,6 @@ TIMEOUT | 25 - AFRIQUE FRANCOPHONE | Télé Congo (720p)
 404 | 31 - PLUTO TV FR | Turbo (720p)
 404 | 31 - PLUTO TV FR | Zone Interdite
 FAIL | 32 - SAMSUNG TV PLUS FR | 100% Kidz
-TIMEOUT | 32 - SAMSUNG TV PLUS FR | ADN
-TIMEOUT | 32 - SAMSUNG TV PLUS FR | Au coeur du danger
 TIMEOUT | 32 - SAMSUNG TV PLUS FR | Dhar Mann TV
 404 | 32 - SAMSUNG TV PLUS FR | Émotion
 FAIL | 32 - SAMSUNG TV PLUS FR | Familles en Scène
@@ -347,7 +380,7 @@ FAIL | 32 - SAMSUNG TV PLUS FR | Le meilleur d'Arthur
 FAIL | 32 - SAMSUNG TV PLUS FR | Le Meilleur de la TV Réalité
 FAIL | 32 - SAMSUNG TV PLUS FR | Les Télétubbies
 FAIL | 32 - SAMSUNG TV PLUS FR | Motus
-TIMEOUT | 32 - SAMSUNG TV PLUS FR | Red Bull TV
+403 | 32 - SAMSUNG TV PLUS FR | Red Bull TV
 FAIL | 32 - SAMSUNG TV PLUS FR | Rolling Stones Takeover
 403 | 32 - SAMSUNG TV PLUS FR | Rookie Blue
 404 | 32 - SAMSUNG TV PLUS FR | Show ! Variété
@@ -357,13 +390,13 @@ FAIL | 32 - SAMSUNG TV PLUS FR | SMTOWN
 FAIL | 32 - SAMSUNG TV PLUS FR | Trailers
 TIMEOUT | 40 - AUTRES FRANCOPHONES | Antenne A
 403 | 40 - AUTRES FRANCOPHONES | Canal 3
-404 | 40 - AUTRES FRANCOPHONES | Esaie 45 Tele
+TIMEOUT | 40 - AUTRES FRANCOPHONES | Chandel TV (720p)
 TIMEOUT | 40 - AUTRES FRANCOPHONES | Natural TV (720p) [Not 24/7]
 403 | 40 - AUTRES FRANCOPHONES | NW Economie (576p)
 403 | 40 - AUTRES FRANCOPHONES | NW Magazine (576p)
 404 | 40 - AUTRES FRANCOPHONES | One Nation TV (720p) [Not 24/7]
 TIMEOUT | 40 - AUTRES FRANCOPHONES | PSTV HD (480p) [Not 24/7]
-TIMEOUT | 40 - AUTRES FRANCOPHONES | REFLET TV (1080p)
+FAIL | 40 - AUTRES FRANCOPHONES | REFLET TV (1080p)
 TIMEOUT | 40 - AUTRES FRANCOPHONES | RT France (1080p) [Geo-blocked]
 TIMEOUT | 40 - AUTRES FRANCOPHONES | RTVS1
 404 | 40 - AUTRES FRANCOPHONES | SOS Docteur TV (480p) [Not 24/7]
@@ -385,6 +418,7 @@ FAIL | 99 - A VERIFIER LANGUE | ATV (400p) [Not 24/7]
 404 | 99 - A VERIFIER LANGUE | Dega TV (720p) [Not 24/7]
 403 | 99 - A VERIFIER LANGUE | GTV (540p)
 FAIL | 99 - A VERIFIER LANGUE | HC2 TV
+TIMEOUT | 99 - A VERIFIER LANGUE | Laura Dave Media TV (720p)
 404 | 99 - A VERIFIER LANGUE | LBFD RTV (1080p)
 TIMEOUT | 99 - A VERIFIER LANGUE | Mikuba TV (480p) [Not 24/7]
 FAIL | 99 - A VERIFIER LANGUE | NETALKOLE TV (720p) [Not 24/7]
