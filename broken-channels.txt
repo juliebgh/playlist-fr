@@ -7,7 +7,6 @@ FAIL | 01 - TNT & GENERALISTES | TVM 3 (1080p)
 403 | 02 - INFOS | CNA (360p) [Not 24/7]
 TIMEOUT | 02 - INFOS | CNews (1080p)
 403 | 02 - INFOS | Euronews
-404 | 02 - INFOS | Filinfo TV (1080p)
 403 | 02 - INFOS | like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - INFOS",BFM Alsace (1080p)
 403 | 02 - INFOS | like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - INFOS",BFM DICI Alpes du Sud (1080p)
 403 | 02 - INFOS | like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - INFOS",BFM DICI Haute-Provence (1080p)
@@ -26,9 +25,10 @@ TIMEOUT | 02 - INFOS | CNews (1080p)
 404 | 03 - CRIME & ENQUETES | Enquêtes Criminelles
 FAIL | 03 - CRIME & ENQUETES | Love Crime & History
 FAIL | 04 - REPORTAGES & DOCS | 100% Docs Crime
+404 | 04 - REPORTAGES & DOCS | Afroculture TV
 404 | 04 - REPORTAGES & DOCS | Culture Pub
 403 | 04 - REPORTAGES & DOCS | Documentary+
-TIMEOUT | 04 - REPORTAGES & DOCS | Evasion TV
+FAIL | 04 - REPORTAGES & DOCS | Evasion TV
 FAIL | 04 - REPORTAGES & DOCS | Les secrets de nos régions
 FAIL | 04 - REPORTAGES & DOCS | NatureTime
 403 | 04 - REPORTAGES & DOCS | Popular Science
@@ -100,9 +100,7 @@ TIMEOUT | 11 - EMISSIONS & DIVERTISSEMENT | Boss Brothers TV (1080p)
 FAIL | 11 - EMISSIONS & DIVERTISSEMENT | Caillou
 TIMEOUT | 11 - EMISSIONS & DIVERTISSEMENT | Disney Jr. (1080p)
 FAIL | 11 - EMISSIONS & DIVERTISSEMENT | Le Meilleur des Jeux TV
-404 | 11 - EMISSIONS & DIVERTISSEMENT | SenJeunes TV (480p) [Not 24/7]
 403 | 11 - EMISSIONS & DIVERTISSEMENT | TG Junior
-FAIL | 12 - SPORT | Champion TV
 TIMEOUT | 12 - SPORT | Equidia (1080p)
 403 | 12 - SPORT | Foot+
 403 | 12 - SPORT | FTF Sports
@@ -138,10 +136,9 @@ FAIL | 14 - MUSIQUE | NRJ Hits
 403 | 14 - MUSIQUE | Qello Concerts
 FAIL | 14 - MUSIQUE | Radio Contact (1080p)
 TIMEOUT | 14 - MUSIQUE | Radio Télé Amen FM (360p) [Not 24/7]
-404 | 14 - MUSIQUE | Radio Tele Ginen
 404 | 14 - MUSIQUE | Radio Télé Kajou (480p) [Not 24/7]
-404 | 14 - MUSIQUE | Radio Tele Planet Compas (720p) [Not 24/7]
 403 | 14 - MUSIQUE | Radio Tele Puissance
+FAIL | 14 - MUSIQUE | Radio Tele Sentinel
 404 | 14 - MUSIQUE | Radio Télé Wisdom (360p) [Not 24/7]
 FAIL | 14 - MUSIQUE | Radio Télévision Shilo (720p) [Not 24/7]
 FAIL | 14 - MUSIQUE | RFM TV [Not 24/7]
@@ -158,6 +155,7 @@ FAIL | 17 - SPIRITUALITE | Dynamic Gospel TV (480p) [Not 24/7]
 403 | 17 - SPIRITUALITE | Miracle TV+ (720p)
 TIMEOUT | 17 - SPIRITUALITE | MTA1 World (720p)
 FAIL | 17 - SPIRITUALITE | MTA2 Europe (720p)
+FAIL | 17 - SPIRITUALITE | RTH-TV2 Gospel (720p)
 403 | 17 - SPIRITUALITE | Trace Gospel Africa Franco (1080p)
 403 | 17 - SPIRITUALITE | Trace Gospel Southern Africa (1080p)
 403 | 20 - SUISSE FR | 21 Jump Street
@@ -235,7 +233,7 @@ FAIL | 20 - SUISSE FR | INTER 24/7
 403 | 20 - SUISSE FR | Nosey Escándalos
 403 | 20 - SUISSE FR | Nothin' But 90s
 403 | 20 - SUISSE FR | Novelisima
-TIMEOUT | 20 - SUISSE FR | Operation Repo
+403 | 20 - SUISSE FR | Operation Repo
 403 | 20 - SUISSE FR | Pac-12 Insider
 403 | 20 - SUISSE FR | PeliMex
 403 | 20 - SUISSE FR | People are Awesome
@@ -312,6 +310,7 @@ TIMEOUT | 21 - BELGIQUE FR | Bouke (504p)
 FAIL | 21 - BELGIQUE FR | RTL-TVI (1080p) [Not 24/7]
 403 | 21 - BELGIQUE FR | TeleMB (1080p)
 TIMEOUT | 21 - BELGIQUE FR | Telesambre (504p)
+404 | 21 - BELGIQUE FR | Tipik (720p)
 403 | 21 - BELGIQUE FR | TVcom (1080p)
 403 | 21 - BELGIQUE FR | Vedia (1080p)
 TIMEOUT | 22 - QUEBEC | TV5 Quebec Canada (1080p)
@@ -337,15 +336,13 @@ FAIL | 24 - OUTRE-MER & CARAIBES | TNTV (1080p)
 FAIL | 24 - OUTRE-MER & CARAIBES | ViàATV (1080p) [Geo-blocked]
 404 | 25 - AFRIQUE FRANCOPHONE | A2i Naija (720p) [Not 24/7]
 403 | 25 - AFRIQUE FRANCOPHONE | ADO TV (720p)
-TIMEOUT | 25 - AFRIQUE FRANCOPHONE | Afrik Info TV
 403 | 25 - AFRIQUE FRANCOPHONE | Afrique Media (720p)
 404 | 25 - AFRIQUE FRANCOPHONE | Afrique54 TV (720p)
 404 | 25 - AFRIQUE FRANCOPHONE | Afro Magic Channel
 FAIL | 25 - AFRIQUE FRANCOPHONE | Amani TV (1080p) [Not 24/7]
 404 | 25 - AFRIQUE FRANCOPHONE | Baraka Television (720p) [Not 24/7]
 FAIL | 25 - AFRIQUE FRANCOPHONE | CRTV (576p)
-403 | 25 - AFRIQUE FRANCOPHONE | Digital Congo TV
-TIMEOUT | 25 - AFRIQUE FRANCOPHONE | DRTV International
+TIMEOUT | 25 - AFRIQUE FRANCOPHONE | Digital Congo TV
 404 | 25 - AFRIQUE FRANCOPHONE | Exploits TV
 TIMEOUT | 25 - AFRIQUE FRANCOPHONE | Francophonie24 (1080p)
 TIMEOUT | 25 - AFRIQUE FRANCOPHONE | Impact TV
@@ -379,8 +376,9 @@ FAIL | 32 - SAMSUNG TV PLUS FR | L'effet papillon
 FAIL | 32 - SAMSUNG TV PLUS FR | Le meilleur d'Arthur
 FAIL | 32 - SAMSUNG TV PLUS FR | Le Meilleur de la TV Réalité
 FAIL | 32 - SAMSUNG TV PLUS FR | Les Télétubbies
+404 | 32 - SAMSUNG TV PLUS FR | Masha et Michka
 FAIL | 32 - SAMSUNG TV PLUS FR | Motus
-403 | 32 - SAMSUNG TV PLUS FR | Red Bull TV
+TIMEOUT | 32 - SAMSUNG TV PLUS FR | Red Bull TV
 FAIL | 32 - SAMSUNG TV PLUS FR | Rolling Stones Takeover
 403 | 32 - SAMSUNG TV PLUS FR | Rookie Blue
 404 | 32 - SAMSUNG TV PLUS FR | Show ! Variété
@@ -388,16 +386,18 @@ FAIL | 32 - SAMSUNG TV PLUS FR | Skyrock
 FAIL | 32 - SAMSUNG TV PLUS FR | SMTOWN
 403 | 32 - SAMSUNG TV PLUS FR | Top Barça
 FAIL | 32 - SAMSUNG TV PLUS FR | Trailers
+TIMEOUT | 32 - SAMSUNG TV PLUS FR | Vevo Hip-Hop & R&B
 TIMEOUT | 40 - AUTRES FRANCOPHONES | Antenne A
 403 | 40 - AUTRES FRANCOPHONES | Canal 3
-TIMEOUT | 40 - AUTRES FRANCOPHONES | Chandel TV (720p)
+404 | 40 - AUTRES FRANCOPHONES | Ev-tele (720p)
 TIMEOUT | 40 - AUTRES FRANCOPHONES | Natural TV (720p) [Not 24/7]
 403 | 40 - AUTRES FRANCOPHONES | NW Economie (576p)
 403 | 40 - AUTRES FRANCOPHONES | NW Magazine (576p)
 404 | 40 - AUTRES FRANCOPHONES | One Nation TV (720p) [Not 24/7]
 TIMEOUT | 40 - AUTRES FRANCOPHONES | PSTV HD (480p) [Not 24/7]
-FAIL | 40 - AUTRES FRANCOPHONES | REFLET TV (1080p)
+TIMEOUT | 40 - AUTRES FRANCOPHONES | REFLET TV (1080p)
 TIMEOUT | 40 - AUTRES FRANCOPHONES | RT France (1080p) [Geo-blocked]
+FAIL | 40 - AUTRES FRANCOPHONES | RTH-TV1 (1080p)
 TIMEOUT | 40 - AUTRES FRANCOPHONES | RTVS1
 404 | 40 - AUTRES FRANCOPHONES | SOS Docteur TV (480p) [Not 24/7]
 TIMEOUT | 40 - AUTRES FRANCOPHONES | Sunu Label TV (480p) [Not 24/7]
