@@ -1,41 +1,181 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/juliebgh/playlist-fr/main/epg.xml.gz" x-tvg-url="https://raw.githubusercontent.com/juliebgh/playlist-fr/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="FR1400002XF" tvg-name="Faites entrer l'accusé" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1400002XF_20251111T012047SQUARE.png" group-title="01 - Histoires vraies et enquêtes",Faites entrer l'accusé
+#EXTINF:-1 tvg-id="FR1400002XF" tvg-name="Faites entrer l'accusé" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1400002XF_20251111T012047SQUARE.png" group-title="01 - Crime et enquêtes",Faites entrer l'accusé
 https://jmp2.uk/stvp-FR1400002XF
-#EXTINF:-1 tvg-id="5f8edad922b10b000753bc37" tvg-name="Dossiers FBI" tvg-logo="https://i.imgur.com/8Zx6dA7.png" group-title="01 - Histoires vraies et enquêtes",Dossiers FBI
+#EXTINF:-1 tvg-id="5f8edad922b10b000753bc37" tvg-name="Dossiers FBI" tvg-logo="https://i.imgur.com/8Zx6dA7.png" group-title="01 - Crime et enquêtes",Dossiers FBI
 https://jmp2.uk/plu-5f8edad922b10b000753bc37.m3u8
-#EXTINF:-1 tvg-id="5f8edb6df1ebb800072edf10" tvg-name="Les Nouveaux Detectives" tvg-logo="https://i.imgur.com/ego8ozn.png" group-title="01 - Histoires vraies et enquêtes",Les Nouveaux Detectives
-https://jmp2.uk/plu-5f8edb6df1ebb800072edf10.m3u8
-#EXTINF:-1 tvg-id="684bf01df7d8b74b625b7dd1" tvg-name="Pluto TV Brigade Criminelle" tvg-logo="https://images.pluto.tv/channels/684bf01df7d8b74b625b7dd1/colorLogoPNG_1753890939606.png" group-title="01 - Histoires vraies et enquêtes",Pluto TV Brigade Criminelle
-https://jmp2.uk/plu-684bf01df7d8b74b625b7dd1.m3u8
-#EXTINF:-1 tvg-id="6683cd2fca74680008772545" tvg-name="Investigation by Pluto TV" tvg-logo="https://images.pluto.tv/channels/6683cd2fca74680008772545/colorLogoPNG_1747399523793.png" group-title="01 - Histoires vraies et enquêtes",Investigation by Pluto TV
-https://jmp2.uk/plu-6683cd2fca74680008772545.m3u8
-#EXTINF:-1 tvg-id="FR2600009UG" tvg-name="Crime - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600009UG_20241126T043134SQUARE.png" group-title="01 - Histoires vraies et enquêtes",Crime - Rakuten TV
+#EXTINF:-1 tvg-id="FR2600009UG" tvg-name="Crime - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600009UG_20241126T043134SQUARE.png" group-title="01 - Crime et enquêtes",Crime - Rakuten TV
 https://jmp2.uk/stvp-FR2600009UG
-#EXTINF:-1 tvg-id="FR300032ZK" tvg-name="IntoCrime" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR300032ZK_20250304T015622SQUARE.png" group-title="01 - Histoires vraies et enquêtes",IntoCrime
+#EXTINF:-1 tvg-id="FR300032ZK" tvg-name="IntoCrime" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR300032ZK_20250304T015622SQUARE.png" group-title="01 - Crime et enquêtes",IntoCrime
 https://jmp2.uk/stvp-FR300032ZK
-#EXTINF:-1 tvg-id="FRBC3900003ZH" tvg-name="Bons Plans et Arnaques" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC3900003ZH_20260616T034218SQUARE.png" group-title="01 - Histoires vraies et enquêtes",Bons Plans et Arnaques
+#EXTINF:-1 tvg-id="6683cd2fca74680008772545" tvg-name="Investigation by Pluto TV" tvg-logo="https://images.pluto.tv/channels/6683cd2fca74680008772545/colorLogoPNG_1747399523793.png" group-title="01 - Crime et enquêtes",Investigation by Pluto TV
+https://jmp2.uk/plu-6683cd2fca74680008772545.m3u8
+#EXTINF:-1 tvg-id="684bf01df7d8b74b625b7dd1" tvg-name="Pluto TV Brigade Criminelle" tvg-logo="https://images.pluto.tv/channels/684bf01df7d8b74b625b7dd1/colorLogoPNG_1753890939606.png" group-title="01 - Crime et enquêtes",Pluto TV Brigade Criminelle
+https://jmp2.uk/plu-684bf01df7d8b74b625b7dd1.m3u8
+#EXTINF:-1 tvg-id="FRBC3900003ZH" tvg-name="Bons Plans et Arnaques" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC3900003ZH_20260616T034218SQUARE.png" group-title="01 - Crime et enquêtes",Bons Plans et Arnaques
 https://jmp2.uk/stvp-FRBC3900003ZH
-#EXTINF:-1 tvg-id="FR30000271" tvg-name="RMC alerte secours" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR30000271_20260721T035912SQUARE.png" group-title="01 - Histoires vraies et enquêtes",RMC alerte secours
+#EXTINF:-1 tvg-id="5f8edb6df1ebb800072edf10" tvg-name="Les Nouveaux Detectives" tvg-logo="https://i.imgur.com/ego8ozn.png" group-title="01 - Crime et enquêtes",Les Nouveaux Detectives
+https://jmp2.uk/plu-5f8edb6df1ebb800072edf10.m3u8
+#EXTINF:-1 tvg-id="FR30000271" tvg-name="RMC alerte secours" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR30000271_20260721T035912SQUARE.png" group-title="01 - Crime et enquêtes",RMC alerte secours
 https://jmp2.uk/stvp-FR30000271
-#EXTINF:-1 tvg-id="FR700002UP" tvg-name="Mission Intervention" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR700002UP_20251202T002629SQUARE.png" group-title="01 - Histoires vraies et enquêtes",Mission Intervention
+#EXTINF:-1 tvg-id="FR700002UP" tvg-name="Mission Intervention" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR700002UP_20251202T002629SQUARE.png" group-title="01 - Crime et enquêtes",Mission Intervention
 https://jmp2.uk/stvp-FR700002UP
-#EXTINF:-1 tvg-id="Arte.fr" tvg-name="ARTE" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/arte-fr.png" group-title="02 - Documentaires, reportages et sciences",ARTE
-https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/arte.m3u8
-#EXTINF:-1 tvg-name="France 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-5-fr.png" group-title="02 - Documentaires, reportages et sciences",France 5
-https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france5.m3u8
-#EXTINF:-1 tvg-id="FRBD4100008QS" tvg-name="RMC Découverte" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4100008QS_20260407T040126SQUARE.png" group-title="02 - Documentaires, reportages et sciences",RMC Découverte
-https://jmp2.uk/stvp-FRBD4100008QS
-#EXTINF:-1 tvg-id="FRBD4800001P4" tvg-name="J'irai dormir chez vous" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4800001P4_20261201T053342SQUARE.png" group-title="02 - Documentaires, reportages et sciences",J'irai dormir chez vous
+#EXTINF:-1 tvg-id="5f8ed9461b35690007a0bc3a" tvg-name="Pluto TV Paranormal" tvg-logo="https://images.pluto.tv/channels/5f98487036af340008da1e37/colorLogoPNG.png" group-title="01 - Crime et enquêtes",Pluto TV Paranormal
+https://jmp2.uk/plu-5f8ed9461b35690007a0bc3a.m3u8
+#EXTINF:-1 tvg-id="FR300006GF" tvg-name="RMC MYSTERE" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR300006GF_20241106T142644SQUARE.png" group-title="01 - Crime et enquêtes",RMC MYSTERE
+https://jmp2.uk/stvp-FR300006GF
+#EXTINF:-1 tvg-id="FRBD4800001P4" tvg-name="J'irai dormir chez vous" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4800001P4_20261201T053342SQUARE.png" group-title="02 - Reportages et découverte",J'irai dormir chez vous
 https://jmp2.uk/stvp-FRBD4800001P4
-#EXTINF:-1 tvg-id="FRBC4000001IO" tvg-name="Destination Nature" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC4000001IO_20260818T050804SQUARE.png" group-title="02 - Documentaires, reportages et sciences",Destination Nature
+#EXTINF:-1 tvg-id="FRBC4000001IO" tvg-name="Destination Nature" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC4000001IO_20260818T050804SQUARE.png" group-title="02 - Reportages et découverte",Destination Nature
 https://jmp2.uk/stvp-FRBC4000001IO
-#EXTINF:-1 tvg-name="Nature Time France" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="02 - Documentaires, reportages et sciences",Nature Time France
+#EXTINF:-1 tvg-name="Nature Time France" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="02 - Reportages et découverte",Nature Time France
 https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="60925a44f0350600075a1fdc" tvg-name="Pluto TV Animaux" tvg-logo="https://images.pluto.tv/channels/60925a44f0350600075a1fdc/colorLogoPNG.png" group-title="02 - Documentaires, reportages et sciences",Pluto TV Animaux
+#EXTINF:-1 tvg-id="60925a44f0350600075a1fdc" tvg-name="Pluto TV Animaux" tvg-logo="https://images.pluto.tv/channels/60925a44f0350600075a1fdc/colorLogoPNG.png" group-title="02 - Reportages et découverte",Pluto TV Animaux
 https://jmp2.uk/plu-60925a44f0350600075a1fdc.m3u8
-#EXTINF:-1 tvg-id="611e771e2f5f180007002224" tvg-name="Pluto TV Histoire" tvg-logo="https://images.pluto.tv/channels/611e771e2f5f180007002224/colorLogoPNG.png" group-title="02 - Documentaires, reportages et sciences",Pluto TV Histoire
+#EXTINF:-1 tvg-id="611e771e2f5f180007002224" tvg-name="Pluto TV Histoire" tvg-logo="https://images.pluto.tv/channels/611e771e2f5f180007002224/colorLogoPNG.png" group-title="02 - Reportages et découverte",Pluto TV Histoire
 https://jmp2.uk/plu-611e771e2f5f180007002224.m3u8
-#EXTINF:-1 tvg-id="685a999bd33909bdd7d2fb1e" tvg-name="La Maison France 5" tvg-logo="https://images.pluto.tv/channels/685a999bd33909bdd7d2fb1e/colorLogoPNG_1751876562614.png" group-title="03 - Maison, déco et vie pratique",La Maison France 5
+#EXTINF:-1 tvg-id="685a999bd33909bdd7d2fb1e" tvg-name="La Maison France 5" tvg-logo="https://images.pluto.tv/channels/685a999bd33909bdd7d2fb1e/colorLogoPNG_1751876562614.png" group-title="03 - Maison et vie pratique",La Maison France 5
 https://jmp2.uk/plu-685a999bd33909bdd7d2fb1e.m3u8
-#EXTINF:-1 tvg-id="FRBA3300044VR" tvg-name="Pluto TV Cuisine" tvg-logo="https://images.pluto.tv/channels/5f8ed48146ba9e00078424b6/colorLogoPNG_1733440509319.png" group-title="03 - Maison, déco et vie pratique",Pluto TV Cuisine
+#EXTINF:-1 tvg-id="FRBA3300044VR" tvg-name="Pluto TV Cuisine" tvg-logo="https://images.pluto.tv/channels/5f8ed48146ba9e00078424b6/colorLogoPNG_1733440509319.png" group-title="03 - Maison et vie pratique",Pluto TV Cuisine
 https://jmp2.uk/stvp-FRBA3300044VR
+#EXTINF:1260 type="movie" group-title="04 - Documentaires à la demande",La milice hindoue de la terreur [ARTE]
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/67683908-74dc-4525-b441-dfd433234905/fr/XQ+KS+CHEV1/129302-007-A.m3u8
+#EXTINF:1860 type="movie" group-title="04 - Documentaires à la demande",Championnat du monde de la frite à Arras [ARTE]
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/201986c8-b726-45e4-9908-4797d9357394/fr/XQ+KS+CHEV1/129973-024-A.m3u8
+#EXTINF:660 type="movie" group-title="04 - Documentaires à la demande",Quand le Salvador exporte sa ’prison témoin’ [ARTE]
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/10c9daa4-ecfa-425f-832f-290c762247bb/fr/XQ+KS+CHEV1/127395-119-A.m3u8
+#EXTINF:3120 type="movie" group-title="04 - Documentaires à la demande",Sur les traces des castors de nos rivières [ARTE]
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/8a160c6a-0ea2-40b4-9cab-94a69313587c/fr/XQ+KS+CHEV1/127015-000-A.m3u8
+#EXTINF:3120 type="movie" group-title="04 - Documentaires à la demande",La mort au bout des crocs [ARTE]
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/6ee0bf24-c703-4b6b-8b6a-9076734cc5ea/fr/XQ+KS+CHEV1/109371-000-F.m3u8
+#EXTINF:2640 type="movie" group-title="04 - Documentaires à la demande",Le caniche [ARTE]
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/c995b467-9dcc-460d-8e9d-918e4aecd5f9/fr/XQ+KS+CHEV1/128771-000-A.m3u8
+#EXTINF:3180 type="movie" group-title="04 - Documentaires à la demande",Les métamorphoses des glaces polaires [ARTE]
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/62180921-0374-4647-acfe-65803b1521f0/fr/XQ+KS+CHEV1/116011-000-A.m3u8
+#EXTINF:3300 type="movie" group-title="04 - Documentaires à la demande",120 jours avec un rein de cochon [ARTE]
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/28915173-ec8c-42ba-854f-0a379a49d6d8/fr/XQ+KS+CHEV1/122698-000-A.m3u8
+#EXTINF:660 type="movie" group-title="04 - Documentaires à la demande",Voyages au pays des maths [ARTE]
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/ff33c7fd-4b51-4d3f-9b6a-4c8a83217b49/fr/XQ+KS+CHEV1/097454-011-A.m3u8
+#EXTINF:3180 type="movie" group-title="04 - Documentaires à la demande",U-Boot · la menace fantôme [ARTE]
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/eafa3640-0d98-4251-88d5-5fd7657672d5/fr/XQ+KS+CHEV1/117733-000-A.m3u8
+#EXTINF:5220 type="movie" group-title="04 - Documentaires à la demande",En Italie · au temps de la peste noire [ARTE]
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/50b6848b-e118-4dd6-8f7c-e9aa8e8f6b2a/fr/XQ+KS+CHEV1/119534-000-A.m3u8
+#EXTINF:3180 type="movie" group-title="04 - Documentaires à la demande",Népal · les mandalas de sable [ARTE]
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/e49bdc21-fb1a-4a92-af65-0718527e1882/fr/XQ+KS+CHEV1/117728-003-F.m3u8
+#EXTINF:660 type="movie" group-title="04 - Documentaires à la demande",La manif · cette scène révolutionnaire [ARTE]
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/e269eeca-a815-467b-9c29-e568116511a3/fr/XQ+KS+CHEV1/127395-118-A.m3u8
+#EXTINF:660 type="movie" group-title="04 - Documentaires à la demande",Quand l'IA multiplie les charlatans de la médecine [ARTE]
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/abf57b7f-2d2d-4a9c-a15f-42ea2076b8e4/fr/XQ+KS+CHEV1/127395-099-A.m3u8
+#EXTINF:1500 type="movie" group-title="04 - Documentaires à la demande",Syrie : filmer après Assad [ARTE]
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/c7a9591e-ef5f-4bb0-9084-c6b21b819a05/fr/XQ+KS+CHEV1/132249-000-A.m3u8
+#EXTINF:1500 type="movie" group-title="04 - Documentaires à la demande",Alberta: Forever Canadians [ARTE]
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/6f612125-e96c-4095-8d0f-97550317a173/fr/XQ+KS+CHEV1/135320-000-A.m3u8
+#EXTINF:3660 type="movie" group-title="04 - Documentaires à la demande",Sapiens et le pouvoir des histoires [ARTE]
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/27e9f20b-272d-414d-aee3-a73c14d7f721/fr/XQ+KS+CHEV1/123894-000-A.m3u8
+#EXTINF:2640 type="movie" group-title="04 - Documentaires à la demande",La pieuvre géante du Pacifique [ARTE]
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/dae5535a-9b3c-4dca-abb3-428c254a5233/fr/XQ+KS+CHEV1/086928-000-A.m3u8
+#EXTINF:5460 type="movie" group-title="04 - Documentaires à la demande",Le secret des hommes-jaguars [ARTE]
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/88ed3c72-11eb-4678-92b5-1d842689e090/fr/XQ+KS+CHEV1/128025-000-A.m3u8
+#EXTINF:1320 type="movie" group-title="04 - Documentaires à la demande",Que gagne-t-on à ne plus faire ? [ARTE]
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/f5147ee2-924b-4949-a498-fc1070ade16c/fr/XQ+KS+CHEV1/130515-010-A.m3u8
+#EXTINF:1800 type="movie" group-title="04 - Documentaires à la demande",Des légumes géants dans le potager [ARTE]
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/84fcca08-49de-48e5-af45-eefeb668bbff/fr/XQ+KS+CHEV1/134335-002-A.m3u8
+#EXTINF:-1 tvg-id="691b332aa4385c191ee44b57" tvg-name="Rex chien flic" tvg-logo="https://images.pluto.tv/channels/691b332aa4385c191ee44b57/colorLogoPNG_1771923791904.png" group-title="05 - Séries et polars en direct",Rex chien flic
+https://jmp2.uk/plu-691b332aa4385c191ee44b57.m3u8
+#EXTINF:-1 tvg-id="6671b26836a2f90008d9333c" tvg-name="Diane femme flic" tvg-logo="https://images.pluto.tv/channels/6671b26836a2f90008d9333c/colorLogoPNG.png" group-title="05 - Séries et polars en direct",Diane femme flic
+https://jmp2.uk/plu-6671b26836a2f90008d9333c.m3u8
+#EXTINF:-1 tvg-id="6245ccd0c6cdb800074632e4" tvg-name="MacGyver" tvg-logo="https://images.pluto.tv/channels/6245ccd0c6cdb800074632e4/colorLogoPNG.png" group-title="05 - Séries et polars en direct",MacGyver
+https://jmp2.uk/plu-6245ccd0c6cdb800074632e4.m3u8
+#EXTINF:-1 tvg-id="FR3600007GW" tvg-name="Alerte Cobra" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3600007GW_20260622T063931SQUARE.png" group-title="05 - Séries et polars en direct",Alerte Cobra
+https://jmp2.uk/stvp-FR3600007GW
+#EXTINF:-1 tvg-id="5f8ed6d569d2d4000864a976" tvg-name="Louis La Brocante" tvg-logo="https://i.imgur.com/I1w7rFb.png" group-title="05 - Séries et polars en direct",Louis La Brocante
+https://jmp2.uk/plu-5f8ed6d569d2d4000864a976.m3u8
+#EXTINF:-1 tvg-id="692ec71425eaa17b6daf2a11" tvg-name="PJ" tvg-logo="https://images.pluto.tv/channels/692ec71425eaa17b6daf2a11/colorLogoPNG_1778222500950.png" group-title="05 - Séries et polars en direct",PJ
+https://jmp2.uk/plu-692ec71425eaa17b6daf2a11.m3u8
+#EXTINF:-1 tvg-id="692ec6d82329c10c5166f436" tvg-name="Nina" tvg-logo="https://images.pluto.tv/channels/692ec6d82329c10c5166f436/colorLogoPNG_1771598181775.png" group-title="05 - Séries et polars en direct",Nina
+https://jmp2.uk/plu-692ec6d82329c10c5166f436.m3u8
+#EXTINF:-1 tvg-id="FR300010HD" tvg-name="Sony One Blacklist" tvg-logo="https://i.imgur.com/uJC8rXr.png" group-title="05 - Séries et polars en direct",Sony One Blacklist
+https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8
+#EXTINF:-1 tvg-id="66f55a9a747bfa0008521859" tvg-name="Blue Bloods" tvg-logo="https://images.pluto.tv/channels/66f55a9a747bfa0008521859/colorLogoPNG.png" group-title="05 - Séries et polars en direct",Blue Bloods
+https://jmp2.uk/plu-66f55a9a747bfa0008521859.m3u8
+#EXTINF:-1 tvg-id="69aadc5551df9542f2521e1a" tvg-name="Dawson" tvg-logo="https://images.pluto.tv/channels/69aadc5551df9542f2521e1a/colorLogoPNG_1775658935857.png" group-title="05 - Séries et polars en direct",Dawson
+https://jmp2.uk/plu-69aadc5551df9542f2521e1a.m3u8
+#EXTINF:-1 tvg-id="FRBD37000020Y" tvg-name="Plus belle la vie" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD37000020Y_20260113T032405SQUARE.png" group-title="05 - Séries et polars en direct",Plus belle la vie
+https://jmp2.uk/stvp-FRBD37000020Y
+#EXTINF:-1 tvg-id="FR3600001R1" tvg-name="Un si grand soleil" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3600001R1_20260707T051816SQUARE.png" group-title="05 - Séries et polars en direct",Un si grand soleil
+https://jmp2.uk/stvp-FR3600001R1
+#EXTINF:-1 tvg-id="60afb203ec391c00070ea1bf" tvg-name="Génération Sitcoms" tvg-logo="https://images.pluto.tv/channels/60afb203ec391c00070ea1bf/colorLogoPNG.png" group-title="05 - Séries et polars en direct",Génération Sitcoms
+https://jmp2.uk/plu-60afb203ec391c00070ea1bf.m3u8
+#EXTINF:-1 tvg-id="FRAJ38000089S" tvg-name="Pluto TV Polar" tvg-logo="https://images.pluto.tv/channels/5f8ed4dbf6bb0800071ffbcb/colorLogoPNG.png" group-title="05 - Séries et polars en direct",Pluto TV Polar
+https://jmp2.uk/stvp-FRAJ38000089S
+#EXTINF:-1 tvg-id="625ec7a1c853fd00073b38fd" tvg-name="Pluto TV Séries Fantastiques" tvg-logo="https://images.pluto.tv/channels/625ec7a1c853fd00073b38fd/colorLogoPNG_1775048560569.png" group-title="05 - Séries et polars en direct",Pluto TV Séries Fantastiques
+https://jmp2.uk/plu-625ec7a1c853fd00073b38fd.m3u8
+#EXTINF:-1 tvg-id="604f8de01b479400078fb1e7" tvg-name="Hélène et les garçons" tvg-logo="https://i.imgur.com/EjjzjF9.png" group-title="05 - Séries et polars en direct",Hélène et les garçons
+https://jmp2.uk/plu-604f8de01b479400078fb1e7.m3u8
+#EXTINF:-1 tvg-name="Fréquence Novelas" group-title="05 - Séries et polars en direct",Fréquence Novelas
+https://amg00711-zylo-amg00711c4-rakuten-us-769.playouts.now.amagi.tv/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8
+#EXTINF:-1 tvg-name="France 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-2-fr.png" group-title="06 - TV et actualités",France 2
+https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france2.m3u8
+#EXTINF:-1 tvg-name="France 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-3-fr.png" group-title="06 - TV et actualités",France 3
+https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france3.m3u8
+#EXTINF:-1 tvg-name="France 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-4-fr.png" group-title="06 - TV et actualités",France 4
+https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france4.m3u8
+#EXTINF:-1 tvg-name="France 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-5-fr.png" group-title="06 - TV et actualités",France 5
+https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france5.m3u8
+#EXTINF:-1 tvg-id="Arte.fr" tvg-name="ARTE" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/arte-fr.png" group-title="06 - TV et actualités",ARTE
+https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/arte.m3u8
+#EXTINF:-1 tvg-id="W9.fr" tvg-name="W9" tvg-logo="https://i.imgur.com/reYeMuE.png" group-title="06 - TV et actualités",W9
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TFX.fr" tvg-name="TFX" tvg-logo="https://i.imgur.com/d91GcVf.png" group-title="06 - TV et actualités",TFX
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="CStar.fr" tvg-name="C Star" tvg-logo="https://i.imgur.com/w4kAX1V.png" group-title="06 - TV et actualités",C Star
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="France.24.fr" tvg-name="France 24" tvg-logo="https://i.imgur.com/u8N6uoj.png" group-title="06 - TV et actualités",France 24
+https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="FRBD410000783" tvg-name="BFM TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD410000783_20251209T004432SQUARE.png" group-title="06 - TV et actualités",BFM TV
+https://jmp2.uk/stvp-FRBD410000783
+#EXTINF:-1 tvg-id="FR1400003Y0" tvg-name="BFM 2" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1400003Y0_20241015T040216SQUARE.png" group-title="06 - TV et actualités",BFM 2
+https://jmp2.uk/stvp-FR1400003Y0
+#EXTINF:-1 tvg-id="FRBD4100006OC" tvg-name="BFM Business" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4100006OC_20241015T040218SQUARE.png" group-title="06 - TV et actualités",BFM Business
+https://jmp2.uk/stvp-FRBD4100006OC
+#EXTINF:-1 tvg-name="LCI HD" tvg-logo="https://i.imgur.com/DED8EXs.png" group-title="06 - TV et actualités",LCI HD
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="FR200016Y5" tvg-name="L'Equipe" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR200016Y5_20250422T103213SQUARE.png" group-title="06 - TV et actualités",L'Equipe
+https://jmp2.uk/stvp-FR200016Y5
+#EXTINF:-1 tvg-id="FRBD41000097I" tvg-name="RMC Story" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD41000097I_20251209T004435SQUARE.png" group-title="06 - TV et actualités",RMC Story
+https://jmp2.uk/stvp-FRBD41000097I
+#EXTINF:-1 tvg-id="FRBD4100008QS" tvg-name="RMC Découverte" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4100008QS_20260407T040126SQUARE.png" group-title="06 - TV et actualités",RMC Découverte
+https://jmp2.uk/stvp-FRBD4100008QS
+#EXTINF:-1 tvg-id="5f8ed0f17564a300082b676a" tvg-name="Ciné by Pluto TV" tvg-logo="https://images.pluto.tv/channels/5f8ed0f17564a300082b676a/colorLogoPNG_1775048900088.png" group-title="07 - Ciné en continu",Ciné by Pluto TV
+https://jmp2.uk/plu-5f8ed0f17564a300082b676a.m3u8
+#EXTINF:-1 tvg-id="5f8ed1ff5c39700007e2204a" tvg-name="Ciné Action by Pluto TV" tvg-logo="https://images.pluto.tv/channels/5f8ed1ff5c39700007e2204a/colorLogoPNG_1752228138963.png" group-title="07 - Ciné en continu",Ciné Action by Pluto TV
+https://jmp2.uk/plu-5f8ed1ff5c39700007e2204a.m3u8
+#EXTINF:-1 tvg-id="60812fc8539963000707d1e1" tvg-name="Ciné Romance by Pluto TV" tvg-logo="https://images.pluto.tv/channels/60812fc8539963000707d1e1/colorLogoPNG_1775048649580.png" group-title="07 - Ciné en continu",Ciné Romance by Pluto TV
+https://jmp2.uk/plu-60812fc8539963000707d1e1.m3u8
+#EXTINF:-1 tvg-id="60c3472a51a2050008dad272" tvg-name="Ciné Thrillers by Pluto TV" tvg-logo="https://images.pluto.tv/channels/60c3472a51a2050008dad272/colorLogoPNG_1751272093012.png" group-title="07 - Ciné en continu",Ciné Thrillers by Pluto TV
+https://jmp2.uk/plu-60c3472a51a2050008dad272.m3u8
+#EXTINF:-1 tvg-id="66e1978babec540008ce41ac" tvg-name="Ciné Horreur by Pluto TV" tvg-logo="https://images.pluto.tv/channels/66e1978babec540008ce41ac/colorLogoPNG_1751272165674.png" group-title="07 - Ciné en continu",Ciné Horreur by Pluto TV
+https://jmp2.uk/plu-66e1978babec540008ce41ac.m3u8
+#EXTINF:-1 tvg-id="5f8eb91bb9b9e7000817e67f" tvg-name="Pluto TV Comédie" tvg-logo="https://images.pluto.tv/channels/5f8eb91bb9b9e7000817e67f/colorLogoPNG.png" group-title="07 - Ciné en continu",Pluto TV Comédie
+https://jmp2.uk/plu-5f8eb91bb9b9e7000817e67f.m3u8
+#EXTINF:-1 tvg-id="67b4b2d976a934282e92d71c" tvg-name="Pluto TV Comédies Cultes" tvg-logo="https://images.pluto.tv/channels/67b4b2d976a934282e92d71c/colorLogoPNG.png" group-title="07 - Ciné en continu",Pluto TV Comédies Cultes
+https://jmp2.uk/plu-67b4b2d976a934282e92d71c.m3u8
+#EXTINF:-1 tvg-id="FR2600007CB" tvg-name="Top Films - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600007CB_20260707T051809SQUARE.png" group-title="07 - Ciné en continu",Top Films - Rakuten TV
+https://jmp2.uk/stvp-FR2600007CB
+#EXTINF:-1 tvg-id="FR2600002X9" tvg-name="Films d'action - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600002X9_20260707T051704SQUARE.png" group-title="07 - Ciné en continu",Films d'action - Rakuten TV
+https://jmp2.uk/stvp-FR2600002X9
+#EXTINF:-1 tvg-id="FR26000068C" tvg-name="Comédies - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR26000068C_20241022T044043SQUARE.png" group-title="07 - Ciné en continu",Comédies - Rakuten TV
+https://jmp2.uk/stvp-FR26000068C
+#EXTINF:-1 tvg-id="FR2600005LH" tvg-name="Drames - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600005LH_20260707T051651SQUARE.png" group-title="07 - Ciné en continu",Drames - Rakuten TV
+https://jmp2.uk/stvp-FR2600005LH
+#EXTINF:-1 tvg-id="FR2600003OZ" tvg-name="Films Romantiques - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600003OZ_20250121T012912SQUARE.png" group-title="07 - Ciné en continu",Films Romantiques - Rakuten TV
+https://jmp2.uk/stvp-FR2600003OZ
+#EXTINF:-1 tvg-id="FR300009JQ" tvg-name="Sony One HITS Comédie" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR300009JQ_20260421T123919SQUARE.png" group-title="07 - Ciné en continu",Sony One HITS Comédie
+https://jmp2.uk/stvp-FR300009JQ
+#EXTINF:-1 tvg-id="FRBB490000412" tvg-name="Motus" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBB490000412_20241015T042740SQUARE.png" group-title="08 - Divertissement et jeunesse",Motus
+https://jmp2.uk/stvp-FRBB490000412
+#EXTINF:-1 tvg-id="652d0b756208700008d758ad" tvg-name="Les Z'amours" tvg-logo="https://images.pluto.tv/channels/652d0b756208700008d758ad/colorLogoPNG.png" group-title="08 - Divertissement et jeunesse",Les Z'amours
+https://jmp2.uk/plu-652d0b756208700008d758ad.m3u8
+#EXTINF:-1 tvg-id="FRBA3300035UK" tvg-name="Juste Pour Rire" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBA3300035UK_20250923T010337SQUARE.png" group-title="08 - Divertissement et jeunesse",Juste Pour Rire
+https://jmp2.uk/stvp-FRBA3300035UK
+#EXTINF:-1 tvg-id="FRBD2300002CM" tvg-name="Les Lapins Crétins" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD2300002CM_20260224T030940SQUARE.png" group-title="08 - Divertissement et jeunesse",Les Lapins Crétins
+https://jmp2.uk/stvp-FRBD2300002CM
