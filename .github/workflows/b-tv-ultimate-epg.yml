@@ -1,0 +1,42 @@
+name: B-TV ULTIMATE · Vérifier le guide
+on:
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: b-tv-ultimate-epg
+  cancel-in-progress: false
+jobs:
+  refresh-epg:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Filtrer le guide officiel du dépôt sans toucher au M3U
+        shell: bash
+        run: |
+          set -eu
+          python3 --version
+          rc=0
+          python3 b-tv-ultimate-maintenance.py b-tv-ultimate.m3u \
+            --epg-source epg.xml.gz \
+            --epg-out b-tv-ultimate-epg.xml.gz \
+            --report "$RUNNER_TEMP/b-tv-ultimate-verification.json" || rc=$?
+          if [ "$rc" -eq 2 ]; then
+            echo 'Guide source insuffisant ou périmé : guide précédent conservé.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          elif [ "$rc" -ne 0 ]; then
+            exit "$rc"
+          fi
+          if git diff --quiet -- b-tv-ultimate-epg.xml.gz; then
+            echo 'Grille inchangée.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- b-tv-ultimate-epg.xml.gz
+          git commit -m "Refresh filtered B-TV ULTIMATE EPG"
+          git push origin HEAD:main
