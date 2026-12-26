@@ -1644,3 +1644,537 @@ https://core.live-apc.eu:5443/LiveApp/streams/backup.m3u8
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/dbe59037-07a0-4f1c-82a2-7de94b4b62d2/index.m3u8
 #EXTINF:-1 tvg-id="ZitataTV.mq" tvg-logo="https://i.imgur.com/KJmefse.png" group-title="99 - A VERIFIER LANGUE",Zitata TV
 https://live.zitata.tv/direct-hls/playlist.m3u8
+#EXTINF:-1 tvg-id="AnimationVideoPhotoWebTV.fr" tvg-name="AnimationVideoPhoto WebTV" group-title="23 - FRANCE REGIONS",AnimationVideoPhoto WebTV
+#SOURCE: Flux public référencé par iptv-org ; manifeste accessible le 26-12-2026
+https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
+#EXTINF:-1 tvg-id="EuronewsFrench.fr" tvg-name="Euronews French" group-title="02 - INFOS",Euronews French
+#SOURCE: Flux public référencé par iptv-org ; manifeste accessible le 26-12-2026
+https://cdn-euronews.akamaized.net/live/eds/euronews-fr/25026/index.m3u8
+#EXTINF:-1 tvg-id="TebeoTV.fr" tvg-name="Tebeo TV" group-title="23 - FRANCE REGIONS",Tebeo TV
+#SOURCE: Flux public référencé par iptv-org ; manifeste accessible le 26-12-2026
+https://tebeo.streamakaci.tv/tebeo/tebeo-multi/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalAlphaJura.ch" tvg-name="Canal Alpha Jura" group-title="20 - SUISSE FR",Canal Alpha Jura
+#SOURCE: Flux public référencé par iptv-org ; manifeste accessible le 26-12-2026
+https://canalalphaju.vedge.infomaniak.com/livecast/ik:canalalphaju/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalAlphaNeuchatel.ch" tvg-name="Canal Alpha Neuchatel" group-title="20 - SUISSE FR",Canal Alpha Neuchatel
+#SOURCE: Flux public référencé par iptv-org ; manifeste accessible le 26-12-2026
+https://canalalpha.vedge.infomaniak.com/livecast/ik:canalalpha/playlist.m3u8
+#EXTINF:-1 tvg-id="Meteonews.ch" tvg-name="Meteonews" group-title="20 - SUISSE FR",Meteonews
+#SOURCE: Flux public référencé par iptv-org ; manifeste accessible le 26-12-2026
+https://streaming.meteonews.net/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Notele.be" tvg-name="Notele" group-title="21 - BELGIQUE FR",Notele
+#SOURCE: Flux public référencé par iptv-org ; manifeste accessible le 26-12-2026
+https://streaming01.divercom.be/notele_live/direct.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CFHDDT" tvg-name="ICI Montreal" group-title="22 - QUEBEC",ICI Montreal
+#SOURCE: Flux public référencé par iptv-org ; manifeste accessible le 26-12-2026
+https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
+#EXTINF:-1 tvg-name="Noovo Cinéma" group-title="22 - QUEBEC",Noovo Cinéma
+#SOURCE: Flux public référencé par iptv-org ; manifeste accessible le 26-12-2026
+https://dk4ogs46bjxcw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xr1ct045l70mz/Noovo_Cinema.m3u8
+#EXTINF:-1 tvg-name="Noovo Comédies" group-title="22 - QUEBEC",Noovo Comédies
+#SOURCE: Flux public référencé par iptv-org ; manifeste accessible le 26-12-2026
+https://d2s8iafdyzconc.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-6x2p3ho0vw00a/Noovo_Comedies_Home.m3u8
+#EXTINF:-1 tvg-name="Noovo Téléréalités" group-title="22 - QUEBEC",Noovo Téléréalités
+#SOURCE: Flux public référencé par iptv-org ; manifeste accessible le 26-12-2026
+https://d29qczaufx5vc3.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-dxg2k6h0o2l6i/Noovo_Telerealites.m3u8
+#EXTINF:1816 tvg-name="ARTE Regards – La cocaïne dans le viseur de l’Europe [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/ptowMcXnjC2sHV6F7e7EcD/940x530" group-title="50 - REPLAY ARTE - Enquêtes et société" type="movie",ARTE Regards – La cocaïne dans le viseur de l’Europe [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/127401-002-A/arte-regards/ | disponibilité annoncée jusqu'au 2027-04-20
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/995b5a0f-b0f3-4548-bdcf-29e0de58c81d/fr/XQ+KS+CHEV1/127401-002-A.m3u8
+#EXTINF:1816 tvg-name="ARTE Regards – Sur la piste des personnes disparues [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/GNoEXAj5bE5nugTeoXKX3P/940x530" group-title="50 - REPLAY ARTE - Enquêtes et société" type="movie",ARTE Regards – Sur la piste des personnes disparues [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/118268-015-A/arte-regards/ | disponibilité annoncée jusqu'au 2031-07-23
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/52bcf051-8923-4033-b78a-0b0f9f7db486/fr/XQ+KS+CHEV1/118268-015-A.m3u8
+#EXTINF:1145 tvg-name="Sources – Telegram, le royaume des cybercriminels [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/EupTAbyz8KS37beKGEcNoP/940x530" group-title="50 - REPLAY ARTE - Enquêtes et société" type="movie",Sources – Telegram, le royaume des cybercriminels [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/126181-005-A/sources/ | disponibilité annoncée jusqu'au 2029-05-25
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/83efb2bd-e941-47f6-a343-95ca6df3b591/fr/XQ+KS+CHEV1/126181-005-A.m3u8
+#EXTINF:3120 tvg-name="Espionnés par nos apps [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/gAEGHzuUb27vJJ5JakFtPR/940x530" group-title="50 - REPLAY ARTE - Enquêtes et société" type="movie",Espionnés par nos apps [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/123951-000-A/espionnes-par-nos-apps/ | disponibilité annoncée jusqu'au 2027-07-15
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/6b5ab196-25a6-40bb-9c8f-02c5342486c1/fr/XQ+KS+CHEV1/123951-000-A.m3u8
+#EXTINF:3531 tvg-name="L'oligarque et le marchand d'art (2/3) [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/augiEGEogRX73drP7ymDDB/940x530" group-title="50 - REPLAY ARTE - Enquêtes et société" type="movie",L'oligarque et le marchand d'art (2/3) [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/116313-002-A/l-oligarque-et-le-marchand-d-art-2-3/ | disponibilité annoncée jusqu'au 2031-04-26
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/1fd8c65a-dbde-47f1-85d9-580880107efe/fr/XQ+KS+CHEV1/116313-002-A.m3u8
+#EXTINF:1115 tvg-name="Sources – Russie : les dessous d’un embargo contourné [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/eHFRmwjjZ9jZaPTyA3YnZE/940x530" group-title="50 - REPLAY ARTE - Enquêtes et société" type="movie",Sources – Russie : les dessous d’un embargo contourné [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/126181-008-A/sources/ | disponibilité annoncée jusqu'au 2029-05-25
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/bd01a09c-e435-46a7-822f-5d5eba373e59/fr/XQ+KS+CHEV1/126181-008-A.m3u8
+#EXTINF:1609 tvg-name="Idée 3D – Neurosciences : que devient l’inconscient ? [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/9B2Xj6kb5DYAbPayy4NMpE/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Idée 3D – Neurosciences : que devient l’inconscient ? [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/111792-003-A/idee-3d/ | disponibilité annoncée jusqu'au 2028-04-07
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/231203092108/fr/XQ+KS+CHEV1/111792-003-A.m3u8
+#EXTINF:1486 tvg-name="Le Vortex – Sommes-nous aveugles à nos propres préjugés ? [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/rCTALM4qxtZGGvaWfWLdFE/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Le Vortex – Sommes-nous aveugles à nos propres préjugés ? [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/121342-001-A/le-vortex/ | disponibilité annoncée jusqu'au 2028-04-06
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/0c3587da-08c2-41de-a5be-f9286815d54b/fr/XQ+KS+CHEV1/121342-001-A.m3u8
+#EXTINF:1591 tvg-name="Psycho – Moi et l'obésité [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/UQzJ24Q7gUDmt6EpE9VfHA/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Psycho – Moi et l'obésité [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/128784-004-A/psycho/ | disponibilité annoncée jusqu'au 2033-10-31
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/b8fdc1e1-c28d-4772-b2ac-602b1659b37e/fr/XQ+KS+CHEV1/128784-004-A.m3u8
+#EXTINF:1578 tvg-name="Psycho – Moi, dépendant.e [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/jwzp39bnqiMDKxP5iLY24S/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Psycho – Moi, dépendant.e [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/105596-005-A/psycho/ | disponibilité annoncée jusqu'au 2031-06-30
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/c4a721fa-431c-40dd-8a3f-8621f2ec28c1/fr/XQ+KS+CHEV1/105596-005-A.m3u8
+#EXTINF:1552 tvg-name="Psycho – Moi, anxieux [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/hRJZWaFVwXRRGhQFXhJRcY/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Psycho – Moi, anxieux [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/086949-000-A/psycho/ | disponibilité annoncée jusqu'au 2030-10-31
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/cc9632e8-a675-48d1-96b9-6e1e8afdb231/fr/XQ+KS+CHEV1/086949-000-A.m3u8
+#EXTINF:1586 tvg-name="Psycho – Moi, dépressif [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/n4auSTYh39PZN8wRPMW3u7/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Psycho – Moi, dépressif [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/105596-002-A/psycho/ | disponibilité annoncée jusqu'au 2031-06-30
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/84b81403-2b60-45c5-91e6-c3e302aa8ace/fr/XQ+KS+CHEV1/105596-002-A.m3u8
+#EXTINF:1563 tvg-name="Psycho – Moi, sans attache [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/zHVJnrvejftdbCwQ8xRBEe/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Psycho – Moi, sans attache [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/105596-004-A/psycho/ | disponibilité annoncée jusqu'au 2031-06-30
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/5c89c79a-90a6-4c6c-b59b-11f2be26fc86/fr/XQ+KS+CHEV1/105596-004-A.m3u8
+#EXTINF:1555 tvg-name="Psycho – Moi, résilient [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/QjcrcRoF6e8RxV3GFyQbWh/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Psycho – Moi, résilient [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/096292-000-A/psycho/ | disponibilité annoncée jusqu'au 2030-10-31
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/69e86596-1fd1-4cc0-95e4-218d04479f47/fr/XQ+KS+CHEV1/096292-000-A.m3u8
+#EXTINF:1555 tvg-name="Unhappy – Sentir et toucher [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/5T2zNiAx88Xdsk6Ssdmpyn/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Unhappy – Sentir et toucher [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/123395-009-A/unhappy/ | disponibilité annoncée jusqu'au 2031-05-24
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/fc9b1a91-8010-4ae5-884b-86fa34c007a1/fr/XQ+KS+CHEV1/123395-009-A.m3u8
+#EXTINF:5338 tvg-name="Solitude, le mal d’une génération [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/VYhJpbAJrYqZmWDx2drLKW/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Solitude, le mal d’une génération [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/123953-000-A/solitude-le-mal-d-une-generation/ | disponibilité annoncée jusqu'au 2029-08-13
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/6de515dc-6df2-41a4-a0fd-f348d6792412/fr/XQ+KS+CHEV1/123953-000-A.m3u8
+#EXTINF:129 tvg-name="”Finding Connection”, être intime avec l'IA [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/rUMB2n4njQdWMhkytgjL4o/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",”Finding Connection”, être intime avec l'IA [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/134562-000-A/finding-connection-etre-intime-avec-l-ia/ | disponibilité annoncée jusqu'au 2027-08-13
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/3c39ae35-569f-4f48-91d6-c7ae71b0e773/fr/XQ+KS+CHEV1/134562-000-A.m3u8
+#EXTINF:1239 tvg-name="Sources – La milice hindoue de la terreur [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/NN3wcqFaxehfnt6wUbaaxN/940x530" group-title="50 - REPLAY ARTE - Enquêtes et société" type="movie",Sources – La milice hindoue de la terreur [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/129302-007-A/sources/ | disponibilité annoncée jusqu'au 2030-07-05
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/67683908-74dc-4525-b441-dfd433234905/fr/XQ+KS+CHEV1/129302-007-A.m3u8
+#EXTINF:1818 tvg-name="ARTE Regards – Championnat du monde de la frite à Arras [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/R9k2reMgjjiYRV5ZkLyQk4/940x530" group-title="50 - REPLAY ARTE - Voyages et vie pratique" type="movie",ARTE Regards – Championnat du monde de la frite à Arras [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/129973-024-A/arte-regards/ | disponibilité annoncée jusqu'au 2031-12-06
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/8d0579b9-847e-4c42-a656-37d824b0e281/fr/XQ+KS+CHEV1/129973-024-A.m3u8
+#EXTINF:641 tvg-name="Le dessous des images – Quand le Salvador exporte sa ”prison témoin” [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/xC5jRoR6qQYJ4EfpmGiegQ/940x530" group-title="50 - REPLAY ARTE - Enquêtes et société" type="movie",Le dessous des images – Quand le Salvador exporte sa ”prison témoin” [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/127395-119-A/le-dessous-des-images/ | disponibilité annoncée jusqu'au 2031-11-14
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/10c9daa4-ecfa-425f-832f-290c762247bb/fr/XQ+KS+CHEV1/127395-119-A.m3u8
+#EXTINF:3105 tvg-name="Sur les traces des castors de nos rivières [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/Lvwafe5faJ5WCoZKK3EDyY/940x530" group-title="50 - REPLAY ARTE - Nature, animaux et jardin" type="movie",Sur les traces des castors de nos rivières [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/127015-000-A/sur-les-traces-des-castors-de-nos-rivieres/ | disponibilité annoncée jusqu'au 2027-03-06
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/8a160c6a-0ea2-40b4-9cab-94a69313587c/fr/XQ+KS+CHEV1/127015-000-A.m3u8
+#EXTINF:3123 tvg-name="La mort au bout des crocs – Serpents venimeux d’Afrique [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/vjqdkGYSnjQ2CjkkYPcny3/940x530" group-title="50 - REPLAY ARTE - Nature, animaux et jardin" type="movie",La mort au bout des crocs – Serpents venimeux d’Afrique [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/109371-000-F/la-mort-au-bout-des-crocs/ | disponibilité annoncée jusqu'au 2027-03-06
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/6ee0bf24-c703-4b6b-8b6a-9076734cc5ea/fr/XQ+KS+CHEV1/109371-000-F.m3u8
+#EXTINF:2587 tvg-name="Le caniche [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/rKz6mAjUsGECj4B4oMCCwV/940x530" group-title="50 - REPLAY ARTE - Nature, animaux et jardin" type="movie",Le caniche [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/128771-000-A/le-caniche/ | disponibilité annoncée jusqu'au 2027-02-24
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/c995b467-9dcc-460d-8e9d-918e4aecd5f9/fr/XQ+KS+CHEV1/128771-000-A.m3u8
+#EXTINF:3131 tvg-name="Les métamorphoses des glaces polaires – Un défi pour les écosystèmes [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/Bo4Cg9mMQQhEBTNAPksMrP/940x530" group-title="50 - REPLAY ARTE - Nature, animaux et jardin" type="movie",Les métamorphoses des glaces polaires – Un défi pour les écosystèmes [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/116011-000-A/les-metamorphoses-des-glaces-polaires/ | disponibilité annoncée jusqu'au 2028-12-31
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/62180921-0374-4647-acfe-65803b1521f0/fr/XQ+KS+CHEV1/116011-000-A.m3u8
+#EXTINF:3298 tvg-name="120 jours avec un rein de cochon – La promesse des xénogreffes ? [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/ytbdtwhS4WWrAkqWufvTaL/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",120 jours avec un rein de cochon – La promesse des xénogreffes ? [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/122698-000-A/120-jours-avec-un-rein-de-cochon/ | disponibilité annoncée jusqu'au 2028-03-25
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/28915173-ec8c-42ba-854f-0a379a49d6d8/fr/XQ+KS+CHEV1/122698-000-A.m3u8
+#EXTINF:647 tvg-name="Voyages au pays des maths – L’hypothèse de Riemann [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/RnJjnCwNPrwD3APS9WnU5H/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Voyages au pays des maths – L’hypothèse de Riemann [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/097454-011-A/voyages-au-pays-des-maths/ | disponibilité annoncée jusqu'au 2028-04-05
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/ff33c7fd-4b51-4d3f-9b6a-4c8a83217b49/fr/XQ+KS+CHEV1/097454-011-A.m3u8
+#EXTINF:3152 tvg-name="U-Boot, la menace fantôme – Les coulisses de l'histoire [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/MQikDWWmYAMNqVvL8iEi3L/940x530" group-title="50 - REPLAY ARTE - Histoire et découvertes" type="movie",U-Boot, la menace fantôme – Les coulisses de l'histoire [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/117733-000-A/u-boot-la-menace-fantome/ | disponibilité annoncée jusqu'au 2027-05-29
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/eafa3640-0d98-4251-88d5-5fd7657672d5/fr/XQ+KS+CHEV1/117733-000-A.m3u8
+#EXTINF:5206 tvg-name="En Italie, au temps de la peste noire [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/YuoHQHpVQsHqAWEHTFEZDS/940x530" group-title="50 - REPLAY ARTE - Histoire et découvertes" type="movie",En Italie, au temps de la peste noire [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/119534-000-A/en-italie-au-temps-de-la-peste-noire/ | disponibilité annoncée jusqu'au 2030-05-31
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/50b6848b-e118-4dd6-8f7c-e9aa8e8f6b2a/fr/XQ+KS+CHEV1/119534-000-A.m3u8
+#EXTINF:3125 tvg-name="360° Reportage – Népal, les mandalas de sable [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/KFjHrgbXCSZSeJtvzioS7n/940x530" group-title="50 - REPLAY ARTE - Voyages et vie pratique" type="movie",360° Reportage – Népal, les mandalas de sable [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/117728-003-F/360-reportage/ | disponibilité annoncée jusqu'au 2027-09-05
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/e49bdc21-fb1a-4a92-af65-0718527e1882/fr/XQ+KS+CHEV1/117728-003-F.m3u8
+#EXTINF:624 tvg-name="Le dessous des images – La manif, cette scène révolutionnaire [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/hHKdvVE9cm27B6pibEp8e5/940x530" group-title="50 - REPLAY ARTE - Enquêtes et société" type="movie",Le dessous des images – La manif, cette scène révolutionnaire [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/127395-118-A/le-dessous-des-images/ | disponibilité annoncée jusqu'au 2031-11-12
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/e269eeca-a815-467b-9c29-e568116511a3/fr/XQ+KS+CHEV1/127395-118-A.m3u8
+#EXTINF:633 tvg-name="Le dessous des images – Quand l'IA multiplie les charlatans de la médecine [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/z92pHweeekgRLpaRtz9dhE/940x530" group-title="50 - REPLAY ARTE - Enquêtes et société" type="movie",Le dessous des images – Quand l'IA multiplie les charlatans de la médecine [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/127395-099-A/le-dessous-des-images/ | disponibilité annoncée jusqu'au 2031-10-11
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/abf57b7f-2d2d-4a9c-a15f-42ea2076b8e4/fr/XQ+KS+CHEV1/127395-099-A.m3u8
+#EXTINF:1486 tvg-name="Syrie : filmer après Assad – ARTE Reportage [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/DydtvC57mPVS3Eumfvsi4H/940x530" group-title="50 - REPLAY ARTE - Enquêtes et société" type="movie",Syrie : filmer après Assad – ARTE Reportage [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/132249-000-A/syrie-filmer-apres-assad/ | disponibilité annoncée jusqu'au 2029-06-24
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/c7a9591e-ef5f-4bb0-9084-c6b21b819a05/fr/XQ+KS+CHEV1/132249-000-A.m3u8
+#EXTINF:1463 tvg-name="Alberta : forever Canadians – ARTE Reportage [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/epfGyeUJUHHQ2Qh45vpri6/940x530" group-title="50 - REPLAY ARTE - Enquêtes et société" type="movie",Alberta : forever Canadians – ARTE Reportage [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/135320-000-A/alberta-forever-canadians/ | disponibilité annoncée jusqu'au 2036-12-02
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/6f612125-e96c-4095-8d0f-97550317a173/fr/XQ+KS+CHEV1/135320-000-A.m3u8
+#EXTINF:3648 tvg-name="Sapiens et le pouvoir des histoires [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/RfxtoQsgCqnvun8qbWYG43/940x530" group-title="50 - REPLAY ARTE - Histoire et découvertes" type="movie",Sapiens et le pouvoir des histoires [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/123894-000-A/sapiens-et-le-pouvoir-des-histoires/ | disponibilité annoncée jusqu'au 2027-03-10
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/27e9f20b-272d-414d-aee3-a73c14d7f721/fr/XQ+KS+CHEV1/123894-000-A.m3u8
+#EXTINF:2598 tvg-name="La pieuvre géante du Pacifique [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/RBRABr3QwcB6Ganq5hZtiY/940x530" group-title="50 - REPLAY ARTE - Nature, animaux et jardin" type="movie",La pieuvre géante du Pacifique [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/086928-000-A/la-pieuvre-geante-du-pacifique/ | disponibilité annoncée jusqu'au 2027-01-02
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/dae5535a-9b3c-4dca-abb3-428c254a5233/fr/XQ+KS+CHEV1/086928-000-A.m3u8
+#EXTINF:5414 tvg-name="Enquête au cœur de la jungle colombienne – Le secret des hommes-jaguars [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/hwte4p2NyPyDVYvRczKT8S/940x530" group-title="50 - REPLAY ARTE - Histoire et découvertes" type="movie",Enquête au cœur de la jungle colombienne – Le secret des hommes-jaguars [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/128025-000-A/enquete-au-coeur-de-la-jungle-colombienne/ | disponibilité annoncée jusqu'au 2027-03-05
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/88ed3c72-11eb-4678-92b5-1d842689e090/fr/XQ+KS+CHEV1/128025-000-A.m3u8
+#EXTINF:1319 tvg-name="Que gagne-t-on à ne plus faire ? – Les Idées larges avec Aurélien Berlan [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/V7ke48zUNMKK29gd8XSPPe/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Que gagne-t-on à ne plus faire ? – Les Idées larges avec Aurélien Berlan [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/130515-010-A/que-gagne-t-on-a-ne-plus-faire/ | disponibilité annoncée jusqu'au 2031-12-04
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/f5147ee2-924b-4949-a498-fc1070ade16c/fr/XQ+KS+CHEV1/130515-010-A.m3u8
+#EXTINF:1789 tvg-name="ARTE Regards – Des légumes géants dans le potager [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/odTqD9HLWjpgmCxUDgRTha/940x530" group-title="50 - REPLAY ARTE - Nature, animaux et jardin" type="movie",ARTE Regards – Des légumes géants dans le potager [ARTE]
+#SOURCE: https://www.arte.tv/fr/videos/134335-002-A/arte-regards/ | disponibilité annoncée jusqu'au 2031-12-09
+https://manifest-arte.akamaized.net/api/manifest/v1/Generate/84fcca08-49de-48e5-af45-eefeb668bbff/fr/XQ+KS+CHEV1/134335-002-A.m3u8
+#EXTINF:531 tvg-name="Le nuage était sous nos pieds [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/bee2d01a-1fa9-42d2-bdb1-5d7a6ba681dd.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Le nuage était sous nos pieds [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/de65ca2c-8806-4944-a2aa-19acffb350f7 | Attribution - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/de65ca2c-8806-4944-a2aa-19acffb350f7/b377d59e-c39c-437a-9518-c825d6bf90cf-720.m3u8
+#EXTINF:812 tvg-name="Solidarité sous surveillance [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/d811856f-ed41-4f27-9394-dec05aaba3ba.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Solidarité sous surveillance [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/823becf5-01cb-4678-a299-1d7f0ad1ac5f | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/823becf5-01cb-4678-a299-1d7f0ad1ac5f/6ae72a8d-1061-4e42-a048-94719eca37f9-720.m3u8
+#EXTINF:920 tvg-name="Les florescentes [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/5c905e6e-4cf5-4e6a-95f7-6ac6c072d230.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Les florescentes [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/0623029b-868b-4e97-8345-e4cbabe43a5b | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/0623029b-868b-4e97-8345-e4cbabe43a5b/fdb782cb-d1df-4a2d-8c0b-d748338d2905-720.m3u8
+#EXTINF:1313 tvg-name="Mostar [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/cf66745a-6c29-4f52-8837-ca7eeedc4fa9.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Mostar [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/5eac0a71-56dd-47c4-890d-f220c251fb73 | Attribution - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/5eac0a71-56dd-47c4-890d-f220c251fb73/44c200a0-23e1-4ae8-9c8d-2cbf4cf9ee7a-540.m3u8
+#EXTINF:475 tvg-name="A l'horizon des évènements [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/a8bd77c0-0805-413d-af1f-13cf0970d593.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",A l'horizon des évènements [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/b549bd1b-7f2d-465a-bae6-b7da40cb56fd | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/b549bd1b-7f2d-465a-bae6-b7da40cb56fd/0d2b5635-1993-4c80-a612-ee9c28b1b1e2-720.m3u8
+#EXTINF:659 tvg-name="Scène de ménage chez les gauchistes [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/b769312c-7e32-43d0-89e1-764c9df505cf.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Scène de ménage chez les gauchistes [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/7c70282e-d1b7-411f-8e20-0502402787cd | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/7c70282e-d1b7-411f-8e20-0502402787cd/37dc0cb1-b53b-4433-8c9e-3f3157d3136e-480.m3u8
+#EXTINF:797 tvg-name="Comme une trace de rouge sur mon bleu de travail [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/06a6527c-01d3-426c-bac1-b485227259e5.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Comme une trace de rouge sur mon bleu de travail [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/cae958b3-8f25-48de-a1f0-334126d937c3 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/cae958b3-8f25-48de-a1f0-334126d937c3/0191166d-8464-4fcf-9c49-8f5be3544d96-720.m3u8
+#EXTINF:459 tvg-name="On a les épinards mais il nous manque le beurre [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/3a63dae9-b78a-4e9b-b233-7b4d47da0f90.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",On a les épinards mais il nous manque le beurre [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/b1e136c7-69e2-474d-89c6-d900f0155cce | Attribution - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/b1e136c7-69e2-474d-89c6-d900f0155cce/57c75a03-e614-4e98-8749-b939dbba8af6-720.m3u8
+#EXTINF:1048 tvg-name="Noailles le nid d’abeilles [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/205515ce-12c7-4e59-9cc8-651c22711dcd.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Noailles le nid d’abeilles [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/7908cba3-ac3d-426a-844d-cff37f990055 | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/7908cba3-ac3d-426a-844d-cff37f990055/567cdbdc-d426-4f50-afa0-6eded9cb2b58-720.m3u8
+#EXTINF:1137 tvg-name="Sous les paillettes la marge [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/502d59d6-35db-46f7-9f2f-0fc63fbd3d83.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Sous les paillettes la marge [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/b50676a4-5bf4-4dcb-b2ee-725350671f48 | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/b50676a4-5bf4-4dcb-b2ee-725350671f48/6f9ab55c-763e-433d-87ef-d51cb5eaf0a4-720.m3u8
+#EXTINF:3885 tvg-name="Marges de manœuvre [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/07e68106-ca72-4852-9937-62eb63773dae.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Marges de manœuvre [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/387503a0-267e-42ee-9b31-3377dc8f5f60 | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/387503a0-267e-42ee-9b31-3377dc8f5f60/01561070-dcaf-495f-b802-36369956aaa5-720.m3u8
+#EXTINF:1820 tvg-name="Jamais sans toi mon toit [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/0156d796-25fe-4498-bc06-00b553976389.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Jamais sans toi mon toit [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/bd39b2c3-7b9b-4450-a560-8bad4f2b50ac | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/bd39b2c3-7b9b-4450-a560-8bad4f2b50ac/51ba40b0-5ce8-4074-b588-64f3720afa88-576.m3u8
+#EXTINF:507 tvg-name="Prebloc [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/7446396a-be16-4a84-8b5e-b0daab9d6f42.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Prebloc [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/da554bb9-9854-4c3b-9a78-235d740d2e4a | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/da554bb9-9854-4c3b-9a78-235d740d2e4a/53b5ebda-024e-43e9-a539-f895b51211fa-720.m3u8
+#EXTINF:2251 tvg-name="Pas sans elles [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/18b87df5-e87c-4d57-877b-e67a4601b766.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Pas sans elles [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/ac64d1ec-993d-48e3-a81c-8a37f084e665 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/ac64d1ec-993d-48e3-a81c-8a37f084e665/cf971284-e435-483b-8431-030a0d754d36-720.m3u8
+#EXTINF:2367 tvg-name="Travailler dans le noir [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/ac81bcc7-22d0-42ad-94c2-f58a29931419.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Travailler dans le noir [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/b786f91f-62ce-4ba6-bd92-72a5c43ecef2 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/b786f91f-62ce-4ba6-bd92-72a5c43ecef2/4da457fa-075e-406d-b58c-5e7a4b950187-720.m3u8
+#EXTINF:2062 tvg-name="L'aqua sala [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/bff35e15-0ffd-413c-acef-60d960ee0dcd.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",L'aqua sala [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/9b170fd1-df19-42c8-8e28-369bf34f17e6 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/9b170fd1-df19-42c8-8e28-369bf34f17e6/b94bfc88-3564-402f-a9c3-b9f5f5948b7b-720.m3u8
+#EXTINF:1785 tvg-name="L'illusion du grand Boza [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/438b494a-fd7a-4482-b58a-e053eb9708ed.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",L'illusion du grand Boza [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/486ef90c-d32f-4f83-ac59-2d00354462d2 | Attribution - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/486ef90c-d32f-4f83-ac59-2d00354462d2/5cb13edc-2807-49ee-8b27-5ebc8ada3860-720.m3u8
+#EXTINF:851 tvg-name="Visite au palais [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/1e914f17-4550-4970-bcda-6cff499728b5.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Visite au palais [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/8c2d6f11-fdce-47e4-bed2-edcb22ba95a5 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/8c2d6f11-fdce-47e4-bed2-edcb22ba95a5/2e5c0d1a-0e7b-4a51-a1c0-865d3d562376-720.m3u8
+#EXTINF:2094 tvg-name="Sans lendemain [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/fb157f10-a1fa-470c-8241-d6208ed7e27b.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Sans lendemain [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/9dfa721c-cf8e-4b9b-8b31-890010dc4be2 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/9dfa721c-cf8e-4b9b-8b31-890010dc4be2/329fb8d4-c35e-4bbd-beff-5ff9e179d556-720.m3u8
+#EXTINF:520 tvg-name="3 rue Pierre Curie [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/f6372a81-c7f8-4ed9-97b7-978dfc5988f1.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",3 rue Pierre Curie [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/59b3b810-cd30-4e24-9b2c-927438eb8221 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/59b3b810-cd30-4e24-9b2c-927438eb8221/c109a3f7-8f60-4685-8099-06c1e369346b-720.m3u8
+#EXTINF:691 tvg-name="La Grée [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/d8916295-4d28-4d9d-8559-527e5723cec4.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",La Grée [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/5036261a-ad8d-4942-ae03-8cc6407263e2 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/5036261a-ad8d-4942-ae03-8cc6407263e2/2be9db1d-24d0-482c-a2cc-28d0f5108cb1-720.m3u8
+#EXTINF:2216 tvg-name="Livrer bataille [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/684cb7a8-1742-4c62-b2f6-f3d09c65b771.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Livrer bataille [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/0d3b48bf-d00d-42f2-813b-58d9c2d72ca5 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/0d3b48bf-d00d-42f2-813b-58d9c2d72ca5/9fabdcaf-f3ab-46fe-b9ba-63d273e5c657-720.m3u8
+#EXTINF:3619 tvg-name="317 [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/1097fe64-766f-4521-89c0-6ee8e0a7591b.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",317 [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/8d5146f6-c4a7-4b1a-879c-bcadfe58d8c5 | Attribution
+https://videos.domainepublic.net/static/streaming-playlists/hls/8d5146f6-c4a7-4b1a-879c-bcadfe58d8c5/2e0bb0b2-248f-440b-b1a0-dcfaf50250c8-720.m3u8
+#EXTINF:333 tvg-name="How men propose [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/99fff987-81c3-4ffd-94a0-ec38b48b5945.jpg" group-title="52 - FILMS LIBRES FR" type="movie",How men propose [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/6940b00a-5e0c-4e54-8c00-06e1686b12fc | Public Domain Dedication
+https://videos.domainepublic.net/static/streaming-playlists/hls/6940b00a-5e0c-4e54-8c00-06e1686b12fc/3ff58468-0fc8-4f8c-bbce-9aad1218967b-720.m3u8
+#EXTINF:3069 tvg-name="Briser le silence des amphis [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/de4bf0c2-dc6a-46b6-9bc6-33df85efe6a1.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Briser le silence des amphis [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/53f60c85-46fc-42cc-9dee-80472f7c47d5 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/53f60c85-46fc-42cc-9dee-80472f7c47d5/faf7f4ce-320c-4ee8-a3e8-8f30f3bb2840-720.m3u8
+#EXTINF:801 tvg-name="Pascale [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/510857c1-6576-4a63-9df4-7a0653d5d2c2.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Pascale [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/fd0ef8c4-396a-4d37-899c-e2552fd00dc6 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/fd0ef8c4-396a-4d37-899c-e2552fd00dc6/847dc89c-fc2a-4cf3-b8ef-0fa8c71f53af-720.m3u8
+#EXTINF:385 tvg-name="Pub partout ! [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/333f8800-1e29-484e-9b54-8b2278f36ab7.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Pub partout ! [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/89039c35-933e-4c88-81b4-5a5a83d1be31 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/89039c35-933e-4c88-81b4-5a5a83d1be31/65df7511-eb85-4760-986a-bb64a127f4e8-720.m3u8
+#EXTINF:1799 tvg-name="Otium vitae [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/82027e87-f0dc-4626-9800-850363b1e21f.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Otium vitae [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/a724efd1-d5f9-46c9-9cc8-bd401df17f31 | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/a724efd1-d5f9-46c9-9cc8-bd401df17f31/52ba77f8-bfab-4c62-a1b3-ca3f67c168a2-720.m3u8
+#EXTINF:1388 tvg-name="Bouddha en quechua [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/e59d4e39-dfe7-45a2-a566-4b5ff6e2f51b.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Bouddha en quechua [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/34bc55cc-dd68-4f42-9326-d27e0c034cfd | Attribution - Non Commercial
+https://videos.domainepublic.net/static/streaming-playlists/hls/34bc55cc-dd68-4f42-9326-d27e0c034cfd/3c7e6d24-3e64-4fcd-9d82-419139587b19-720.m3u8
+#EXTINF:4954 tvg-name="Rassine monmon, papa. Tome1 : ce passé qui ne passe pas ... [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/2cde6fad-3432-481f-b12d-9a4d3df6980f.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Rassine monmon, papa. Tome1 : ce passé qui ne passe pas ... [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/22a0c963-d66c-4c09-b6d4-865b6b55f41f | Attribution - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/22a0c963-d66c-4c09-b6d4-865b6b55f41f/058b23a7-67f2-4a29-98d7-74185fed5b96-480.m3u8
+#EXTINF:630 tvg-name="Sprite fright [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/4a0530db-61c1-4936-a508-6c40414e9c19.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Sprite fright [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/3321ad7f-5254-41f3-82cd-d2c59bd0a124 | Attribution
+https://videos.domainepublic.net/static/streaming-playlists/hls/3321ad7f-5254-41f3-82cd-d2c59bd0a124/e525bbca-3296-4b64-886f-8d1801e3a937-720.m3u8
+#EXTINF:4171 tvg-name="Le sens de l'effort [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/36f8a041-f472-480b-93ce-affb27f290ab.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Le sens de l'effort [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/a4e9acf5-04b8-48ee-bcd1-7deada295f33 | Attribution - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/a4e9acf5-04b8-48ee-bcd1-7deada295f33/ab53b9a8-f420-4d37-aca2-8f6c0590e9d1-360.m3u8
+#EXTINF:401 tvg-name="Don’t christ mess [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/3995e4af-97f6-4f6c-a2bd-a5c37877dcff.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Don’t christ mess [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/ac69f40c-ada4-4d63-9542-ce7e133acf8f | Attribution - Non Commercial
+https://videos.domainepublic.net/static/streaming-playlists/hls/ac69f40c-ada4-4d63-9542-ce7e133acf8f/e2ad77f2-8ae7-4d8b-a504-0ef63b572864-720.m3u8
+#EXTINF:4846 tvg-name="Le père noël contre les martiens [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/fea9626d-a65d-40d6-8ef2-017c5da8a2e3.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Le père noël contre les martiens [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/c6449c3a-2724-4f1f-a23e-171516e46f3b | Public Domain Dedication
+https://videos.domainepublic.net/static/streaming-playlists/hls/c6449c3a-2724-4f1f-a23e-171516e46f3b/25b49cd0-bee0-47f9-8c54-499a855b4995-720.m3u8
+#EXTINF:5885 tvg-name="Toucher la terre [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/8372368a-7670-4115-9c3b-624638ffcbf3.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Toucher la terre [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/3455bae6-c5e7-4467-a1bc-16a9da69e46a | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/3455bae6-c5e7-4467-a1bc-16a9da69e46a/813c1ea6-327e-44ac-96ab-8342f208f3af-720.m3u8
+#EXTINF:3431 tvg-name="LoL – Logiciel libre, une affaire sérieuse [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/b2cb3d26-b82c-423d-b695-bb5708376249.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",LoL – Logiciel libre, une affaire sérieuse [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/cd3e9b26-0ad8-4437-b8d3-0b7b80136824 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/cd3e9b26-0ad8-4437-b8d3-0b7b80136824/27ff6d53-175b-4834-b0bd-9ea96848ee99-720.m3u8
+#EXTINF:497 tvg-name="Mobile futile [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/acf6cf3c-98ff-4d72-972e-f0aa89b3c8e7.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Mobile futile [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/ce8b1c89-9ee9-45da-bae1-426a7cbc3c1f | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/ce8b1c89-9ee9-45da-bae1-426a7cbc3c1f/fa945513-3911-4224-84de-a6c9be1e141d-720.m3u8
+#EXTINF:803 tvg-name="Aux confins [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/68df6f2e-6185-4b6b-b1c6-9f85454d8c0e.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Aux confins [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/4682e88e-50fb-4f0f-b70c-7206a973cbe7 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/4682e88e-50fb-4f0f-b70c-7206a973cbe7/2b74c97a-a262-47ee-9ea9-507a5dc6da4d-720.m3u8
+#EXTINF:4908 tvg-name="Le grand ordinaire [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/8b08fce4-008c-4de4-aa9c-b02f38f0cc30.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Le grand ordinaire [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/768d5acd-8314-4500-8b8c-943fc0feaf1b | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/768d5acd-8314-4500-8b8c-943fc0feaf1b/5981177e-1e51-4937-8487-5ec15e04ad7e-720.m3u8
+#EXTINF:505 tvg-name="L'or gris [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/6914a4d5-e922-4b84-beb5-3e9d65495081.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",L'or gris [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/e084442f-0729-4930-9b4e-75c9179ba77d | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/e084442f-0729-4930-9b4e-75c9179ba77d/8475c426-08a8-45b2-bb55-7f29c1dc3107-720.m3u8
+#EXTINF:4802 tvg-name="Tu t'occuperas des chiens [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/f43b6578-2b53-4d22-bca8-be8a0062231a.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Tu t'occuperas des chiens [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/3fc7cba9-c629-4c5f-896a-5fe2a602368c | Attribution - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/3fc7cba9-c629-4c5f-896a-5fe2a602368c/7ee53bd9-4bfd-49eb-a2a5-2d74c8f7440f-720.m3u8
+#EXTINF:1065 tvg-name="Jamais sans ma visseuse [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/1a29e17f-4fce-44ee-8adb-a7b6b0aa244e.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Jamais sans ma visseuse [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/48e26f77-57a5-4abd-b05d-a3de0940f95b | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/48e26f77-57a5-4abd-b05d-a3de0940f95b/a3d3d0c8-185e-445d-b5be-bab6d1de78af-720.m3u8
+#EXTINF:626 tvg-name="Genre, t’es qui là ? [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/40fa8698-25eb-4d2a-9a27-7db05639b0a8.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Genre, t’es qui là ? [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/f0ca1d5f-1fc0-4438-b5bd-526588bfb853 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/f0ca1d5f-1fc0-4438-b5bd-526588bfb853/933b2673-1ee2-4b3c-8aa5-253049dd88e9-720.m3u8
+#EXTINF:730 tvg-name="Fais-moi la bise [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/57229b32-3bfc-4ce7-9525-0fd0be03264f.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Fais-moi la bise [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/e1e490bb-775e-4228-885f-3591c086e713 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/e1e490bb-775e-4228-885f-3591c086e713/b9424062-fe42-45ab-a26c-66ee793b8ee5-720.m3u8
+#EXTINF:365 tvg-name="La clandestine [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/b4dac19f-562d-49f1-9826-5acb1a7c156f.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",La clandestine [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/a49aed6a-1fdd-47d8-89e7-f37fcab29314 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/a49aed6a-1fdd-47d8-89e7-f37fcab29314/9b430c8c-d97d-4c90-a48a-9d25050310db-480.m3u8
+#EXTINF:1080 tvg-name="J**** [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/aed212c4-f408-4748-950d-30ec65106786.jpg" group-title="52 - FILMS LIBRES FR" type="movie",J**** [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/7a97d17a-a0b8-4cc0-8391-8e046b41a5f7 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/7a97d17a-a0b8-4cc0-8391-8e046b41a5f7/4276a895-328e-4001-bf70-ef8adf165e1c-720.m3u8
+#EXTINF:731 tvg-name="Carnaval à Crest, le réveil du monstre ! [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/b416b45f-08cd-4835-bc0a-f84c072e1130.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Carnaval à Crest, le réveil du monstre ! [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/5c55e7e0-5fb2-4b01-889d-af05c8498e02 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/5c55e7e0-5fb2-4b01-889d-af05c8498e02/1ff684cb-4818-4ac0-9e21-666a744a4c54-720.m3u8
+#EXTINF:1116 tvg-name="Veille [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/5dce7fd1-6a78-4d29-a5bb-c41fe2c92537.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Veille [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/3f864f99-74b8-42fa-aeb5-7257b3c36a3d | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/3f864f99-74b8-42fa-aeb5-7257b3c36a3d/253d72c2-316a-48be-8a30-c13adb020e97-720.m3u8
+#EXTINF:342 tvg-name="Scène de crime [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/c8861a30-3b0b-4b1f-ab88-a3c26cb1c452.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Scène de crime [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/9dce3400-391b-44a4-8caf-f36c1cb4c00c | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/9dce3400-391b-44a4-8caf-f36c1cb4c00c/b0a8929f-09d4-42e5-b14e-07faa2f54031-360.m3u8
+#EXTINF:720 tvg-name="Deux ans à Belmarsh [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/2c18681a-fba0-4e96-a54d-628e29b18875.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Deux ans à Belmarsh [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/911aa06f-01fe-4977-b6d3-ff2d3183692a | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/911aa06f-01fe-4977-b6d3-ff2d3183692a/cb33b3d3-df55-4d42-9249-7a6312baf675-720.m3u8
+#EXTINF:654 tvg-name="Elephants dream [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/0dd9b7a2-46ca-460f-bf63-260f4e5c8995.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Elephants dream [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/27f463b7-1112-4395-bd03-f7b48bd0c979 | Attribution
+https://videos.domainepublic.net/static/streaming-playlists/hls/27f463b7-1112-4395-bd03-f7b48bd0c979/064052ce-c6d4-4aa5-aff2-00162cefdd58-720.m3u8
+#EXTINF:1133 tvg-name="Deux traces d’ailleurs à la place des yeux [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/b66eba55-4a31-4657-83bd-2f5e39e8b771.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Deux traces d’ailleurs à la place des yeux [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/b7658d44-0afb-4d8b-bbad-2c9c2930f866 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/b7658d44-0afb-4d8b-bbad-2c9c2930f866/680cef0b-b94d-4dfe-acdc-09764b107ba1-576.m3u8
+#EXTINF:1833 tvg-name="Tonus confiance [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/0ea15fa9-eba3-4c80-a03e-39944d323fe9.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Tonus confiance [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/2cd0b4bd-bb0d-45d2-b604-ae6ff6de539e | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/2cd0b4bd-bb0d-45d2-b604-ae6ff6de539e/4006f731-1756-4015-8472-505f1e1455ea-720.m3u8
+#EXTINF:764 tvg-name="Le Nobel chevelu [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/3cde4338-df7b-446b-aa21-21b3910b3967.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Le Nobel chevelu [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/5dd9b0f2-47f8-4513-b626-abd557065a90 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/5dd9b0f2-47f8-4513-b626-abd557065a90/0eca3d4c-2bf8-42a8-8cb6-1b4ff1b76b5a-720.m3u8
+#EXTINF:360 tvg-name="+96 [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/606d51b5-f4f0-44dd-8c9f-a8f6d6351ef1.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",+96 [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/5c0cd19c-5de8-4286-92e5-d6834632fcd3 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/5c0cd19c-5de8-4286-92e5-d6834632fcd3/908cdad2-5a4d-4ca0-b8f3-e1096af4dadd-720.m3u8
+#EXTINF:763 tvg-name="A nos cantines [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/6cbf8301-0860-46dd-82b4-ed0fc49ed01a.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",A nos cantines [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/208f2f5f-26b4-49e1-9d87-310b4d0a666d | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/208f2f5f-26b4-49e1-9d87-310b4d0a666d/b5fde795-ed09-4673-8e63-befd268227b3-720.m3u8
+#EXTINF:1842 tvg-name="Contretemps [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/a46eefe6-9519-4aa0-a81b-4ca81765c2e8.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Contretemps [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/e93aca84-5fff-485f-8b4c-2026e6abd5db | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/e93aca84-5fff-485f-8b4c-2026e6abd5db/f863d79e-8029-40ad-bbf8-fa20f254b5b1-720.m3u8
+#EXTINF:608 tvg-name="Missing Halloween [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/1cf4804e-bb2a-45af-bcc0-01e71c84be06.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Missing Halloween [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/c90598e9-5bd4-440a-b746-e133ccec4f96 | Attribution
+https://videos.domainepublic.net/static/streaming-playlists/hls/c90598e9-5bd4-440a-b746-e133ccec4f96/f2d9d8f5-d4fb-4886-a3ef-d7440114e104-720.m3u8
+#EXTINF:485 tvg-name="17oct61 [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/dcbd8a0f-58f9-4364-a54a-e47b1171f131.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",17oct61 [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/2fded107-164f-46cf-a1ac-44db8193aba5 | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/2fded107-164f-46cf-a1ac-44db8193aba5/03e61822-3109-4545-b84a-efb0107d77b4-360.m3u8
+#EXTINF:572 tvg-name="Un Soir [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/6a144e40-29a0-4065-8539-78b6ec2ab6b3.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Un Soir [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/4c86ad8f-f6e1-4ce2-8ae6-cebf2cbb0d41 | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/4c86ad8f-f6e1-4ce2-8ae6-cebf2cbb0d41/74b3600e-d535-4849-9359-60c79434438d-720.m3u8
+#EXTINF:2303 tvg-name="Nous, les domestiques modernes [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/4bb9389d-1cc8-42eb-961c-4e9227a2b0f5.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Nous, les domestiques modernes [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/eaf29c97-40eb-4500-a205-60fabc0d6790 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/eaf29c97-40eb-4500-a205-60fabc0d6790/2f8ee3f4-f3ac-41de-86aa-d42084b010a0-720.m3u8
+#EXTINF:1532 tvg-name="L’invitée familière [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/b5cca6ee-4d03-442e-9169-9e44fd2ce692.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",L’invitée familière [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/f8914a82-d0f5-44bd-8270-468f0de99fc2 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/f8914a82-d0f5-44bd-8270-468f0de99fc2/0e5f1483-f5a3-4b3f-86ad-acdd83979e3d-720.m3u8
+#EXTINF:4995 tvg-name="La Parade, ou la vie en pull bleu [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/4590aef7-c032-45c8-a4dd-d6370691b66a.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",La Parade, ou la vie en pull bleu [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/39d6c873-58c5-450d-8ef3-f523863b6279 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/39d6c873-58c5-450d-8ef3-f523863b6279/14cf3d16-3515-4ed8-82bb-d9a093f39e19-720.m3u8
+#EXTINF:798 tvg-name="De rien [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/52597a8f-74be-4354-9545-9d621a22d301.jpg" group-title="52 - FILMS LIBRES FR" type="movie",De rien [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/04003416-6074-4889-812c-30418e71609a | Attribution - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/04003416-6074-4889-812c-30418e71609a/9c670e5a-b07b-47d8-953d-fa9731ca9f44-720.m3u8
+#EXTINF:1213 tvg-name="Marseille, capitale de la rupture [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/03caa18e-bb3a-490e-adeb-7feb097fed23.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Marseille, capitale de la rupture [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/46c46791-c348-4b8d-988c-87d26e9a2338 | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/46c46791-c348-4b8d-988c-87d26e9a2338/f044f6fa-cc0d-41b6-beca-cfb3a8b9a2c1-720.m3u8
+#EXTINF:5328 tvg-name="Enfermés vivants [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/67a2b4f3-3241-4296-ae0f-ced802e1641b.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Enfermés vivants [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/f75c8023-d68e-4e4e-9402-69842fcce1e4 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/f75c8023-d68e-4e4e-9402-69842fcce1e4/ade400d1-00ad-4934-b620-ba2a43c91803-360.m3u8
+#EXTINF:7000 tvg-name="Diseponti, des murs et des fissures [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/f626dac0-812e-4fe8-b993-2de0585e62d2.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Diseponti, des murs et des fissures [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/d9d1f3b9-6a6a-4bd3-bdd8-ab2a4b634a9b | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/d9d1f3b9-6a6a-4bd3-bdd8-ab2a4b634a9b/7a947436-b051-41b9-895a-0b45ed74795f-720.m3u8
+#EXTINF:1127 tvg-name="Météores [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/5ba4e52a-0552-4f3b-bf6d-271cd115a5db.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Météores [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/ae2ed47d-abf5-4ed5-b4ab-73ee894198d9 | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/ae2ed47d-abf5-4ed5-b4ab-73ee894198d9/ea31e034-4573-468d-864e-a92ea0de2e74-720.m3u8
+#EXTINF:2669 tvg-name="Zéro de conduite [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/f7b948ad-5078-4e21-98c5-6bfff1baeaca.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Zéro de conduite [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/60e65759-0960-449e-8424-3cad103a3c6d | Public Domain Dedication
+https://videos.domainepublic.net/static/streaming-playlists/hls/60e65759-0960-449e-8424-3cad103a3c6d/4c58856d-e890-4c53-93a1-b9ca574b3763-720.m3u8
+#EXTINF:1575 tvg-name="Dynamique et motivé [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/f9a5011c-5bf0-423b-a261-bd8745b99e16.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Dynamique et motivé [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/2d36b8d6-df55-4386-a00e-2b3f98fe2b74 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/2d36b8d6-df55-4386-a00e-2b3f98fe2b74/f8144f3a-9e3d-40c3-a39d-97b676e2f8d2-720.m3u8
+#EXTINF:706 tvg-name="Fiertés, inc. [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/f5184e1f-3493-4746-b4b9-716328de8379.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Fiertés, inc. [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/83e9e517-7509-46f0-9522-46187720064d | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/83e9e517-7509-46f0-9522-46187720064d/7e1a7096-4c96-4769-ba41-0ff517a5c715-720.m3u8
+#EXTINF:1789 tvg-name="Rêves en place [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/3cb1ad3d-af83-457c-8c31-3f7a2e906710.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Rêves en place [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/ba1df406-0448-49c9-8028-290fe09264c8 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/ba1df406-0448-49c9-8028-290fe09264c8/e6fd167f-2120-4c9e-a429-34a6853a71a0-720.m3u8
+#EXTINF:6433 tvg-name="Où je vais ? [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/41acbb57-253a-47cd-aa31-1f5a6aa05384.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Où je vais ? [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/cd9a67f8-33cf-4a67-8ff9-e923c25ef7cf | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/cd9a67f8-33cf-4a67-8ff9-e923c25ef7cf/fcf60929-0ac3-4649-8236-dfdd79c548e3-720.m3u8
+#EXTINF:693 tvg-name="Kankouran [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/bf7cf5a7-bbce-430d-b646-d1080118b803.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Kankouran [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/b029f1df-d749-446c-b7d1-ccafbd862e0d | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/b029f1df-d749-446c-b7d1-ccafbd862e0d/07b39ac4-d194-486a-9137-85c1211bda67-360.m3u8
+#EXTINF:1570 tvg-name="La vie de bergère [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/065956ae-5f5c-499c-b810-401a6db7ebb5.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",La vie de bergère [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/fb41edaa-c501-42fe-a1fc-9593713240ad | Attribution
+https://videos.domainepublic.net/static/streaming-playlists/hls/fb41edaa-c501-42fe-a1fc-9593713240ad/1ee112d5-b7e2-4c4b-8780-5698ae6ae1de-720.m3u8
+#EXTINF:797 tvg-name="Portrait Innu [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/a3b6fd79-32a1-49c3-8fa4-b7df7eccc07a.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Portrait Innu [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/3161f3ca-3515-44fe-9d3b-033e5c19f28b | Attribution - Non Commercial
+https://videos.domainepublic.net/static/streaming-playlists/hls/3161f3ca-3515-44fe-9d3b-033e5c19f28b/3a20147d-a0b1-46a9-b507-e3fc51a66e83-720.m3u8
+#EXTINF:3344 tvg-name="Les gardiens du nouveau monde [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/09feb647-070f-4c42-801a-997d3b0c681e.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Les gardiens du nouveau monde [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/00d98c95-c8b5-401a-9b96-06f8f706bdf1 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/00d98c95-c8b5-401a-9b96-06f8f706bdf1/67598cb7-5abb-45f7-913a-536c12649964-720.m3u8
+#EXTINF:2391 tvg-name="Un moment du faux [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/297c975f-53ab-4db8-8f50-9e5df6d9bde5.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Un moment du faux [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/c2875c87-2654-493c-8981-5b5a7133ba5f | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/c2875c87-2654-493c-8981-5b5a7133ba5f/dde30b18-8e5f-4475-96ff-a499a5cfdfd8-720.m3u8
+#EXTINF:1332 tvg-name="Corne verte [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/da96597c-95e4-432b-a5f9-d722f64a6d9d.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Corne verte [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/abcc85d1-7c66-48a3-a802-e395d15a2270 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/abcc85d1-7c66-48a3-a802-e395d15a2270/7aec587c-d1bb-40cc-aef4-ad246a531cb9-720.m3u8
+#EXTINF:2975 tvg-name="Le dossier Plogoff [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/61570569-ebfb-410c-80e3-a69382305137.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Le dossier Plogoff [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/ffde1009-64f5-4d79-a702-2695c5778a4c | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/ffde1009-64f5-4d79-a702-2695c5778a4c/de1368a1-f68b-4aef-aae9-2045b0e5e00e-720.m3u8
+#EXTINF:431 tvg-name="Le chercheur et son article : une aventure en trois actes [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/d3d846cd-ad79-4449-8850-49ff50b66f1c.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Le chercheur et son article : une aventure en trois actes [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/505749b9-9a1d-47c7-8f4f-d4e3fe88c613 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/505749b9-9a1d-47c7-8f4f-d4e3fe88c613/ae9c70bb-9756-4586-b637-e6a7dafc6054-720.m3u8
+#EXTINF:1091 tvg-name="Quand sonne la nuit [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/90fcada0-06eb-4474-ad33-10d0179933e7.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Quand sonne la nuit [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/5c6be085-c0ef-449f-890a-333b2a160270 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/5c6be085-c0ef-449f-890a-333b2a160270/115e5a47-94c7-4edd-9769-4484d5c2849f-720.m3u8
+#EXTINF:4771 tvg-name="Pied de biche [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/dbfa2649-b92d-41b5-8928-049f654b0d8b.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Pied de biche [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/3959e375-3954-4dc3-9621-a5f2e7c44366 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/3959e375-3954-4dc3-9621-a5f2e7c44366/b441567a-7069-43f0-8c85-87b078ba6424-720.m3u8
+#EXTINF:1822 tvg-name="Safara [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/c219f09f-612c-4c68-93a5-6aa17b9c7880.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Safara [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/5cfbeda3-55c2-4fee-96a1-956f1293b41a | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/5cfbeda3-55c2-4fee-96a1-956f1293b41a/329cb4f1-f9da-4f21-9fcf-abc4eeff45cf-352.m3u8
+#EXTINF:1767 tvg-name="Le Jour d'après - Une histoire du bidonville de Metz [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/d1f3a2f6-16e5-4b5d-898e-ac492463fb7f.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Le Jour d'après - Une histoire du bidonville de Metz [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/797e2da9-a6fa-49b2-a548-ea9a4872051a | Attribution - Non Commercial
+https://videos.domainepublic.net/static/streaming-playlists/hls/797e2da9-a6fa-49b2-a548-ea9a4872051a/a296aae2-1518-4ef5-a8b6-d55dbbc1d9c9-720.m3u8
+#EXTINF:624 tvg-name="La chute d’une plume (pèse plus que ta pudeur) [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/1dbfddcf-eab7-4f5a-80bd-753b024a2167.jpg" group-title="52 - FILMS LIBRES FR" type="movie",La chute d’une plume (pèse plus que ta pudeur) [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/061fcb81-268d-492a-973a-9db34a5fed84 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/061fcb81-268d-492a-973a-9db34a5fed84/19bfd6a1-71c1-41ad-9559-2758eaacfe91-360.m3u8
+#EXTINF:1611 tvg-name="Vies. Essais [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/d71c07ec-5e8b-443a-9b40-c424077d1b05.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Vies. Essais [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/a6178ad3-d1da-483d-b64c-1e9c69b627af | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/a6178ad3-d1da-483d-b64c-1e9c69b627af/e3e1ca0d-9374-4092-9cd8-d576d300d888-720.m3u8
+#EXTINF:3846 tvg-name="Pas res nos arresta [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/59592b51-5e3f-4893-bff1-2bb1ca86786e.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Pas res nos arresta [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/f6a75a70-e9be-4583-84c6-e06c874cac87 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/f6a75a70-e9be-4583-84c6-e06c874cac87/64e7d26f-2c5c-4041-9386-daf888a8b57c-720.m3u8
+#EXTINF:658 tvg-name="Neuvième génération [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/0745badc-a841-4734-bbc6-e588907cc43c.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Neuvième génération [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/960b915b-42e2-42d5-a8ae-2fb3c50b2159 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/960b915b-42e2-42d5-a8ae-2fb3c50b2159/eec1afa6-faec-4162-9db2-485178316e20-720.m3u8
+#EXTINF:455 tvg-name="Pepper & Carrot épisode 6 : le concours de potion [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/59e23a6b-4928-4b2c-918b-b8598eb20090.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Pepper & Carrot épisode 6 : le concours de potion [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/733c394c-734d-4e7f-8d40-d25b7de70299 | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/733c394c-734d-4e7f-8d40-d25b7de70299/be7e5e73-3e5a-4de9-b4ab-8047e8c01a4b-720.m3u8
+#EXTINF:704 tvg-name="Le passant intégral [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/72c93501-71fb-4a83-ae68-90b03c528a4f.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Le passant intégral [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/cc3f771f-487b-4da9-8332-c6f22382d764 | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/cc3f771f-487b-4da9-8332-c6f22382d764/f42d9a69-b16f-4681-aa70-f9b0eb556fd5-720.m3u8
+#EXTINF:944 tvg-name="Attendre ou provoquer [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/44e8e366-28d7-4e70-b929-7b55a9afde88.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Attendre ou provoquer [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/6a938def-5626-462c-87c5-3ac6d7972d69 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/6a938def-5626-462c-87c5-3ac6d7972d69/1399afab-797f-45e5-94cf-57e50fce58cc-720.m3u8
+#EXTINF:4209 tvg-name="Attiéké All Stars [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/9b4e3e53-40e0-45e4-81a0-2c96330edca4.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Attiéké All Stars [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/1652c5ba-2fe5-43c7-8c84-904601b9ce2b | Attribution - Non Commercial
+https://videos.domainepublic.net/static/streaming-playlists/hls/1652c5ba-2fe5-43c7-8c84-904601b9ce2b/583d4f64-abd2-4fb1-bab4-564e1857e1e7-720.m3u8
+#EXTINF:365 tvg-name="Les éphémères [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/20057ca3-d3f6-429e-842c-5d77e53f4580.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Les éphémères [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/d64c50ee-7740-47d0-aec4-f6721a1c28fa | Attribution - Non Commercial
+https://videos.domainepublic.net/static/streaming-playlists/hls/d64c50ee-7740-47d0-aec4-f6721a1c28fa/375fcf64-52ba-4b9f-aa28-37012ce5bb58-720.m3u8
+#EXTINF:688 tvg-name="Ça brûle [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/140232fd-e1a1-442b-9fc1-68acbbaa3c9b.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Ça brûle [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/89d16613-3d68-4cee-9524-a71ffd57b3c9 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/89d16613-3d68-4cee-9524-a71ffd57b3c9/c1b62857-fe0d-4593-954b-682a2b738510-720.m3u8
+#EXTINF:5428 tvg-name="Démocratie(s) ? [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/7753fb8d-aaef-4564-91e3-ae0c7ed1b0c0.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Démocratie(s) ? [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/dde6c13b-457e-428f-a479-f72aa2f3281f | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/dde6c13b-457e-428f-a479-f72aa2f3281f/e92e8742-bf15-4e31-9db6-b58b41429943-720.m3u8
+#EXTINF:377 tvg-name="Cerveau (in)disponible [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/18d9f924-5a25-4c62-860e-6e9676cbe459.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Cerveau (in)disponible [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/8243c050-d1e6-48c4-9fca-0da6841f35d9 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/8243c050-d1e6-48c4-9fca-0da6841f35d9/a8633330-c920-4aff-9bcf-0a6fdef12fe4-720.m3u8
+#EXTINF:348 tvg-name="Nous voulons du chômage [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/a470d868-5c24-4e16-bde7-a37317ed32aa.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Nous voulons du chômage [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/9737a63c-7ee7-421d-b135-29e0d0003d47 | Attribution
+https://videos.domainepublic.net/static/streaming-playlists/hls/9737a63c-7ee7-421d-b135-29e0d0003d47/ea92919e-6c95-43a8-aa73-a1dc4d1c2350-480.m3u8
+#EXTINF:873 tvg-name="Mobilier urbain de prévention situationnelle [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/fcb760a5-3943-48b5-86b4-d7c4c7050678.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Mobilier urbain de prévention situationnelle [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/140de420-c801-418b-96a1-f57c17e59dab | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/140de420-c801-418b-96a1-f57c17e59dab/4e716f4f-de16-4b3c-a716-bf398a364a80-288.m3u8
+#EXTINF:760 tvg-name="Chronique Urbaine : cité Bassens [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/a6ebc8a7-5095-4cb7-a48d-e87027c0daee.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Chronique Urbaine : cité Bassens [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/478671bd-b0e1-452a-8994-9148f829a4f6 | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/478671bd-b0e1-452a-8994-9148f829a4f6/37727c74-8217-4966-8a14-14fd62a4e388-720.m3u8
+#EXTINF:551 tvg-name="Physique et caféine [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/475ae97a-32f2-443c-ac7d-e6c284237bd9.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Physique et caféine [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/b8627dae-fe50-4c39-b57d-73c60d196757 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/b8627dae-fe50-4c39-b57d-73c60d196757/6592a28b-9960-4bf6-9ad0-deadd5166208-720.m3u8
+#EXTINF:672 tvg-name="La nuit, je marche [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/a629615d-04d8-4f58-814a-12e941bf0a06.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",La nuit, je marche [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/e2d00f38-222b-4cdf-8673-58fc738c1a60 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/e2d00f38-222b-4cdf-8673-58fc738c1a60/0e31a6a7-f627-4ed5-a2d9-b3bae94596fb-720.m3u8
+#EXTINF:877 tvg-name="L’anarchie, c’est pas ce que tu crois [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/152d58fa-2de0-4265-9e97-daff3a9c44ce.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",L’anarchie, c’est pas ce que tu crois [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/b099b49a-6b49-4718-843d-bc126d84593c | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/b099b49a-6b49-4718-843d-bc126d84593c/42984b06-c85a-4705-ba93-e6aaa37e2cd8-720.m3u8
+#EXTINF:742 tvg-name="Lutte des corps [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/473429cd-3fa3-4d24-bece-e6145423d3f5.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Lutte des corps [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/54216674-d24a-43bd-afdd-d892c9ee4e6d | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/54216674-d24a-43bd-afdd-d892c9ee4e6d/84a64ff7-5c57-4e74-87b8-9c8353e9f2ca-720.m3u8
+#EXTINF:419 tvg-name="Carnaval Indépendant de la Plaine et Noailles 2019 [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/e6f96e47-d20a-452b-bd2b-9fb7235e22d1.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Carnaval Indépendant de la Plaine et Noailles 2019 [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/320b7d0b-e8d2-456d-a210-4a61fd1ec55b | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/320b7d0b-e8d2-456d-a210-4a61fd1ec55b/9de028c1-6181-4e9b-a96e-54bd65809dd1-720.m3u8
+#EXTINF:359 tvg-name="101 raisons de lutter [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/eb16f3f6-bd86-4727-848c-1800c0133750.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",101 raisons de lutter [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/c47b8222-5a69-4276-82cf-cf2970cb6fdd | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/c47b8222-5a69-4276-82cf-cf2970cb6fdd/9e080cdf-f81e-4de0-8991-03470036239e-480.m3u8
+#EXTINF:3948 tvg-name="Et vos rêves ? [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/9f0cbf0c-2cf1-4e51-a619-8f9a1c181f00.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Et vos rêves ? [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/222ff2ef-df05-4a17-b6b3-7eccf9061fb7 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/222ff2ef-df05-4a17-b6b3-7eccf9061fb7/584455a6-8937-446a-bce1-c4146864bd98-720.m3u8
+#EXTINF:416 tvg-name="Dans la mer [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/31d30ad5-c560-4037-a0b7-9b8c3577f178.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Dans la mer [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/70773156-320d-46e0-9c3e-7d0c98f9edb8 | Attribution - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/70773156-320d-46e0-9c3e-7d0c98f9edb8/abcb9e33-9f4c-41ee-b6cf-39e0621eb376-720.m3u8
+#EXTINF:700 tvg-name="Varsovie [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/01462efd-5009-4c76-b416-e62091e72019.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Varsovie [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/7cb13d6d-c80f-46ab-b91a-8d16507f758d | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/7cb13d6d-c80f-46ab-b91a-8d16507f758d/8eb65411-474b-46bf-a25e-35a962ec572b-720.m3u8
+#EXTINF:349 tvg-name="#Cloud [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/97e6aba8-937e-4fb2-b8dd-aa3f0a653fb9.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",#Cloud [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/998107ab-6c79-4424-8668-3463e8c2d6fd | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/998107ab-6c79-4424-8668-3463e8c2d6fd/c596a38d-60ca-4253-9c7c-daaddf8b8333-720.m3u8
+#EXTINF:783 tvg-name="Rhône [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/8c1363e8-27d4-4299-8894-b9fb043618b3.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Rhône [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/4515fc41-8287-4791-89c4-5072262c3ffb | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/4515fc41-8287-4791-89c4-5072262c3ffb/4f760bec-be47-44bc-8083-746935ab363e-720.m3u8
+#EXTINF:4388 tvg-name="A la hauteur de nos désirs [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/0a0912e1-1565-4f43-bcfd-5e54bbe12700.jpg" group-title="52 - FILMS LIBRES FR" type="movie",A la hauteur de nos désirs [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/112faa9f-39e8-4874-9583-015a8b9139b4 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/112faa9f-39e8-4874-9583-015a8b9139b4/cdb34b52-bb79-4d31-81a9-93d4becdd678-720.m3u8
+#EXTINF:1555 tvg-name="Les petits scénarios [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/05c24532-413a-40d1-aabb-8ca1c7c9eb73.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Les petits scénarios [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/f4fbb8ac-1046-49f0-b9d0-6e9eaf28c940 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/f4fbb8ac-1046-49f0-b9d0-6e9eaf28c940/803d6dde-dc13-4db1-9d63-a46f1b2bc73c-720.m3u8
+#EXTINF:1304 tvg-name="Carnets de rêves [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/c57f3d6d-38d0-45f5-994f-e69275f034ea.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Carnets de rêves [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/1d0a6877-7801-4733-ab4f-5d8d9b48e46c | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/1d0a6877-7801-4733-ab4f-5d8d9b48e46c/4fd2a2d2-d62c-43f1-a761-3add40568315-352.m3u8
+#EXTINF:3140 tvg-name="Le dernier souffle [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/172b80fc-29ab-4b3a-803b-2dc619b12fc0.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Le dernier souffle [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/a39ebcb5-c75b-4708-931e-f31bfb57f2c5 | Attribution - Non Commercial
+https://videos.domainepublic.net/static/streaming-playlists/hls/a39ebcb5-c75b-4708-931e-f31bfb57f2c5/e6c8de74-4672-4fc0-99f3-942cf82a32ec-720.m3u8
+#EXTINF:559 tvg-name="Apoptose [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/e952dee3-bd67-4daf-baca-230a780603ac.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Apoptose [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/615dc6b3-3644-447c-8c1d-f7df3ebb12c8 | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/615dc6b3-3644-447c-8c1d-f7df3ebb12c8/64c1ed62-4cfc-469b-8b7f-f5414968581f-720.m3u8
+#EXTINF:1147 tvg-name="RollerGirls Angoulême [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/12dd846d-f91f-4f10-8d00-cf2675aa78c8.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",RollerGirls Angoulême [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/c9348c3a-478a-40b9-b270-b1a7acd21096 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/c9348c3a-478a-40b9-b270-b1a7acd21096/cc1bdc91-00f5-425a-83d3-4803f651229a-720.m3u8
+#EXTINF:455 tvg-name="Monsieur Raymond et les philosophes [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/044cb48a-51f7-4856-80a7-243002d7efaa.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Monsieur Raymond et les philosophes [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/88325f06-323a-4182-9cd0-e839f11e4546 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/88325f06-323a-4182-9cd0-e839f11e4546/38991cb2-7099-441d-bb1b-3a2f3690e0b5-720.m3u8
+#EXTINF:5160 tvg-name="Nothing to hide [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/1fd9cb7b-95dd-415c-ac9c-2407cc4d3aa4.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Nothing to hide [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/eaee7866-d209-4e5c-b7b0-443395b79c82 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/eaee7866-d209-4e5c-b7b0-443395b79c82/78075488-5fa3-4f8e-a250-725f60411e3f-720.m3u8
+#EXTINF:4664 tvg-name="Mouton 2.0 – La puce à l’oreille [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/bf58db34-b979-4eea-9636-51bf272d5ec6.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Mouton 2.0 – La puce à l’oreille [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/f7db0e7a-e369-4e91-90ce-3048b2d7e2b3 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/f7db0e7a-e369-4e91-90ce-3048b2d7e2b3/227f3757-f07e-4fc9-bc3f-c5b41c4c38e7-540.m3u8
+#EXTINF:310 tvg-name="Absences [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/f8b0f2a1-e1c1-4c86-b76f-40e7b08ce6fd.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Absences [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/301efd5a-99a0-4308-aa7b-2f3082677cc5 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/301efd5a-99a0-4308-aa7b-2f3082677cc5/e945fab5-bb11-41de-be31-d009516e67a4-720.m3u8
+#EXTINF:2586 tvg-name="Diplomates en action – sur tous les terrains en Ukraine" tvg-logo="https://raw.githubusercontent.com/juliebgh/playlist-fr/main/b-tv-vignettes/ed1357c54166.png" group-title="53 - DOCUMENTAIRES ET REPORTAGES LIBRES" type="movie",Diplomates en action – sur tous les terrains en Ukraine
+#SOURCE: Wikimedia Commons ; source B-TV ULTIMATE
+https://upload.wikimedia.org/wikipedia/commons/transcoded/4/43/Diplomates_en_action_%E2%80%93_sur_tous_les_terrains_en_Ukraine.webm/Diplomates_en_action_%E2%80%93_sur_tous_les_terrains_en_Ukraine.webm.480p.vp9.webm
+#EXTINF:3307 tvg-name="J’y crois : la décentralisation au Mali" tvg-logo="https://raw.githubusercontent.com/juliebgh/playlist-fr/main/b-tv-vignettes/71da6e5765f4.png" group-title="53 - DOCUMENTAIRES ET REPORTAGES LIBRES" type="movie",J’y crois : la décentralisation au Mali
+#SOURCE: Wikimedia Commons ; source B-TV ULTIMATE
+https://upload.wikimedia.org/wikipedia/commons/f/fb/E._et_M._van_Rouveroy_van_Nieuwaal_-_J%27y_crois._La_route_de_la_d%C3%A9centralisation_au_Mali%2C_2003.webm
+#EXTINF:2263 tvg-name="Les sentiers de l’intégration" tvg-logo="https://raw.githubusercontent.com/juliebgh/playlist-fr/main/b-tv-vignettes/22b15c470d9f.png" group-title="53 - DOCUMENTAIRES ET REPORTAGES LIBRES" type="movie",Les sentiers de l’intégration
+#SOURCE: Wikimedia Commons ; source B-TV ULTIMATE
+https://upload.wikimedia.org/wikipedia/commons/2/2e/ICT4ID_Information_and_Communication_Technologies_for_Intercultural_Dialogue%2C_DVD_5%2C_Les_sentiers_de_l%27int%C3%A9gration.webm
+#EXTINF:130 tvg-name="Le petit robot Nao aide les enfants autistes" tvg-logo="https://raw.githubusercontent.com/juliebgh/playlist-fr/main/b-tv-vignettes/0acfcfd9bf23.png" group-title="53 - DOCUMENTAIRES ET REPORTAGES LIBRES" type="movie",Le petit robot Nao aide les enfants autistes
+#SOURCE: Wikimedia Commons ; source B-TV ULTIMATE
+https://upload.wikimedia.org/wikipedia/commons/transcoded/4/48/Le_petit_robot_Nao_aide_les_enfants_autistes_-_France_3_Grand_Est.webm/Le_petit_robot_Nao_aide_les_enfants_autistes_-_France_3_Grand_Est.webm.480p.vp9.webm
+#EXTINF:277 tvg-name="Deux châteaux à Buzet – 2 sur 5" tvg-logo="https://raw.githubusercontent.com/juliebgh/playlist-fr/main/b-tv-vignettes/194aa962b087.png" group-title="53 - DOCUMENTAIRES ET REPORTAGES LIBRES" type="movie",Deux châteaux à Buzet – 2 sur 5
+#SOURCE: Wikimedia Commons ; source B-TV ULTIMATE
+https://upload.wikimedia.org/wikipedia/commons/8/86/Deux_ch%C3%A2teaux_%C3%A0_Buzet_(2-5)_(M%C3%A9diHAL_4260334).webm
+#EXTINF:2594 tvg-name="À la reconquête des forêts : les Landes" tvg-logo="https://raw.githubusercontent.com/juliebgh/playlist-fr/main/b-tv-vignettes/0b3c1cc365cb.png" group-title="53 - DOCUMENTAIRES ET REPORTAGES LIBRES" type="movie",À la reconquête des forêts : les Landes
+#SOURCE: Wikimedia Commons ; source B-TV ULTIMATE
+https://upload.wikimedia.org/wikipedia/commons/2/2c/A_la_reconqu%C3%AAte_des_for%C3%AAts_Les_Landes%2C_%C3%A0_l%27aube_d%27un_nouvel_%C3%A9quilibre_(M%C3%A9diHAL_2794884).webm
+#EXTINF:478 tvg-name="La mer : merveilleuse et menacée" tvg-logo="https://raw.githubusercontent.com/juliebgh/playlist-fr/main/b-tv-vignettes/4af270141ab0.png" group-title="53 - DOCUMENTAIRES ET REPORTAGES LIBRES" type="movie",La mer : merveilleuse et menacée
+#SOURCE: Wikimedia Commons ; source B-TV ULTIMATE
+https://upload.wikimedia.org/wikipedia/commons/b/b3/La_Mer_%E2%80%93_Merveilleuse_et_Menac%C3%A9e.webm
+#EXTINF:326 tvg-name="Verrerie La Rochère" tvg-logo="https://raw.githubusercontent.com/juliebgh/playlist-fr/main/b-tv-vignettes/0e3660d45135.png" group-title="53 - DOCUMENTAIRES ET REPORTAGES LIBRES" type="movie",Verrerie La Rochère
+#SOURCE: Wikimedia Commons ; source B-TV ULTIMATE
+https://upload.wikimedia.org/wikipedia/commons/transcoded/7/73/Verrerie_La_Roch%C3%A8re.webm/Verrerie_La_Roch%C3%A8re.webm.480p.vp9.webm
