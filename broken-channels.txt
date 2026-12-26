@@ -23,20 +23,22 @@ TIMEOUT | 02 - INFOS | CNews (1080p)
 403 | 03 - CRIME & ENQUETES | Crime Beat TV
 403 | 03 - CRIME & ENQUETES | Crime Scene TV
 404 | 03 - CRIME & ENQUETES | Enquêtes Criminelles
-FAIL | 03 - CRIME & ENQUETES | Love Crime & History
-FAIL | 04 - REPORTAGES & DOCS | 100% Docs Crime
+403 | 03 - CRIME & ENQUETES | Love Crime & History
+403 | 04 - REPORTAGES & DOCS | 100% Docs Crime
 404 | 04 - REPORTAGES & DOCS | Afroculture TV
+TIMEOUT | 04 - REPORTAGES & DOCS | Alberta : forever Canadians – ARTE Reportage [ARTE]
 404 | 04 - REPORTAGES & DOCS | Culture Pub
 403 | 04 - REPORTAGES & DOCS | Documentary+
 FAIL | 04 - REPORTAGES & DOCS | Evasion TV
-FAIL | 04 - REPORTAGES & DOCS | Les secrets de nos régions
-FAIL | 04 - REPORTAGES & DOCS | NatureTime
+403 | 04 - REPORTAGES & DOCS | Les secrets de nos régions
+403 | 04 - REPORTAGES & DOCS | NatureTime
 403 | 04 - REPORTAGES & DOCS | Popular Science
 403 | 04 - REPORTAGES & DOCS | Stingray Naturescape
+TIMEOUT | 04 - REPORTAGES & DOCS | Syrie : filmer après Assad – ARTE Reportage [ARTE]
 403 | 04 - REPORTAGES & DOCS | True History
 403 | 04 - REPORTAGES & DOCS | TV5MONDE Voyage
 403 | 04 - REPORTAGES & DOCS | WildEarth
-FAIL | 05 - ANIMAUX & NATURE | Cap Terre
+403 | 05 - ANIMAUX & NATURE | Cap Terre
 403 | 05 - ANIMAUX & NATURE | Ici Radio-Canada Télé Terre-Neuve-et-Labrador (CBAFT-DT) [Geo-blocked]
 403 | 05 - ANIMAUX & NATURE | Nature Time
 403 | 05 - ANIMAUX & NATURE | Trace Urban Caribbean and Indian Ocean (1080p)
@@ -47,7 +49,7 @@ TIMEOUT | 06 - VOYAGE & DECOUVERTE | TV5Monde Europe (1080p)
 FAIL | 06 - VOYAGE & DECOUVERTE | TV5Monde Info (1080p) [Geo-blocked]
 TIMEOUT | 06 - VOYAGE & DECOUVERTE | TV5Monde Latin America (720p)
 403 | 06 - VOYAGE & DECOUVERTE | TV5Monde Pacifique (1080p) [Geo-blocked]
-FAIL | 07 - CUISINE | Ça Chauffe en Cuisine
+403 | 07 - CUISINE | Ça Chauffe en Cuisine
 403 | 07 - CUISINE | Cooking Panda
 403 | 07 - CUISINE | NEW KFOOD
 403 | 07 - CUISINE | TV5MONDE Chefs
@@ -56,8 +58,8 @@ FAIL | 07 - CUISINE | Ça Chauffe en Cuisine
 403 | 08 - MAISON BRICOLAGE DECO | CraftsyTV
 403 | 08 - MAISON BRICOLAGE DECO | Creator Television
 403 | 08 - MAISON BRICOLAGE DECO | Million Dollar Dream Home
-FAIL | 09 - CINEMA | 100% Cinema
-FAIL | 09 - CINEMA | 100% Comedy
+403 | 09 - CINEMA | 100% Cinema
+403 | 09 - CINEMA | 100% Comedy
 403 | 09 - CINEMA | Action Hollywood Movies
 404 | 09 - CINEMA | Action Totale
 TIMEOUT | 09 - CINEMA | Canal+ Cinemas (720p)
@@ -73,34 +75,32 @@ TIMEOUT | 09 - CINEMA | like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="
 403 | 09 - CINEMA | Movie Music by Stingray
 403 | 09 - CINEMA | Moviesphere
 403 | 09 - CINEMA | MOVIESPHERE
-FAIL | 09 - CINEMA | MyTime Movie Network
+403 | 09 - CINEMA | MyTime Movie Network
 FAIL | 09 - CINEMA | Sony One Action HITS
 FAIL | 09 - CINEMA | Sony One HITS Comédie
 403 | 09 - CINEMA | Sony One | Séries Comédie
 403 | 09 - CINEMA | Sony One | Séries Thriller
 403 | 09 - CINEMA | Surf Cinema
 403 | 09 - CINEMA | The Wiggles
-FAIL | 09 - CINEMA | Top Action
-FAIL | 09 - CINEMA | Zylo Ciné Western (1080p)
+403 | 09 - CINEMA | Top Action
+404 | 09 - CINEMA | Zylo Ciné Western (1080p)
 TIMEOUT | 09 - CINEMA & SERIES | like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="09 - CINEMA & SERIES",Syfy
 403 | 09 - CINEMA & SERIES | Nollywood TV (720p)
 404 | 09 - CINEMA & SERIES | Novela Channel (720p) [Not 24/7]
-FAIL | 09 - CINEMA & SERIES | Zylo Emotion' L (1080p)
-404 | 09 - CINEMA & SERIES | Zylo ScreamIN (1080p)
+403 | 09 - CINEMA & SERIES | Zylo Emotion' L (1080p)
+403 | 09 - CINEMA & SERIES | Zylo ScreamIN (1080p)
 403 | 10 - SERIES | Asian Drama
-FAIL | 10 - SERIES | Banijay Mr Bean Animé (1080p)
+403 | 10 - SERIES | Banijay Mr Bean Animé (1080p)
 403 | 10 - SERIES | Génération Sitcoms TV
 404 | 10 - SERIES | Serie Max
 403 | 10 - SERIES | Soap
-FAIL | 10 - SERIES | Zylo Fréquence Novelas (1080p)
+403 | 10 - SERIES | Zylo Fréquence Novelas (1080p)
 403 | 11 - EMISSIONS & DIVERTISSEMENT | Animation+
 TIMEOUT | 11 - EMISSIONS & DIVERTISSEMENT | Boss Brothers TV (1080p)
 FAIL | 11 - EMISSIONS & DIVERTISSEMENT | Caillou
 TIMEOUT | 11 - EMISSIONS & DIVERTISSEMENT | Disney Jr. (1080p)
-FAIL | 11 - EMISSIONS & DIVERTISSEMENT | Le Meilleur des Jeux TV
-404 | 11 - EMISSIONS & DIVERTISSEMENT | SenJeunes TV (480p) [Not 24/7]
+403 | 11 - EMISSIONS & DIVERTISSEMENT | Le Meilleur des Jeux TV
 403 | 11 - EMISSIONS & DIVERTISSEMENT | TG Junior
-TIMEOUT | 12 - SPORT | Equidia (1080p)
 403 | 12 - SPORT | Foot+
 403 | 12 - SPORT | FTF Sports
 403 | 12 - SPORT | GFN Football TV
@@ -113,9 +113,9 @@ TIMEOUT | 12 - SPORT | Equidia (1080p)
 403 | 12 - SPORT | The World Poker Tour
 403 | 12 - SPORT | The World Poker Tour
 403 | 12 - SPORT | Women's Sports Network
+403 | 12 - SPORT | World Poker Tour
 TIMEOUT | 14 - MUSIQUE | Congo Planet Télévision (1080p) [Not 24/7]
 403 | 14 - MUSIQUE | Couleur 3 (720p)
-TIMEOUT | 14 - MUSIQUE | Fun Vision
 403 | 14 - MUSIQUE | Ici Radio-Canada Télé Colombie-Britannique/Yukon (CBUFT-DT) [Geo-blocked]
 403 | 14 - MUSIQUE | Ici Radio-Canada Télé Est du Québec (CJBR-DT) [Geo-blocked]
 403 | 14 - MUSIQUE | Ici Radio-Canada Télé Estrie (CKSH-DT) [Geo-blocked]
@@ -135,10 +135,13 @@ FAIL | 14 - MUSIQUE | NRJ Hits
 403 | 14 - MUSIQUE | Qello Concerts
 FAIL | 14 - MUSIQUE | Radio Contact (1080p)
 TIMEOUT | 14 - MUSIQUE | Radio Télé Amen FM (360p) [Not 24/7]
+403 | 14 - MUSIQUE | Radio Tele Full Gospel
+404 | 14 - MUSIQUE | Radio Tele Ginen
 404 | 14 - MUSIQUE | Radio Télé Kajou (480p) [Not 24/7]
 404 | 14 - MUSIQUE | Radio Tele Planet Compas (720p) [Not 24/7]
 403 | 14 - MUSIQUE | Radio Tele Puissance
-FAIL | 14 - MUSIQUE | Radio Télé Wisdom (360p) [Not 24/7]
+FAIL | 14 - MUSIQUE | Radio Tele Sentinel
+404 | 14 - MUSIQUE | Radio Télé Wisdom (360p) [Not 24/7]
 FAIL | 14 - MUSIQUE | Radio Télévision Shilo (720p) [Not 24/7]
 403 | 14 - MUSIQUE | Trace Latina (1080p)
 403 | 14 - MUSIQUE | Trace Urban France (1080p)
@@ -181,7 +184,7 @@ FAIL | 17 - SPIRITUALITE | MTA2 Europe (720p)
 403 | 20 - SUISSE FR | COPS
 403 | 20 - SUISSE FR | Cosmic Frontiers
 403 | 20 - SUISSE FR | Dr. Phil
-FAIL | 20 - SUISSE FR | Drive TV
+403 | 20 - SUISSE FR | Drive TV
 403 | 20 - SUISSE FR | Dude Perfect
 403 | 20 - SUISSE FR | Easy Listening
 403 | 20 - SUISSE FR | Echos du Monde
@@ -203,7 +206,7 @@ FAIL | 20 - SUISSE FR | H2O & Friends
 403 | 20 - SUISSE FR | Hunter
 403 | 20 - SUISSE FR | Ice Pilots NWT
 403 | 20 - SUISSE FR | Ideas En 5 Minutos
-FAIL | 20 - SUISSE FR | INTER 24/7
+403 | 20 - SUISSE FR | INTER 24/7
 403 | 20 - SUISSE FR | ITV Deportes
 403 | 20 - SUISSE FR | JAIL
 403 | 20 - SUISSE FR | JDS.TV
@@ -278,14 +281,14 @@ FAIL | 20 - SUISSE FR | INTER 24/7
 403 | 20 - SUISSE FR | TNA Wrestling Channel
 403 | 20 - SUISSE FR | Today's K-Pop
 403 | 20 - SUISSE FR | Toon Goggles
-FAIL | 20 - SUISSE FR | Top Sci-Fi
+403 | 20 - SUISSE FR | Top Sci-Fi
 403 | 20 - SUISSE FR | TRACE Brazuca
 403 | 20 - SUISSE FR | TRACE UK
 403 | 20 - SUISSE FR | TV5Monde France Belgique Suisse Monaco (1080p) [Geo-blocked]
 403 | 20 - SUISSE FR | TV5MONDE Info
 403 | 20 - SUISSE FR | Unbeaten
 403 | 20 - SUISSE FR | USA TODAY
-FAIL | 20 - SUISSE FR | Wasabi
+403 | 20 - SUISSE FR | Wasabi
 403 | 20 - SUISSE FR | Watch it Kid
 403 | 20 - SUISSE FR | Watch it SCREAM
 403 | 20 - SUISSE FR | Waypoint TV
@@ -310,6 +313,7 @@ FAIL | 21 - BELGIQUE FR | RTL-TVI (1080p) [Not 24/7]
 TIMEOUT | 21 - BELGIQUE FR | Telesambre (504p)
 403 | 21 - BELGIQUE FR | TVcom (1080p)
 403 | 21 - BELGIQUE FR | Vedia (1080p)
+404 | 21 - BELGIQUE FR | ViàMatélé (1080p)
 TIMEOUT | 22 - QUEBEC | TV5 Quebec Canada (1080p)
 403 | 22 - QUEBEC | TVA [Geo-blocked]
 403 | 22 - QUEBEC & CANADA FR | LCN [Geo-blocked]
@@ -318,6 +322,7 @@ TIMEOUT | 22 - QUEBEC & CANADA FR | TV5 Unis
 FAIL | 23 - FRANCE REGIONS | 20 Minutes TV (1080p)
 403 | 23 - FRANCE REGIONS | ILTV (720p)
 403 | 23 - FRANCE REGIONS | Rhône TV (1080p) [Geo-blocked]
+TIMEOUT | 23 - FRANCE REGIONS | T18 (1080p)
 404 | 23 - FRANCE REGIONS | TéléGohelle
 TIMEOUT | 23 - FRANCE REGIONS | TV78 (720p)
 TIMEOUT | 23 - FRANCE REGIONS | TVR (Bretagne) (720p)
@@ -339,7 +344,7 @@ TIMEOUT | 24 - OUTRE-MER & CARAIBES | ViàATV (1080p) [Geo-blocked]
 TIMEOUT | 25 - AFRIQUE FRANCOPHONE | Amani TV (1080p) [Not 24/7]
 FAIL | 25 - AFRIQUE FRANCOPHONE | CRTV (576p)
 TIMEOUT | 25 - AFRIQUE FRANCOPHONE | Digital Congo TV
-TIMEOUT | 25 - AFRIQUE FRANCOPHONE | DRTV International
+FAIL | 25 - AFRIQUE FRANCOPHONE | DRTV International
 404 | 25 - AFRIQUE FRANCOPHONE | Exploits TV
 TIMEOUT | 25 - AFRIQUE FRANCOPHONE | Francophonie24 (1080p)
 TIMEOUT | 25 - AFRIQUE FRANCOPHONE | Impact TV
@@ -354,7 +359,8 @@ FAIL | 25 - AFRIQUE FRANCOPHONE | Panafrican Media TV (480p)
 TIMEOUT | 25 - AFRIQUE FRANCOPHONE | RTNC 3
 FAIL | 25 - AFRIQUE FRANCOPHONE | Saraounia TV
 TIMEOUT | 25 - AFRIQUE FRANCOPHONE | Savane TV
-TIMEOUT | 25 - AFRIQUE FRANCOPHONE | Télé Congo (720p)
+404 | 25 - AFRIQUE FRANCOPHONE | Seneweb TV [Geo-blocked]
+403 | 25 - AFRIQUE FRANCOPHONE | Télé Congo (720p)
 FAIL | 25 - AFRIQUE FRANCOPHONE | Tele Sahel (1080p)
 403 | 25 - AFRIQUE FRANCOPHONE | Tele Tchad (1080p)
 403 | 25 - AFRIQUE FRANCOPHONE | Trace Ivoire (1080p)
@@ -369,24 +375,26 @@ FAIL | 25 - AFRIQUE FRANCOPHONE | Tele Sahel (1080p)
 404 | 31 - PLUTO TV FR | Les Marseillais
 404 | 31 - PLUTO TV FR | Turbo (720p)
 404 | 31 - PLUTO TV FR | Zone Interdite
-FAIL | 32 - SAMSUNG TV PLUS FR | 100% Kidz
+403 | 32 - SAMSUNG TV PLUS FR | 100% Kidz
 TIMEOUT | 32 - SAMSUNG TV PLUS FR | Dhar Mann TV
 404 | 32 - SAMSUNG TV PLUS FR | Émotion
-FAIL | 32 - SAMSUNG TV PLUS FR | Familles en Scène
-FAIL | 32 - SAMSUNG TV PLUS FR | L'effet papillon
-FAIL | 32 - SAMSUNG TV PLUS FR | Le meilleur d'Arthur
-FAIL | 32 - SAMSUNG TV PLUS FR | Le Meilleur de la TV Réalité
+403 | 32 - SAMSUNG TV PLUS FR | Familles en Scène
+403 | 32 - SAMSUNG TV PLUS FR | L'effet papillon
+403 | 32 - SAMSUNG TV PLUS FR | Le meilleur d'Arthur
+403 | 32 - SAMSUNG TV PLUS FR | Le Meilleur de la TV Réalité
 FAIL | 32 - SAMSUNG TV PLUS FR | Les Télétubbies
 404 | 32 - SAMSUNG TV PLUS FR | Masha et Michka
-FAIL | 32 - SAMSUNG TV PLUS FR | Motus
+403 | 32 - SAMSUNG TV PLUS FR | Motus
+403 | 32 - SAMSUNG TV PLUS FR | Mr Bean Animated
+403 | 32 - SAMSUNG TV PLUS FR | Quantum Makers
 TIMEOUT | 32 - SAMSUNG TV PLUS FR | Red Bull TV
 FAIL | 32 - SAMSUNG TV PLUS FR | Rolling Stones Takeover
 403 | 32 - SAMSUNG TV PLUS FR | Rookie Blue
 404 | 32 - SAMSUNG TV PLUS FR | Show ! Variété
-FAIL | 32 - SAMSUNG TV PLUS FR | Skyrock
+403 | 32 - SAMSUNG TV PLUS FR | Skyrock
 FAIL | 32 - SAMSUNG TV PLUS FR | SMTOWN
 403 | 32 - SAMSUNG TV PLUS FR | Top Barça
-FAIL | 32 - SAMSUNG TV PLUS FR | Trailers
+403 | 32 - SAMSUNG TV PLUS FR | Trailers
 TIMEOUT | 40 - AUTRES FRANCOPHONES | Antenne A
 403 | 40 - AUTRES FRANCOPHONES | Canal 3
 404 | 40 - AUTRES FRANCOPHONES | Esaie 45 Tele
@@ -396,22 +404,75 @@ TIMEOUT | 40 - AUTRES FRANCOPHONES | Natural TV (720p) [Not 24/7]
 403 | 40 - AUTRES FRANCOPHONES | NW Magazine (576p)
 404 | 40 - AUTRES FRANCOPHONES | One Nation TV (720p) [Not 24/7]
 TIMEOUT | 40 - AUTRES FRANCOPHONES | PSTV HD (480p) [Not 24/7]
-TIMEOUT | 40 - AUTRES FRANCOPHONES | REFLET TV (1080p)
+FAIL | 40 - AUTRES FRANCOPHONES | REFLET TV (1080p)
 FAIL | 40 - AUTRES FRANCOPHONES | RL PRO TV
+FAIL | 40 - AUTRES FRANCOPHONES | RTH-TV1 (1080p)
 TIMEOUT | 40 - AUTRES FRANCOPHONES | RTVS1
 404 | 40 - AUTRES FRANCOPHONES | SOS Docteur TV (480p) [Not 24/7]
 TIMEOUT | 40 - AUTRES FRANCOPHONES | Sunu Label TV (480p) [Not 24/7]
 FAIL | 40 - AUTRES FRANCOPHONES | Tal TV (1080p)
-TIMEOUT | 40 - AUTRES FRANCOPHONES | Tele Haiti (1088p) [Not 24/7]
+404 | 40 - AUTRES FRANCOPHONES | Tele Haiti (1088p) [Not 24/7]
 FAIL | 40 - AUTRES FRANCOPHONES | Tele Pam (1080p)
 TIMEOUT | 40 - AUTRES FRANCOPHONES | TM1 (360p) [Not 24/7]
 403 | 40 - AUTRES FRANCOPHONES | TNH (720p)
 404 | 40 - AUTRES FRANCOPHONES | TR24 (720p)
 403 | 40 - AUTRES FRANCOPHONES | Trace Africa (1080p)
 403 | 40 - AUTRES FRANCOPHONES | Trends Z (1080p)
-TIMEOUT | 40 - AUTRES FRANCOPHONES | Türkmenistan (406p) [Not 24/7]
 403 | 40 - AUTRES FRANCOPHONES | TV Lux (1080p)
 TIMEOUT | 40 - AUTRES FRANCOPHONES | TVT (720p) [Not 24/7]
+TIMEOUT | 50 - REPLAY ARTE - Enquêtes et société | ARTE Regards – La cocaïne dans le viseur de l’Europe [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Enquêtes et société | ARTE Regards – Sur la piste des personnes disparues [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Enquêtes et société | cette scène révolutionnaire [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/hHKdvVE9cm27B6pibEp8e5/940x530" group-title="50 - REPLAY ARTE - Enquêtes et société" type="movie",Le dessous des images – La manif, cette scène révolutionnaire [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Enquêtes et société | Espionnés par nos apps [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Enquêtes et société | L'oligarque et le marchand d'art (2/3) [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Enquêtes et société | Le dessous des images – Quand l'IA multiplie les charlatans de la médecine [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Enquêtes et société | Le dessous des images – Quand le Salvador exporte sa ”prison témoin” [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Enquêtes et société | le royaume des cybercriminels [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/EupTAbyz8KS37beKGEcNoP/940x530" group-title="50 - REPLAY ARTE - Enquêtes et société" type="movie",Sources – Telegram, le royaume des cybercriminels [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Enquêtes et société | Sources – La milice hindoue de la terreur [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Enquêtes et société | Sources – Russie : les dessous d’un embargo contourné [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Histoire et découvertes | au temps de la peste noire [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/YuoHQHpVQsHqAWEHTFEZDS/940x530" group-title="50 - REPLAY ARTE - Histoire et découvertes" type="movie",En Italie, au temps de la peste noire [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Histoire et découvertes | Enquête au cœur de la jungle colombienne – Le secret des hommes-jaguars [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Histoire et découvertes | la menace fantôme – Les coulisses de l'histoire [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/MQikDWWmYAMNqVvL8iEi3L/940x530" group-title="50 - REPLAY ARTE - Histoire et découvertes" type="movie",U-Boot, la menace fantôme – Les coulisses de l'histoire [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Histoire et découvertes | Sapiens et le pouvoir des histoires [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Nature, animaux et jardin | animaux et jardin" type="movie",ARTE Regards – Des légumes géants dans le potager [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Nature, animaux et jardin | animaux et jardin" type="movie",La mort au bout des crocs – Serpents venimeux d’Afrique [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Nature, animaux et jardin | animaux et jardin" type="movie",La pieuvre géante du Pacifique [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Nature, animaux et jardin | animaux et jardin" type="movie",Le caniche [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Nature, animaux et jardin | animaux et jardin" type="movie",Les métamorphoses des glaces polaires – Un défi pour les écosystèmes [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Nature, animaux et jardin | animaux et jardin" type="movie",Sur les traces des castors de nos rivières [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Psychologie et sciences | 120 jours avec un rein de cochon – La promesse des xénogreffes ? [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Psychologie et sciences | anxieux [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/hRJZWaFVwXRRGhQFXhJRcY/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Psycho – Moi, anxieux [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Psychologie et sciences | dépendant.e [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/jwzp39bnqiMDKxP5iLY24S/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Psycho – Moi, dépendant.e [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Psychologie et sciences | dépressif [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/n4auSTYh39PZN8wRPMW3u7/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Psycho – Moi, dépressif [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Psychologie et sciences | être intime avec l'IA [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/rUMB2n4njQdWMhkytgjL4o/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",”Finding Connection”, être intime avec l'IA [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Psychologie et sciences | Idée 3D – Neurosciences : que devient l’inconscient ? [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Psychologie et sciences | le mal d’une génération [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/VYhJpbAJrYqZmWDx2drLKW/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Solitude, le mal d’une génération [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Psychologie et sciences | Le Vortex – Sommes-nous aveugles à nos propres préjugés ? [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Psychologie et sciences | Psycho – Moi et l'obésité [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Psychologie et sciences | Que gagne-t-on à ne plus faire ? – Les Idées larges avec Aurélien Berlan [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Psychologie et sciences | résilient [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/QjcrcRoF6e8RxV3GFyQbWh/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Psycho – Moi, résilient [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Psychologie et sciences | sans attache [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/zHVJnrvejftdbCwQ8xRBEe/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Psycho – Moi, sans attache [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Psychologie et sciences | Unhappy – Sentir et toucher [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Psychologie et sciences | Voyages au pays des maths – L’hypothèse de Riemann [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Voyages et vie pratique | ARTE Regards – Championnat du monde de la frite à Arras [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Voyages et vie pratique | les mandalas de sable [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/KFjHrgbXCSZSeJtvzioS7n/940x530" group-title="50 - REPLAY ARTE - Voyages et vie pratique" type="movie",360° Reportage – Népal, les mandalas de sable [ARTE]
+TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | capitale de la rupture [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/03caa18e-bb3a-490e-adeb-7feb097fed23.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Marseille, capitale de la rupture [HorsCiné]
+TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Carnaval Indépendant de la Plaine et Noailles 2019 [HorsCiné]
+TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Démocratie(s) ? [HorsCiné]
+TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Le Jour d'après - Une histoire du bidonville de Metz [HorsCiné]
+TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | le réveil du monstre ! [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/b416b45f-08cd-4835-bc0a-f84c072e1130.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Carnaval à Crest, le réveil du monstre ! [HorsCiné]
+TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Livrer bataille [HorsCiné]
+TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Pied de biche [HorsCiné]
+TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Pub partout ! [HorsCiné]
+TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Rêves en place [HorsCiné]
+TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Un Soir [HorsCiné]
+TIMEOUT | 52 - FILMS LIBRES FR | Dans la mer [HorsCiné]
+FAIL | 53 - DOCUMENTAIRES ET REPORTAGES LIBRES | Diplomates en action – sur tous les terrains en Ukraine
+FAIL | 53 - DOCUMENTAIRES ET REPORTAGES LIBRES | J’y crois : la décentralisation au Mali
+FAIL | 53 - DOCUMENTAIRES ET REPORTAGES LIBRES | La mer : merveilleuse et menacée
+FAIL | 53 - DOCUMENTAIRES ET REPORTAGES LIBRES | Le petit robot Nao aide les enfants autistes
+FAIL | 53 - DOCUMENTAIRES ET REPORTAGES LIBRES | Les sentiers de l’intégration
+FAIL | 53 - DOCUMENTAIRES ET REPORTAGES LIBRES | Verrerie La Rochère
 FAIL | 99 - A VERIFIER LANGUE | AC TV (480p) [Not 24/7]
 FAIL | 99 - A VERIFIER LANGUE | ATV (400p) [Not 24/7]
 403 | 99 - A VERIFIER LANGUE | Beb TV (720p)
