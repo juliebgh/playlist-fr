@@ -26,6 +26,7 @@ NO_REPLACEMENT | Enquêtes Criminelles
 NO_REPLACEMENT | Love Crime & History
 NO_REPLACEMENT | 100% Docs Crime
 NO_REPLACEMENT | Afroculture TV
+NO_REPLACEMENT | Alberta : forever Canadians – ARTE Reportage [ARTE]
 NO_REPLACEMENT | Culture Pub
 NO_REPLACEMENT | Documentary+
 NO_REPLACEMENT | Evasion TV
@@ -33,6 +34,8 @@ NO_REPLACEMENT | Les secrets de nos régions
 NO_REPLACEMENT | NatureTime
 NO_REPLACEMENT | Popular Science
 NO_REPLACEMENT | Stingray Naturescape
+NO_REPLACEMENT | Syrie : filmer après Assad – ARTE Reportage [ARTE]
+NO_REPLACEMENT | True History
 NO_REPLACEMENT | TV5MONDE Voyage
 NO_REPLACEMENT | WildEarth
 NO_REPLACEMENT | Cap Terre
@@ -69,7 +72,7 @@ audio
 data
 data
 sub
-APPLIED | TV5MONDE Chefs | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-68b74890b5b437bf872b6b72/?X-Plex-Token=ZtM4D4HnAQ3td94kKys8 -> https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
+APPLIED | TV5MONDE Chefs | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-68b74890b5b437bf872b6b72/?X-Plex-Token=YPmWe4-sv5jNpEd9iQAG -> https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
 NO_REPLACEMENT | 123GO!
 NO_REPLACEMENT | 5-Minute Crafts
 NO_REPLACEMENT | CraftsyTV
@@ -148,10 +151,9 @@ TEST | Caillou | https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c19
 NO_REPLACEMENT | Caillou
 NO_REPLACEMENT | Disney Jr. (1080p)
 NO_REPLACEMENT | Le Meilleur des Jeux TV
-NO_REPLACEMENT | SenJeunes TV (480p) [Not 24/7]
 NO_REPLACEMENT | TG Junior
-NO_REPLACEMENT | Equidia (1080p)
 NO_REPLACEMENT | Foot+
+NO_REPLACEMENT | FTF Sports
 NO_REPLACEMENT | GFN Football TV
 NO_REPLACEMENT | like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="12 - SPORT",RMC Sport 1
 NO_REPLACEMENT | like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="12 - SPORT",Canal+ Sport 360
@@ -162,9 +164,9 @@ NO_REPLACEMENT | SportsGrid
 NO_REPLACEMENT | The World Poker Tour
 NO_REPLACEMENT | The World Poker Tour
 NO_REPLACEMENT | Women's Sports Network
+NO_REPLACEMENT | World Poker Tour
 NO_REPLACEMENT | Congo Planet Télévision (1080p) [Not 24/7]
 NO_REPLACEMENT | Couleur 3 (720p)
-NO_REPLACEMENT | Fun Vision
 NO_REPLACEMENT | Ici Radio-Canada Télé Colombie-Britannique/Yukon (CBUFT-DT) [Geo-blocked]
 NO_REPLACEMENT | Ici Radio-Canada Télé Est du Québec (CJBR-DT) [Geo-blocked]
 NO_REPLACEMENT | Ici Radio-Canada Télé Estrie (CKSH-DT) [Geo-blocked]
@@ -184,9 +186,12 @@ NO_REPLACEMENT | NRJ Hits
 NO_REPLACEMENT | Qello Concerts
 NO_REPLACEMENT | Radio Contact (1080p)
 NO_REPLACEMENT | Radio Télé Amen FM (360p) [Not 24/7]
+NO_REPLACEMENT | Radio Tele Full Gospel
+NO_REPLACEMENT | Radio Tele Ginen
 NO_REPLACEMENT | Radio Télé Kajou (480p) [Not 24/7]
 NO_REPLACEMENT | Radio Tele Planet Compas (720p) [Not 24/7]
 NO_REPLACEMENT | Radio Tele Puissance
+NO_REPLACEMENT | Radio Tele Sentinel
 NO_REPLACEMENT | Radio Télé Wisdom (360p) [Not 24/7]
 NO_REPLACEMENT | Radio Télévision Shilo (720p) [Not 24/7]
 NO_REPLACEMENT | Trace Latina (1080p)
@@ -199,10 +204,10 @@ audio
 video,640,360
 audio
 
-video,1280,720
+video,1024,576
 audio
 
-video,1024,576
+video,1280,720
 audio
 
 video,1920,1080
@@ -212,12 +217,12 @@ video,480,270
 audio
 video,640,360
 audio
-video,1280,720
-audio
 video,1024,576
 audio
+video,1280,720
+audio
 video,192
-APPLIED | FashionTV | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6490c01f3b3ce9e1aaad95be/?X-Plex-Token=ZtM4D4HnAQ3td94kKys8 -> http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
+APPLIED | FashionTV | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6490c01f3b3ce9e1aaad95be/?X-Plex-Token=YPmWe4-sv5jNpEd9iQAG -> http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 NO_REPLACEMENT | Guide Love TV (720p)
 NO_REPLACEMENT | Le Nouveau Manager TV
 NO_REPLACEMENT | Luxe TV (1080p)
@@ -231,6 +236,7 @@ NO_REPLACEMENT | MTA2 Europe (720p)
 NO_REPLACEMENT | Trace Gospel Africa Franco (1080p)
 NO_REPLACEMENT | Trace Gospel Southern Africa (1080p)
 NO_REPLACEMENT | 21 Jump Street
+NO_REPLACEMENT | ACL Cornhole TV
 NO_REPLACEMENT | AddictaTV
 NO_REPLACEMENT | AfroLandTV
 NO_REPLACEMENT | Alerte à Malibu TV
@@ -276,6 +282,7 @@ NO_REPLACEMENT | Hit List
 NO_REPLACEMENT | Hunter
 NO_REPLACEMENT | Ice Pilots NWT
 NO_REPLACEMENT | Ideas En 5 Minutos
+NO_REPLACEMENT | INTER 24/7
 NO_REPLACEMENT | ITV Deportes
 NO_REPLACEMENT | JAIL
 NO_REPLACEMENT | JDS.TV
@@ -291,6 +298,7 @@ NO_REPLACEMENT | Life Down Under
 NO_REPLACEMENT | Lone Star
 NO_REPLACEMENT | Lucha Plus
 NO_REPLACEMENT | Made In Hollywood
+NO_REPLACEMENT | Metal.Rocks
 NO_REPLACEMENT | Monster Jam
 NO_REPLACEMENT | More U
 NO_REPLACEMENT | MOTUS La Chaine
@@ -316,11 +324,15 @@ NO_REPLACEMENT | PursuitUP
 NO_REPLACEMENT | Qwest TV
 NO_REPLACEMENT | RACER International
 NO_REPLACEMENT | RCM
+NO_REPLACEMENT | Remember the ‘80s
 NO_REPLACEMENT | Revry
+NO_REPLACEMENT | Robot Wars by Mech+
 NO_REPLACEMENT | RTS 3 (720p)
 NO_REPLACEMENT | RTS Info (1080p)
 NO_REPLACEMENT | Shemaroo Bollywood
 NO_REPLACEMENT | SKWAD
+NO_REPLACEMENT | SLOPES
+NO_REPLACEMENT | Smooth Jazz
 NO_REPLACEMENT | Smurf TV
 NO_REPLACEMENT | Sonic TV
 NO_REPLACEMENT | SPEEDVISION
@@ -379,6 +391,7 @@ NO_REPLACEMENT | TeleMB (1080p)
 NO_REPLACEMENT | Telesambre (504p)
 NO_REPLACEMENT | TVcom (1080p)
 NO_REPLACEMENT | Vedia (1080p)
+NO_REPLACEMENT | ViàMatélé (1080p)
 NO_REPLACEMENT | TV5 Quebec Canada (1080p)
 NO_REPLACEMENT | TVA [Geo-blocked]
 NO_REPLACEMENT | LCN [Geo-blocked]
@@ -387,6 +400,7 @@ NO_REPLACEMENT | TV5 Unis
 NO_REPLACEMENT | 20 Minutes TV (1080p)
 NO_REPLACEMENT | ILTV (720p)
 NO_REPLACEMENT | Rhône TV (1080p) [Geo-blocked]
+NO_REPLACEMENT | T18 (1080p)
 NO_REPLACEMENT | TéléGohelle
 NO_REPLACEMENT | TV78 (720p)
 NO_REPLACEMENT | TVR (Bretagne) (720p)
@@ -424,6 +438,7 @@ NO_REPLACEMENT | RTI 1 (1080p)
 NO_REPLACEMENT | RTNC 3
 NO_REPLACEMENT | Saraounia TV
 NO_REPLACEMENT | Savane TV
+NO_REPLACEMENT | Seneweb TV [Geo-blocked]
 NO_REPLACEMENT | Télé Congo (720p)
 NO_REPLACEMENT | Tele Sahel (1080p)
 NO_REPLACEMENT | Tele Tchad (1080p)
@@ -449,6 +464,8 @@ NO_REPLACEMENT | Le Meilleur de la TV Réalité
 NO_REPLACEMENT | Les Télétubbies
 NO_REPLACEMENT | Masha et Michka
 NO_REPLACEMENT | Motus
+NO_REPLACEMENT | Mr Bean Animated
+NO_REPLACEMENT | Quantum Makers
 NO_REPLACEMENT | Red Bull TV
 NO_REPLACEMENT | Rolling Stones Takeover
 NO_REPLACEMENT | Rookie Blue
@@ -468,6 +485,7 @@ NO_REPLACEMENT | One Nation TV (720p) [Not 24/7]
 NO_REPLACEMENT | PSTV HD (480p) [Not 24/7]
 NO_REPLACEMENT | REFLET TV (1080p)
 NO_REPLACEMENT | RL PRO TV
+NO_REPLACEMENT | RTH-TV1 (1080p)
 NO_REPLACEMENT | RTVS1
 NO_REPLACEMENT | SOS Docteur TV (480p) [Not 24/7]
 NO_REPLACEMENT | Sunu Label TV (480p) [Not 24/7]
@@ -479,9 +497,61 @@ NO_REPLACEMENT | TNH (720p)
 NO_REPLACEMENT | TR24 (720p)
 NO_REPLACEMENT | Trace Africa (1080p)
 NO_REPLACEMENT | Trends Z (1080p)
-NO_REPLACEMENT | Türkmenistan (406p) [Not 24/7]
 NO_REPLACEMENT | TV Lux (1080p)
 NO_REPLACEMENT | TVT (720p) [Not 24/7]
+NO_REPLACEMENT | ARTE Regards – La cocaïne dans le viseur de l’Europe [ARTE]
+NO_REPLACEMENT | ARTE Regards – Sur la piste des personnes disparues [ARTE]
+NO_REPLACEMENT | cette scène révolutionnaire [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/hHKdvVE9cm27B6pibEp8e5/940x530" group-title="50 - REPLAY ARTE - Enquêtes et société" type="movie",Le dessous des images – La manif, cette scène révolutionnaire [ARTE]
+NO_REPLACEMENT | Espionnés par nos apps [ARTE]
+NO_REPLACEMENT | L'oligarque et le marchand d'art (2/3) [ARTE]
+NO_REPLACEMENT | Le dessous des images – Quand l'IA multiplie les charlatans de la médecine [ARTE]
+NO_REPLACEMENT | Le dessous des images – Quand le Salvador exporte sa ”prison témoin” [ARTE]
+NO_REPLACEMENT | le royaume des cybercriminels [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/EupTAbyz8KS37beKGEcNoP/940x530" group-title="50 - REPLAY ARTE - Enquêtes et société" type="movie",Sources – Telegram, le royaume des cybercriminels [ARTE]
+NO_REPLACEMENT | Sources – La milice hindoue de la terreur [ARTE]
+NO_REPLACEMENT | Sources – Russie : les dessous d’un embargo contourné [ARTE]
+NO_REPLACEMENT | au temps de la peste noire [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/YuoHQHpVQsHqAWEHTFEZDS/940x530" group-title="50 - REPLAY ARTE - Histoire et découvertes" type="movie",En Italie, au temps de la peste noire [ARTE]
+NO_REPLACEMENT | Enquête au cœur de la jungle colombienne – Le secret des hommes-jaguars [ARTE]
+NO_REPLACEMENT | la menace fantôme – Les coulisses de l'histoire [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/MQikDWWmYAMNqVvL8iEi3L/940x530" group-title="50 - REPLAY ARTE - Histoire et découvertes" type="movie",U-Boot, la menace fantôme – Les coulisses de l'histoire [ARTE]
+NO_REPLACEMENT | Sapiens et le pouvoir des histoires [ARTE]
+NO_REPLACEMENT | animaux et jardin" type="movie",ARTE Regards – Des légumes géants dans le potager [ARTE]
+NO_REPLACEMENT | animaux et jardin" type="movie",La mort au bout des crocs – Serpents venimeux d’Afrique [ARTE]
+NO_REPLACEMENT | animaux et jardin" type="movie",La pieuvre géante du Pacifique [ARTE]
+NO_REPLACEMENT | animaux et jardin" type="movie",Le caniche [ARTE]
+NO_REPLACEMENT | animaux et jardin" type="movie",Les métamorphoses des glaces polaires – Un défi pour les écosystèmes [ARTE]
+NO_REPLACEMENT | animaux et jardin" type="movie",Sur les traces des castors de nos rivières [ARTE]
+NO_REPLACEMENT | 120 jours avec un rein de cochon – La promesse des xénogreffes ? [ARTE]
+NO_REPLACEMENT | anxieux [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/hRJZWaFVwXRRGhQFXhJRcY/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Psycho – Moi, anxieux [ARTE]
+NO_REPLACEMENT | dépendant.e [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/jwzp39bnqiMDKxP5iLY24S/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Psycho – Moi, dépendant.e [ARTE]
+NO_REPLACEMENT | dépressif [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/n4auSTYh39PZN8wRPMW3u7/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Psycho – Moi, dépressif [ARTE]
+NO_REPLACEMENT | être intime avec l'IA [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/rUMB2n4njQdWMhkytgjL4o/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",”Finding Connection”, être intime avec l'IA [ARTE]
+NO_REPLACEMENT | Idée 3D – Neurosciences : que devient l’inconscient ? [ARTE]
+NO_REPLACEMENT | le mal d’une génération [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/VYhJpbAJrYqZmWDx2drLKW/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Solitude, le mal d’une génération [ARTE]
+NO_REPLACEMENT | Le Vortex – Sommes-nous aveugles à nos propres préjugés ? [ARTE]
+NO_REPLACEMENT | Psycho – Moi et l'obésité [ARTE]
+NO_REPLACEMENT | Que gagne-t-on à ne plus faire ? – Les Idées larges avec Aurélien Berlan [ARTE]
+NO_REPLACEMENT | résilient [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/QjcrcRoF6e8RxV3GFyQbWh/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Psycho – Moi, résilient [ARTE]
+NO_REPLACEMENT | sans attache [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/zHVJnrvejftdbCwQ8xRBEe/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Psycho – Moi, sans attache [ARTE]
+NO_REPLACEMENT | Unhappy – Sentir et toucher [ARTE]
+NO_REPLACEMENT | Voyages au pays des maths – L’hypothèse de Riemann [ARTE]
+NO_REPLACEMENT | ARTE Regards – Championnat du monde de la frite à Arras [ARTE]
+NO_REPLACEMENT | les mandalas de sable [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/KFjHrgbXCSZSeJtvzioS7n/940x530" group-title="50 - REPLAY ARTE - Voyages et vie pratique" type="movie",360° Reportage – Népal, les mandalas de sable [ARTE]
+NO_REPLACEMENT | capitale de la rupture [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/03caa18e-bb3a-490e-adeb-7feb097fed23.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Marseille, capitale de la rupture [HorsCiné]
+NO_REPLACEMENT | Carnaval Indépendant de la Plaine et Noailles 2019 [HorsCiné]
+NO_REPLACEMENT | Démocratie(s) ? [HorsCiné]
+NO_REPLACEMENT | Le Jour d'après - Une histoire du bidonville de Metz [HorsCiné]
+NO_REPLACEMENT | le réveil du monstre ! [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/b416b45f-08cd-4835-bc0a-f84c072e1130.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Carnaval à Crest, le réveil du monstre ! [HorsCiné]
+NO_REPLACEMENT | Livrer bataille [HorsCiné]
+NO_REPLACEMENT | Pied de biche [HorsCiné]
+NO_REPLACEMENT | Pub partout ! [HorsCiné]
+NO_REPLACEMENT | Rêves en place [HorsCiné]
+NO_REPLACEMENT | Un Soir [HorsCiné]
+NO_REPLACEMENT | Dans la mer [HorsCiné]
+NO_REPLACEMENT | Diplomates en action – sur tous les terrains en Ukraine
+NO_REPLACEMENT | J’y crois : la décentralisation au Mali
+NO_REPLACEMENT | La mer : merveilleuse et menacée
+NO_REPLACEMENT | Le petit robot Nao aide les enfants autistes
+NO_REPLACEMENT | Les sentiers de l’intégration
+NO_REPLACEMENT | Verrerie La Rochère
 NO_REPLACEMENT | AC TV (480p) [Not 24/7]
 NO_REPLACEMENT | ATV (400p) [Not 24/7]
 NO_REPLACEMENT | Beb TV (720p)
