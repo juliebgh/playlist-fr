@@ -2,9 +2,6 @@
 #EXTINF:359 tvg-name="101 raisons de lutter [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/eb16f3f6-bd86-4727-848c-1800c0133750.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",101 raisons de lutter [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/c47b8222-5a69-4276-82cf-cf2970cb6fdd | Attribution - Share Alike
 https://videos.domainepublic.net/static/streaming-playlists/hls/c47b8222-5a69-4276-82cf-cf2970cb6fdd/9e080cdf-f81e-4de0-8991-03470036239e-480.m3u8
-#EXTINF:3298 tvg-name="120 jours avec un rein de cochon – La promesse des xénogreffes ? [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/ytbdtwhS4WWrAkqWufvTaL/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",120 jours avec un rein de cochon – La promesse des xénogreffes ? [ARTE]
-#SOURCE: https://www.arte.tv/fr/videos/122698-000-A/120-jours-avec-un-rein-de-cochon/ | disponibilité annoncée jusqu'au 2028-03-25
-https://manifest-arte.akamaized.net/api/manifest/v1/Generate/28915173-ec8c-42ba-854f-0a379a49d6d8/fr/XQ+KS+CHEV1/122698-000-A.m3u8
 #EXTINF:485 tvg-name="17oct61 [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/dcbd8a0f-58f9-4364-a54a-e47b1171f131.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",17oct61 [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/2fded107-164f-46cf-a1ac-44db8193aba5 | Attribution - Share Alike
 https://videos.domainepublic.net/static/streaming-playlists/hls/2fded107-164f-46cf-a1ac-44db8193aba5/03e61822-3109-4545-b84a-efb0107d77b4-360.m3u8
@@ -20,14 +17,12 @@ https://videos.domainepublic.net/static/streaming-playlists/hls/59b3b810-cd30-4e
 https://videos.domainepublic.net/static/streaming-playlists/hls/8d5146f6-c4a7-4b1a-879c-bcadfe58d8c5/2e0bb0b2-248f-440b-b1a0-dcfaf50250c8-720.m3u8
 #EXTINF:-1 tvg-id="3ABNFrench.us" tvg-logo="https://i.imgur.com/B5gsM7m.png" group-title="17 - SPIRITUALITE",3ABN French
 https://3abn.bozztv.com/3abn2/Fre_live/smil:Fre_live.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="4KidsTV.dz@SD" tvg-logo="https://i.imgur.com/507piHp.png" group-title="Kids",4Kids TV (1080p)
-http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
 #EXTINF:-1 tvg-id="6ter.fr" tvg-logo="https://i.imgur.com/2nd5Cox.png" group-title="01 - TNT & GENERALISTES",6ter (1080p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="7Info.ci" tvg-logo="https://i.imgur.com/jcl1nNR.png" group-title="02 - INFOS",7 Info
-https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8
 #EXTINF:-1 tvg-id="7Info.ci@SD" tvg-logo="https://i.imgur.com/jcl1nNR.png" group-title="News",7 Info (1080p)
 https://stream.7info.net/live/7info/index.m3u8
+#EXTINF:-1 tvg-id="7Info.ci" tvg-logo="https://i.imgur.com/jcl1nNR.png" group-title="02 - INFOS",7 Info
+https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8
 #EXTINF:-1 channel-id="FRBD4100002R7" tvg-id="FRBD4100002R7" tvg-chno="4515" tvg-name="750g" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4100002R7_20260528T055254SQUARE.png" group-title="32 - SAMSUNG TV PLUS FR",750g
 https://jmp2.uk/stvp-FRBD4100002R7
 #EXTINF:360 tvg-name="+96 [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/606d51b5-f4f0-44dd-8c9f-a8f6d6351ef1.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",+96 [HorsCiné]
@@ -53,10 +48,14 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
 #EXTINF:310 tvg-name="Absences [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/f8b0f2a1-e1c1-4c86-b76f-40e7b08ce6fd.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Absences [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/301efd5a-99a0-4308-aa7b-2f3082677cc5 | Attribution - Non Commercial - No Derivatives
 https://videos.domainepublic.net/static/streaming-playlists/hls/301efd5a-99a0-4308-aa7b-2f3082677cc5/e945fab5-bb11-41de-be31-d009516e67a4-720.m3u8
+#EXTINF:-1 channel-id="plex-63504925a97bd70eaef54f01" tvg-id="63504925a97bd70eaef54f01" tvg-name="ACL Cornhole TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d1076185-58d6-411b-ba73-1126837074dd/Plex_cornhole__1500x1000_white_-_Brendan_Canning_white_rdx.png" group-title="20 - SUISSE FR",ACL Cornhole TV
+https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-63504925a97bd70eaef54f01/?X-Plex-Token=ySevn_W7wHp6cC2fpePs
 #EXTINF:-1 tvg-id="Action.fr@SD" tvg-logo="https://i.imgur.com/Zv9VsVq.png" group-title="Movies",Action (540p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
 #EXTINF:-1 channel-id="FRBD2300001UQ" tvg-id="FRBD2300001UQ" tvg-chno="4858" tvg-name="Action Club" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD2300001UQ_20260528T055208SQUARE.png" group-title="09 - CINEMA",Action Club
 https://jmp2.uk/stvp-FRBD2300001UQ
+#EXTINF:-1 channel-id="plex-69d6d88b1790acff6189dea5" tvg-id="69d6d88b1790acff6189dea5" tvg-name="AddictaTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/377dc2cb-53dd-4034-84e1-125be2b086c0/2WHITEaddictaTV_Logo_Transparency-Backgroud-Official-Brand_1500x1000px.png" group-title="20 - SUISSE FR",AddictaTV
+https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-69d6d88b1790acff6189dea5/?X-Plex-Token=ySevn_W7wHp6cC2fpePs
 #EXTINF:-1 channel-id="FRBD5100001ZA" tvg-id="FRBD5100001ZA" tvg-chno="4188" tvg-name="ADN" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD5100001ZA_20260721T035849SQUARE.png" group-title="32 - SAMSUNG TV PLUS FR",ADN
 https://jmp2.uk/stvp-FRBD5100001ZA
 #EXTINF:-1 tvg-id="ADNTVPlus.fr" tvg-logo="https://i.imgur.com/HQZQyWt.png" group-title="23 - FRANCE REGIONS & THEMATIQUES",ADN TV+ (720p)
@@ -65,8 +64,6 @@ https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8
 #EXTINF:-1 channel-id="FR1400005J7" tvg-id="FR1400005J7" tvg-chno="4422" tvg-name="Adrenaline Spica Life" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1400005J7_20260929T041423SQUARE.png" group-title="20 - SUISSE FR",Adrenaline Spica Life
 https://jmp2.uk/stvp-FR1400005J7
-#EXTINF:-1 tvg-id="AflamTV.ma@SD" tvg-logo="https://i.imgur.com/XqQxO9J.png" group-title="Movies",Aflam TV (720p)
-http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8
 #EXTINF:-1 tvg-id="Africa24.fr" tvg-logo="https://africa24tv.com/wp-content/uploads/2021/09/logo.png" group-title="25 - AFRIQUE FRANCOPHONE",Africa 24 (1080p)
 https://africa24.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8
 #EXTINF:-1 tvg-id="Africa24English.fr@SD" tvg-logo="https://africa24tv.com/wp-content/uploads/2023/12/logo-Africa24TVEnglish.png" group-title="News",Africa 24 English (1080p)
@@ -77,10 +74,12 @@ https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
 https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8
 #EXTINF:-1 tvg-id="AfrikInfoTV.gn" tvg-logo="https://i.imgur.com/hz2LOD8.jpeg" group-title="25 - AFRIQUE FRANCOPHONE",Afrik Info TV
 https://kali.vdopanel.com:3119/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="AfroturkTV.tr" tvg-logo="https://i.imgur.com/fWlLvRA.png" group-title="15 - CULTURE",Afroturk TV (1080p)
-https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="AfrocultureTV.ci" tvg-logo="https://i.imgur.com/bjaZ3kO.png" group-title="04 - REPORTAGES & DOCS",Afroculture TV
+https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8
 #EXTINF:-1 tvg-id="AfroturkTV.tr@SD" tvg-logo="https://i.imgur.com/fWlLvRA.png" group-title="General",Afroturk TV (1080p)
 https://edge.taksimbilisim.com/naturaltv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="AfroturkTV.tr" tvg-logo="https://i.imgur.com/fWlLvRA.png" group-title="15 - CULTURE",Afroturk TV (1080p)
+https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
 #EXTINF:-1 channel-id="FR1100002RF" tvg-id="FR1100002RF" tvg-chno="4632" tvg-name="AFTER FOOT TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1100002RF_20260622T063925SQUARE.png" group-title="12 - SPORT",AFTER FOOT TV
 https://jmp2.uk/stvp-FR1100002RF
 #EXTINF:-1 tvg-id="AhlouSunnahTV.sn@SD" tvg-logo="https://sunnahmediagroupe.com/logo.webp" group-title="Religious",Ahlou Sunnah TV
@@ -89,9 +88,6 @@ https://tv.sunnahmediagroupe.com/index.m3u8
 https://tv.airconnectradio.com/live.m3u8
 #EXTINF:-1 tvg-id="AL24News.dz" tvg-logo="https://i.imgur.com/vyVEXYL.png" group-title="02 - INFOS",AL24 News
 https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
-#EXTINF:1463 tvg-name="Alberta : forever Canadians – ARTE Reportage [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/epfGyeUJUHHQ2Qh45vpri6/940x530" group-title="04 - REPORTAGES & DOCS" type="movie",Alberta : forever Canadians – ARTE Reportage [ARTE]
-#SOURCE: https://www.arte.tv/fr/videos/135320-000-A/alberta-forever-canadians/ | disponibilité annoncée jusqu'au 2036-12-02
-https://manifest-arte.akamaized.net/api/manifest/v1/Generate/6f612125-e96c-4095-8d0f-97550317a173/fr/XQ+KS+CHEV1/135320-000-A.m3u8
 #EXTINF:-1 channel-id="60afaa535580be0007ac9ee4" tvg-id="60afaa535580be0007ac9ee4" tvg-chno="110" tvg-name="Alerte à Malibu" tvg-logo="https://images.pluto.tv/channels/60afaa535580be0007ac9ee4/colorLogoPNG.png" group-title="31 - PLUTO TV FR",Alerte à Malibu
 https://jmp2.uk/plu-60afaa535580be0007ac9ee4.m3u8
 #EXTINF:-1 channel-id="FR3600007GW" tvg-id="FR3600007GW" tvg-chno="4291" tvg-name="Alerte Cobra" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3600007GW_20260622T063931SQUARE.png" group-title="31 - PLUTO TV FR",Alerte Cobra
@@ -100,6 +96,8 @@ https://jmp2.uk/stvp-FR3600007GW
 https://jmp2.uk/plu-6618e3037bcd8600089b62a8.m3u8
 #EXTINF:-1 tvg-id="AlpedHuezTV.fr" tvg-logo="https://i.imgur.com/090tCQ5.png" group-title="40 - AUTRES FRANCOPHONES",Alpe d’Huez TV (720p) [Not 24/7]
 https://edge13.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8
+#EXTINF:-1 channel-id="plex-62efbb8652f7d73061eec498" tvg-id="62efbb8652f7d73061eec498" tvg-name="Alternative" tvg-logo="https://provider-static.plex.tv/epg/cms/production/bf09a995-48fe-45f6-abb3-56b442494c12/Rock_alternatives_Rdx.png" group-title="20 - SUISSE FR",Alternative
+https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-62efbb8652f7d73061eec498/?X-Plex-Token=ySevn_W7wHp6cC2fpePs
 #EXTINF:-1 tvg-id="AmouYazidTV.dz" tvg-logo="https://i.imgur.com/L8UPGPC.png" group-title="40 - AUTRES FRANCOPHONES",Amou Yazid TV (576p)
 http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
 #EXTINF:-1 tvg-id="AnimationVideoPhotoWebTV.fr" tvg-name="AnimationVideoPhoto WebTV" group-title="23 - FRANCE REGIONS",AnimationVideoPhoto WebTV
@@ -107,21 +105,9 @@ http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
 https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
 #EXTINF:-1 tvg-id="Animaux.fr@SD" tvg-logo="https://i.imgur.com/FM9FVAG.png" group-title="Education",Animaux (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
-#EXTINF:1789 tvg-name="ARTE Regards – Des légumes géants dans le potager [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/odTqD9HLWjpgmCxUDgRTha/940x530" group-title="50 - REPLAY ARTE - Nature, animaux et jardin" type="movie",ARTE Regards – Des légumes géants dans le potager [ARTE]
-#SOURCE: https://www.arte.tv/fr/videos/134335-002-A/arte-regards/ | disponibilité annoncée jusqu'au 2031-12-09
-https://manifest-arte.akamaized.net/api/manifest/v1/Generate/84fcca08-49de-48e5-af45-eefeb668bbff/fr/XQ+KS+CHEV1/134335-002-A.m3u8
-#EXTINF:3123 tvg-name="La mort au bout des crocs – Serpents venimeux d’Afrique [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/vjqdkGYSnjQ2CjkkYPcny3/940x530" group-title="50 - REPLAY ARTE - Nature, animaux et jardin" type="movie",La mort au bout des crocs – Serpents venimeux d’Afrique [ARTE]
-#SOURCE: https://www.arte.tv/fr/videos/109371-000-F/la-mort-au-bout-des-crocs/ | disponibilité annoncée jusqu'au 2027-03-06
-https://manifest-arte.akamaized.net/api/manifest/v1/Generate/6ee0bf24-c703-4b6b-8b6a-9076734cc5ea/fr/XQ+KS+CHEV1/109371-000-F.m3u8
 #EXTINF:2598 tvg-name="La pieuvre géante du Pacifique [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/RBRABr3QwcB6Ganq5hZtiY/940x530" group-title="50 - REPLAY ARTE - Nature, animaux et jardin" type="movie",La pieuvre géante du Pacifique [ARTE]
 #SOURCE: https://www.arte.tv/fr/videos/086928-000-A/la-pieuvre-geante-du-pacifique/ | disponibilité annoncée jusqu'au 2027-01-02
 https://manifest-arte.akamaized.net/api/manifest/v1/Generate/dae5535a-9b3c-4dca-abb3-428c254a5233/fr/XQ+KS+CHEV1/086928-000-A.m3u8
-#EXTINF:2587 tvg-name="Le caniche [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/rKz6mAjUsGECj4B4oMCCwV/940x530" group-title="50 - REPLAY ARTE - Nature, animaux et jardin" type="movie",Le caniche [ARTE]
-#SOURCE: https://www.arte.tv/fr/videos/128771-000-A/le-caniche/ | disponibilité annoncée jusqu'au 2027-02-24
-https://manifest-arte.akamaized.net/api/manifest/v1/Generate/c995b467-9dcc-460d-8e9d-918e4aecd5f9/fr/XQ+KS+CHEV1/128771-000-A.m3u8
-#EXTINF:3131 tvg-name="Les métamorphoses des glaces polaires – Un défi pour les écosystèmes [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/Bo4Cg9mMQQhEBTNAPksMrP/940x530" group-title="50 - REPLAY ARTE - Nature, animaux et jardin" type="movie",Les métamorphoses des glaces polaires – Un défi pour les écosystèmes [ARTE]
-#SOURCE: https://www.arte.tv/fr/videos/116011-000-A/les-metamorphoses-des-glaces-polaires/ | disponibilité annoncée jusqu'au 2028-12-31
-https://manifest-arte.akamaized.net/api/manifest/v1/Generate/62180921-0374-4647-acfe-65803b1521f0/fr/XQ+KS+CHEV1/116011-000-A.m3u8
 #EXTINF:3105 tvg-name="Sur les traces des castors de nos rivières [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/Lvwafe5faJ5WCoZKK3EDyY/940x530" group-title="50 - REPLAY ARTE - Nature, animaux et jardin" type="movie",Sur les traces des castors de nos rivières [ARTE]
 #SOURCE: https://www.arte.tv/fr/videos/127015-000-A/sur-les-traces-des-castors-de-nos-rivieres/ | disponibilité annoncée jusqu'au 2027-03-06
 https://manifest-arte.akamaized.net/api/manifest/v1/Generate/8a160c6a-0ea2-40b4-9cab-94a69313587c/fr/XQ+KS+CHEV1/127015-000-A.m3u8
@@ -138,9 +124,6 @@ https://videos.domainepublic.net/static/streaming-playlists/hls/6a938def-5626-46
 https://videos.domainepublic.net/static/streaming-playlists/hls/1652c5ba-2fe5-43c7-8c84-904601b9ce2b/583d4f64-abd2-4fb1-bab4-564e1857e1e7-720.m3u8
 #EXTINF:-1 channel-id="FR3900002FW" tvg-id="FR3900002FW" tvg-chno="4372" tvg-name="Au coeur du danger" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3900002FW_20260310T031715SQUARE.png" group-title="32 - SAMSUNG TV PLUS FR",Au coeur du danger
 https://jmp2.uk/stvp-FR3900002FW
-#EXTINF:5206 tvg-name="En Italie, au temps de la peste noire [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/YuoHQHpVQsHqAWEHTFEZDS/940x530" group-title="50 - REPLAY ARTE - Histoire et découvertes" type="movie",En Italie, au temps de la peste noire [ARTE]
-#SOURCE: https://www.arte.tv/fr/videos/119534-000-A/en-italie-au-temps-de-la-peste-noire/ | disponibilité annoncée jusqu'au 2030-05-31
-https://manifest-arte.akamaized.net/api/manifest/v1/Generate/50b6848b-e118-4dd6-8f7c-e9aa8e8f6b2a/fr/XQ+KS+CHEV1/119534-000-A.m3u8
 #EXTINF:-1 tvg-id="Automotolachaine.fr@SD" tvg-logo="https://i.imgur.com/ebf2uc7.png" group-title="Auto",Automoto la chaine (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
 #EXTINF:803 tvg-name="Aux confins [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/68df6f2e-6185-4b6b-b1c6-9f85454d8c0e.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Aux confins [HorsCiné]
@@ -164,8 +147,6 @@ https://tv.voozmedia.fun/benietv/index.m3u8
 https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="BeninWebTV.bj" tvg-logo="https://i.imgur.com/CYy4n0N.png" group-title="25 - AFRIQUE FRANCOPHONE",Bénin Web TV (720p)
 https://stream.beninwebtv.bj/2/live/stream.m3u8
-#EXTINF:-1 tvg-id="BerbereTV.fr@SD" tvg-logo="https://i.imgur.com/Uc2PAmL.png" group-title="Culture",Berbere TV (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8
 #EXTINF:-1 channel-id="664c8ba33d173b00080ef0c8" tvg-id="664c8ba33d173b00080ef0c8" tvg-chno="525" tvg-name="Beyblade" tvg-logo="https://images.pluto.tv/channels/664c8ba33d173b00080ef0c8/colorLogoPNG.png" group-title="11 - EMISSIONS & DIVERTISSEMENT",Beyblade
 https://jmp2.uk/plu-664c8ba33d173b00080ef0c8.m3u8
 #EXTINF:-1 channel-id="FR1400003Y0" tvg-id="FR1400003Y0" tvg-chno="4555" tvg-name="BFM 2" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1400003Y0_20241015T040216SQUARE.png" group-title="02 - INFOS",BFM 2
@@ -182,10 +163,10 @@ https://jmp2.uk/stvp-FRBD410000783
 https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8
 #EXTINF:-1 tvg-id="BlueBloods.de@FR" tvg-logo="https://images.pluto.tv/channels/66f55a9a747bfa0008521859/colorLogoPNG.png" group-title="31 - PLUTO TV FR",Blue Bloods
 https://jmp2.uk/plu-66f55a9a747bfa0008521859.m3u8
-#EXTINF:-1 channel-id="FRAJ3800010QO" tvg-id="FRAJ3800010QO" tvg-chno="4811" tvg-name="Bob l’éponge" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRAJ3800010QO_20260622T063917SQUARE.png" group-title="11 - EMISSIONS & DIVERTISSEMENT",Bob l’éponge
-https://jmp2.uk/stvp-FRAJ3800010QO
 #EXTINF:-1 tvg-id="Bobleponge.us@CA" tvg-logo="https://images.pluto.tv/channels/66588931a3865300085ca800/colorLogoPNG.png" group-title="Kids",Bob l'eponge (720p)
 https://jmp2.uk/plu-66588931a3865300085ca800.m3u8
+#EXTINF:-1 channel-id="FRAJ3800010QO" tvg-id="FRAJ3800010QO" tvg-chno="4811" tvg-name="Bob l’éponge" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRAJ3800010QO_20260622T063917SQUARE.png" group-title="11 - EMISSIONS & DIVERTISSEMENT",Bob l’éponge
+https://jmp2.uk/stvp-FRAJ3800010QO
 #EXTINF:-1 channel-id="FRBC3900003ZH" tvg-id="FRBC3900003ZH" tvg-chno="4201" tvg-name="Bons Plans et Arnaques" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC3900003ZH_20260616T034218SQUARE.png" group-title="32 - SAMSUNG TV PLUS FR",Bons Plans et Arnaques
 https://jmp2.uk/stvp-FRBC3900003ZH
 #EXTINF:-1 tvg-id="Boomerang.fr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png" group-title="Kids",Boomerang (France) HD (720p)
@@ -212,10 +193,11 @@ https://videos.domainepublic.net/static/streaming-playlists/hls/53f60c85-46fc-42
 https://jmp2.uk/stvp-FR700007HY
 #EXTINF:-1 tvg-id="BX1.be" tvg-logo="https://i.imgur.com/0OkSa6c.png" group-title="21 - BELGIQUE FR",BX1 (720p) [Not 24/7]
 https://59959724487e3.streamlock.net/stream/live/playlist.m3u8
+#EXTINF:877 tvg-name="L’anarchie, c’est pas ce que tu crois [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/152d58fa-2de0-4265-9e97-daff3a9c44ce.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",L’anarchie, c’est pas ce que tu crois [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/b099b49a-6b49-4718-843d-bc126d84593c | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/b099b49a-6b49-4718-843d-bc126d84593c/42984b06-c85a-4705-ba93-e6aaa37e2cd8-720.m3u8
 #EXTINF:-1 channel-id="FR2600010LM" tvg-id="FR2600010LM" tvg-chno="4427" tvg-name="C'est pas sorcier" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600010LM_20260929T041436SQUARE.png" group-title="31 - PLUTO TV FR",C'est pas sorcier
 https://jmp2.uk/stvp-FR2600010LM
-#EXTINF:-1 tvg-id="CStar.fr" tvg-logo="https://i.imgur.com/w4kAX1V.png" group-title="01 - TNT & GENERALISTES",C Star (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8
 #EXTINF:-1 channel-id="plex-65b1568052aa31b8f64da064" tvg-id="65b1568052aa31b8f64da064" tvg-name="C4 en Alerta" tvg-logo="https://provider-static.plex.tv/epg/cms/production/51402fbd-48ad-4307-a1be-a60c692684f6/Logotipo_C4_En_Alerta_1500x1000_for_dark_backgrounds_-_James_Stowe.png" group-title="20 - SUISSE FR",C4 en Alerta
 https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-65b1568052aa31b8f64da064/?X-Plex-Token=2jhWPgagJLTh-Q6zyx_d
 #EXTINF:688 tvg-name="Ça brûle [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/140232fd-e1a1-442b-9fc1-68acbbaa3c9b.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Ça brûle [HorsCiné]
@@ -227,20 +209,12 @@ https://stream.it-innov.com/cam10tv/index.m3u8
 https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6164a963766ab4f9f57e81b1/?X-Plex-Token=2jhWPgagJLTh-Q6zyx_d
 #EXTINF:-1 tvg-id="Canaf54TV.uk" tvg-logo="https://i.imgur.com/viB0FS2.png" group-title="25 - AFRIQUE FRANCOPHONE",Canaf54 TV
 https://5caf24a595d94.streamlock.net:1937/pvyugfkzkc/pvyugfkzkc/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalPlus.fr@SD" tvg-logo="https://i.imgur.com/5HcyMnW.png" group-title="Entertainment",Canal+ (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
 #EXTINF:-1 tvg-id="CanalAlphaJura.ch" tvg-name="Canal Alpha Jura" group-title="20 - SUISSE FR",Canal Alpha Jura
 #SOURCE: Flux public référencé par iptv-org ; manifeste accessible le 26-12-2026
 https://canalalphaju.vedge.infomaniak.com/livecast/ik:canalalphaju/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalAlphaNeuchatel.ch" tvg-name="Canal Alpha Neuchatel" group-title="20 - SUISSE FR",Canal Alpha Neuchatel
 #SOURCE: Flux public référencé par iptv-org ; manifeste accessible le 26-12-2026
 https://canalalpha.vedge.infomaniak.com/livecast/ik:canalalpha/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr@French" tvg-logo="https://i.imgur.com/RPZFpcH.png" group-title="Movies",Canal+ Box Office (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
-#EXTINF:-1 tvg-id="CanalPlusDocs.fr@SD" tvg-logo="https://i.imgur.com/WFXhE8f.png" group-title="Documentary",Canal+ Docs (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
-#EXTINF:-1 tvg-id="CanalPlusFoot.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Canal%2BFoot.png" group-title="Sports",Canal+ Foot (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
 #EXTINF:-1 tvg-id="CanalJ.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Canal_J_2019_Logo.png/960px-Canal_J_2019_Logo.png" group-title="Kids",Canal J (1080p)
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b
 #EXTINF:-1 tvg-id="CFTUDT.ca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/97/Savoir_m%C3%A9dia_logo_3.png" group-title="04 - REPORTAGES & DOCS",Canal Savoir (360p)
@@ -263,8 +237,6 @@ https://lfmmd.vedge.infomaniak.com/livecast/ik:carac5/manifest.m3u8
 #EXTINF:1304 tvg-name="Carnets de rêves [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/c57f3d6d-38d0-45f5-994f-e69275f034ea.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Carnets de rêves [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/1d0a6877-7801-4733-ab4f-5d8d9b48e46c | Attribution - Non Commercial - No Derivatives
 https://videos.domainepublic.net/static/streaming-playlists/hls/1d0a6877-7801-4733-ab4f-5d8d9b48e46c/4fd2a2d2-d62c-43f1-a761-3add40568315-352.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@France" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Animation;Kids",Cartoon Network CEE France (720p)
-http://edge02.cdn.omxx.net/live/no/no/cartoon_network/cartoon_network_hd/index.m3u8
 #EXTINF:-1 tvg-id="CaviTV.gn@SD" tvg-logo="https://i.imgur.com/kwXzUwd.png" group-title="General",Cavi TV (1080p)
 https://broadlio.com/hls/tv/cavi-tv.m3u8
 #EXTINF:377 tvg-name="Cerveau (in)disponible [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/18d9f924-5a25-4c62-860e-6e9676cbe459.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Cerveau (in)disponible [HorsCiné]
@@ -272,15 +244,10 @@ https://broadlio.com/hls/tv/cavi-tv.m3u8
 https://videos.domainepublic.net/static/streaming-playlists/hls/8243c050-d1e6-48c4-9fca-0da6841f35d9/a8633330-c920-4aff-9bcf-0a6fdef12fe4-720.m3u8
 #EXTINF:-1 channel-id="plex-693cbba358076a970420f597" tvg-id="693cbba358076a970420f597" tvg-name="Cesar's Pack Leader TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e24d3a4c-4948-4155-82c5-b7eec0fa50b8/Cesar_Logo_Transparent_WHTRDX.png" group-title="20 - SUISSE FR",Cesar's Pack Leader TV
 https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-693cbba358076a970420f597/?X-Plex-Token=2jhWPgagJLTh-Q6zyx_d
-#EXTINF:624 tvg-name="Le dessous des images – La manif, cette scène révolutionnaire [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/hHKdvVE9cm27B6pibEp8e5/940x530" group-title="50 - REPLAY ARTE - Enquêtes et société" type="movie",Le dessous des images – La manif, cette scène révolutionnaire [ARTE]
-#SOURCE: https://www.arte.tv/fr/videos/127395-118-A/le-dessous-des-images/ | disponibilité annoncée jusqu'au 2031-11-12
-https://manifest-arte.akamaized.net/api/manifest/v1/Generate/e269eeca-a815-467b-9c29-e568116511a3/fr/XQ+KS+CHEV1/127395-118-A.m3u8
-#EXTINF:-1 tvg-id="CGTNFrench.cn" tvg-logo="https://i.imgur.com/BwhledK.png" group-title="02 - INFOS",CGTN French (1080p)
-https://amg01314-cgtn-amg01314c2-rakuten-us-1319.playouts.now.amagi.tv/cgtn-fr-rakuten/playlist.m3u8
 #EXTINF:-1 tvg-id="CGTNFrench.cn@SD" tvg-logo="https://i.imgur.com/BwhledK.png" group-title="News",CGTN French (1080p)
 https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
-#EXTINF:-1 tvg-id="ChampionTV.ci" tvg-logo="https://i.imgur.com/WjHSrHN.png" group-title="12 - SPORT",Champion TV
-https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8
+#EXTINF:-1 tvg-id="CGTNFrench.cn" tvg-logo="https://i.imgur.com/BwhledK.png" group-title="02 - INFOS",CGTN French (1080p)
+https://amg01314-cgtn-amg01314c2-rakuten-us-1319.playouts.now.amagi.tv/cgtn-fr-rakuten/playlist.m3u8
 #EXTINF:-1 tvg-id="ChandelTV.tg" tvg-logo="https://i.imgur.com/jQO7dVE.png" group-title="40 - AUTRES FRANCOPHONES",Chandel TV (720p)
 https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8
 #EXTINF:-1 channel-id="60dc6937b450ad0007377e48" tvg-id="60dc6937b450ad0007377e48" tvg-chno="1010" tvg-name="Charlotte aux Fraises" tvg-logo="https://images.pluto.tv/channels/60dc6937b450ad0007377e48/colorLogoPNG.png" group-title="31 - PLUTO TV FR",Charlotte aux Fraises
@@ -310,10 +277,6 @@ https://jmp2.uk/plu-6a31608fac88749b9cb85dd8.m3u8
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
 #EXTINF:-1 tvg-id="CinedAsiebyPlutoTV.de@FR" tvg-logo="https://images.pluto.tv/channels/62f3e2d000418d00070f7dbc/colorLogoPNG_1751272759694.png" group-title="09 - CINEMA",Ciné d'Asie by Pluto TV
 https://jmp2.uk/plu-62f3e2d000418d00070f7dbc.m3u8
-#EXTINF:-1 tvg-id="CinePlusEmotion.fr" tvg-logo="https://i.imgur.com/upYjPvc.jpeg" group-title="09 - CINEMA",Cine+ Emotion (720p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
-#EXTINF:-1 tvg-id="CinePlusFrisson.fr@SD" tvg-logo="https://i.imgur.com/MwFtbnR.jpeg" group-title="Movies",Cine+ Frisson (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
 #EXTINF:-1 tvg-id="CineHorreurbyPlutoTV.de@FR" tvg-logo="https://images.pluto.tv/channels/66e1978babec540008ce41ac/colorLogoPNG_1751272165674.png" group-title="09 - CINEMA",Ciné Horreur by Pluto TV
 https://jmp2.uk/plu-66e1978babec540008ce41ac.m3u8
 #EXTINF:-1 channel-id="FRBB39000020C" tvg-id="FRBB39000020C" tvg-chno="4870" tvg-name="Ciné Nanar" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBB39000020C_20250902T003655SQUARE.png" group-title="09 - CINEMA",Ciné Nanar
@@ -335,6 +298,8 @@ https://jmp2.uk/stvp-FR3900001AC
 #EXTINF:349 tvg-name="#Cloud [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/97e6aba8-937e-4fb2-b8dd-aa3f0a653fb9.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",#Cloud [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/998107ab-6c79-4424-8668-3463e8c2d6fd | Attribution - Non Commercial - No Derivatives
 https://videos.domainepublic.net/static/streaming-playlists/hls/998107ab-6c79-4424-8668-3463e8c2d6fd/c596a38d-60ca-4253-9c7c-daaddf8b8333-720.m3u8
+#EXTINF:-1 tvg-id="CNA.dz" tvg-logo="https://i.imgur.com/Ki3ySUE.png" group-title="02 - INFOS",CNA (360p) [Not 24/7]
+https://live.creacast.com/cna/stream/playlist.m3u8
 #EXTINF:-1 channel-id="plex-63f0ca427b78030ed9990309" tvg-id="63f0ca427b78030ed9990309" tvg-name="CombaTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2230b4ec-e410-4f49-b5b2-8ac4dfd20c5c/combatv_logo_dark_-_Jordan_Warkol.png" group-title="20 - SUISSE FR",CombaTV
 https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-63f0ca427b78030ed9990309/?X-Plex-Token=2jhWPgagJLTh-Q6zyx_d
 #EXTINF:-1 channel-id="FR26000068C" tvg-id="FR26000068C" tvg-chno="4910" tvg-name="Comédies - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR26000068C_20241022T044043SQUARE.png" group-title="09 - CINEMA",Comédies - Rakuten TV
@@ -387,6 +352,9 @@ https://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8
 https://videos.domainepublic.net/static/streaming-playlists/hls/04003416-6074-4889-812c-30418e71609a/9c670e5a-b07b-47d8-953d-fa9731ca9f44-720.m3u8
 #EXTINF:-1 channel-id="611e71322f5f180007001dde" tvg-id="611e71322f5f180007001dde" tvg-chno="150" tvg-name="Degrassi" tvg-logo="https://images.pluto.tv/channels/611e71322f5f180007001dde/colorLogoPNG.png" group-title="31 - PLUTO TV FR",Degrassi
 https://jmp2.uk/plu-611e71322f5f180007001dde.m3u8
+#EXTINF:5428 tvg-name="Démocratie(s) ? [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/7753fb8d-aaef-4564-91e3-ae0c7ed1b0c0.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Démocratie(s) ? [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/dde6c13b-457e-428f-a479-f72aa2f3281f | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/dde6c13b-457e-428f-a479-f72aa2f3281f/e92e8742-bf15-4e31-9db6-b58b41429943-720.m3u8
 #EXTINF:7000 tvg-name="Diseponti, des murs et des fissures [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/f626dac0-812e-4fe8-b993-2de0585e62d2.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Diseponti, des murs et des fissures [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/d9d1f3b9-6a6a-4bd3-bdd8-ab2a4b634a9b | Attribution - Non Commercial - Share Alike
 https://videos.domainepublic.net/static/streaming-playlists/hls/d9d1f3b9-6a6a-4bd3-bdd8-ab2a4b634a9b/7a947436-b051-41b9-895a-0b45ed74795f-720.m3u8
@@ -404,10 +372,8 @@ https://videos.domainepublic.net/static/streaming-playlists/hls/b7658d44-0afb-4d
 https://vdo3.pro-fhi.net:3218/stream/play.m3u8
 #EXTINF:-1 channel-id="617bae1d69bca3000729561e" tvg-id="617bae1d69bca3000729561e" tvg-chno="520" tvg-name="Digimon Adventure" tvg-logo="https://images.pluto.tv/channels/617bae1d69bca3000729561e/colorLogoPNG.png" group-title="31 - PLUTO TV FR",Digimon Adventure
 https://jmp2.uk/plu-617bae1d69bca3000729561e.m3u8
-#EXTINF:-1 tvg-id="DiscoveryChannel.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Entertainment",Discovery Channel (France) (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Kids",Disney Channel (France) (720p)
-http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8
+#EXTINF:-1 tvg-id="DigitalChannel.bj@SD" tvg-logo="https://digitalchannel.bj/wp-content/uploads/2025/03/cropped-logo-192x192.png" group-title="General",Digital Channel (480p)
+https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8
 #EXTINF:-1 channel-id="FR15000010E" tvg-id="FR15000010E" tvg-chno="4413" tvg-name="Docs & enquêtes by Society+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR15000010E_20260915T041440SQUARE.png" group-title="04 - REPORTAGES & DOCS",Docs & enquêtes by Society+
 https://jmp2.uk/stvp-FR15000010E
 #EXTINF:401 tvg-name="Don’t christ mess [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/3995e4af-97f6-4f6c-a2bd-a5c37877dcff.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Don’t christ mess [HorsCiné]
@@ -426,17 +392,16 @@ https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8
 #EXTINF:1575 tvg-name="Dynamique et motivé [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/f9a5011c-5bf0-423b-a261-bd8745b99e16.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Dynamique et motivé [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/2d36b8d6-df55-4386-a00e-2b3f98fe2b74 | Attribution - Non Commercial - No Derivatives
 https://videos.domainepublic.net/static/streaming-playlists/hls/2d36b8d6-df55-4386-a00e-2b3f98fe2b74/f8144f3a-9e3d-40c3-a39d-97b676e2f8d2-720.m3u8
-#EXTINF:-1 tvg-id="EchoroukTV.dz@SD" tvg-logo="https://i.imgur.com/33rf7KV.png" group-title="General",Echorouk TV (1080p)
-http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
 #EXTINF:-1 tvg-id="EdenTV.bj" tvg-logo="https://i.imgur.com/4ClnG0x.png" group-title="25 - AFRIQUE FRANCOPHONE",Eden TV (540p) [Not 24/7]
 https://rtmp.edentv.bj/hls/stream.m3u8
+#EXTINF:654 tvg-name="Elephants dream [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/0dd9b7a2-46ca-460f-bf63-260f4e5c8995.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Elephants dream [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/27f463b7-1112-4395-bd03-f7b48bd0c979 | Attribution
+https://videos.domainepublic.net/static/streaming-playlists/hls/27f463b7-1112-4395-bd03-f7b48bd0c979/064052ce-c6d4-4aa5-aff2-00162cefdd58-720.m3u8
 #EXTINF:-1 channel-id="FRBB340000115" tvg-id="FRBB340000115" tvg-chno="4889" tvg-name="Emotion'L" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBB340000115_20260804T051338SQUARE.png" group-title="20 - SUISSE FR",Emotion'L
 https://jmp2.uk/stvp-FRBB340000115
 #EXTINF:5328 tvg-name="Enfermés vivants [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/67a2b4f3-3241-4296-ae0f-ced802e1641b.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Enfermés vivants [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/f75c8023-d68e-4e4e-9402-69842fcce1e4 | Attribution - Non Commercial - Share Alike
 https://videos.domainepublic.net/static/streaming-playlists/hls/f75c8023-d68e-4e4e-9402-69842fcce1e4/ade400d1-00ad-4934-b620-ba2a43c91803-360.m3u8
-#EXTINF:-1 tvg-id="EnnaharTV.dz@SD" tvg-logo="https://i.imgur.com/C0TCA1s.png" group-title="News",Ennahar TV (1080p)
-http://edge02.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
 #EXTINF:-1 channel-id="63921a1bf76e7d0007c998a6" tvg-id="63921a1bf76e7d0007c998a6" tvg-chno="445" tvg-name="Enquêtes de Choc" tvg-logo="https://images.pluto.tv/channels/63921a1bf76e7d0007c998a6/colorLogoPNG.png" group-title="03 - CRIME & ENQUETES",Enquêtes de Choc
 https://jmp2.uk/plu-63921a1bf76e7d0007c998a6.m3u8
 #EXTINF:-1 channel-id="FRBD5100003TP" tvg-id="FRBD5100003TP" tvg-chno="4205" tvg-name="Epicurieux avec Jamy" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD5100003TP_20251202T002632SQUARE.png" group-title="32 - SAMSUNG TV PLUS FR",Epicurieux avec Jamy
@@ -447,16 +412,17 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.
 https://stream.berosat.live/hls/esaie45-tv/esaie45-tv.m3u8
 #EXTINF:-1 tvg-id="EspaceTV.gn" tvg-logo="https://i.imgur.com/R5tbzFI.png" group-title="25 - AFRIQUE FRANCOPHONE",Espace TV (1080p)
 https://edge11.vedge.infomaniak.com/livecast/ik:espacetv/manifest.m3u8
+#EXTINF:-1 tvg-id="EspoirTV.cd@SD" tvg-logo="https://i.imgur.com/sBsAHqb.jpeg" group-title="General",Espoir TV (720p)
+https://stream.berosat.live/hls/espoir-tv-stream/espoir-tv-stream.m3u8
 #EXTINF:3948 tvg-name="Et vos rêves ? [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/9f0cbf0c-2cf1-4e51-a619-8f9a1c181f00.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Et vos rêves ? [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/222ff2ef-df05-4a17-b6b3-7eccf9061fb7 | Attribution - Non Commercial - Share Alike
 https://videos.domainepublic.net/static/streaming-playlists/hls/222ff2ef-df05-4a17-b6b3-7eccf9061fb7/584455a6-8937-446a-bce1-c4146864bd98-720.m3u8
-#EXTINF:129 tvg-name="”Finding Connection”, être intime avec l'IA [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/rUMB2n4njQdWMhkytgjL4o/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",”Finding Connection”, être intime avec l'IA [ARTE]
-#SOURCE: https://www.arte.tv/fr/videos/134562-000-A/finding-connection-etre-intime-avec-l-ia/ | disponibilité annoncée jusqu'au 2027-08-13
-https://manifest-arte.akamaized.net/api/manifest/v1/Generate/3c39ae35-569f-4f48-91d6-c7ae71b0e773/fr/XQ+KS+CHEV1/134562-000-A.m3u8
 #EXTINF:-1 tvg-id="ETV.gp" tvg-logo="https://i.imgur.com/m5E2VP0.png" group-title="99 - A VERIFIER LANGUE",ETV (1080p)
 https://edge12.vedge.infomaniak.com/livecast/ik:etvgp/manifest.m3u8
 #EXTINF:-1 channel-id="plex-60089d90f682a3002c348299" tvg-id="60089d90f682a3002c348299" tvg-name="Euronews" tvg-logo="https://provider-static.plex.tv/epg/cms/production/4d63af64-c260-4f5f-aac1-240aeaa36e90/Plex-WURL_Euronews-Logos_EN_-_astrid_collomb.png" group-title="02 - INFOS",Euronews
 https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-60089d90f682a3002c348299/?X-Plex-Token=2jhWPgagJLTh-Q6zyx_d
+#EXTINF:-1 channel-id="plex-60089d90f682a3002c348299" tvg-id="60089d90f682a3002c348299" tvg-name="Euronews" tvg-logo="https://provider-static.plex.tv/epg/cms/production/4d63af64-c260-4f5f-aac1-240aeaa36e90/Plex-WURL_Euronews-Logos_EN_-_astrid_collomb.png" group-title="02 - INFOS",Euronews
+https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-60089d90f682a3002c348299/?X-Plex-Token=ySevn_W7wHp6cC2fpePs
 #EXTINF:-1 tvg-id="EuronewsFrench.fr@SD" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="News",Euronews French (720p)
 https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="EuronewsFrench.fr" tvg-name="Euronews French" group-title="02 - INFOS",Euronews French
@@ -565,11 +531,10 @@ https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
 https://rcavlive.akamaized.net/hls/live/704025/xcanrdi/master.m3u8
 #EXTINF:-1 tvg-id="ICONETV.bj" tvg-logo="https://i.imgur.com/Aws11wj.jpeg" group-title="11 - EMISSIONS & DIVERTISSEMENT",ICONE TV
 https://lecteur.iconetv.bj/hls/live/streamafrika.m3u8
-#EXTINF:1609 tvg-name="Idée 3D – Neurosciences : que devient l’inconscient ? [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/9B2Xj6kb5DYAbPayy4NMpE/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Idée 3D – Neurosciences : que devient l’inconscient ? [ARTE]
-#SOURCE: https://www.arte.tv/fr/videos/111792-003-A/idee-3d/ | disponibilité annoncée jusqu'au 2028-04-07
-https://manifest-arte.akamaized.net/api/manifest/v1/Generate/231203092108/fr/XQ+KS+CHEV1/111792-003-A.m3u8
 #EXTINF:-1 tvg-id="IdentiteTeleCaraibes.mq" tvg-logo="https://i.imgur.com/Atsf6Cd.png" group-title="24 - OUTRE-MER & CARAIBES",Identité Télé Caraïbes (548p)
 https://vdo2.pro-fhi.net:3769/stream/play.m3u8
+#EXTINF:-1 tvg-id="ILTV.fr" tvg-logo="https://i.imgur.com/fVhrJHK.png" group-title="23 - FRANCE REGIONS",ILTV (720p)
+https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8
 #EXTINF:-1 channel-id="639b54404cfdf7000729b3c1" tvg-id="639b54404cfdf7000729b3c1" tvg-chno="905" tvg-name="INA 70" tvg-logo="https://images.pluto.tv/channels/639b54404cfdf7000729b3c1/colorLogoPNG.png" group-title="31 - PLUTO TV FR",INA 70
 https://jmp2.uk/plu-639b54404cfdf7000729b3c1.m3u8
 #EXTINF:-1 tvg-id="InazumaEleven.us@France" tvg-logo="https://i.imgur.com/pLv0T3D.png" group-title="Kids;Series",Inazuma Eleven
@@ -607,8 +572,9 @@ https://jmp2.uk/plu-65ccd26060eb870008db95fc.m3u8
 #EXTINF:1065 tvg-name="Jamais sans ma visseuse [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/1a29e17f-4fce-44ee-8adb-a7b6b0aa244e.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Jamais sans ma visseuse [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/48e26f77-57a5-4abd-b05d-a3de0940f95b | Attribution - Non Commercial - No Derivatives
 https://videos.domainepublic.net/static/streaming-playlists/hls/48e26f77-57a5-4abd-b05d-a3de0940f95b/a3d3d0c8-185e-445d-b5be-bab6d1de78af-720.m3u8
-#EXTINF:-1 tvg-id="JapanimTV.be@SD" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/6b97e19f-4243-4d48-b794-ff8cf54d795f-profile_image-300x300.png" group-title="Animation;Kids",JapanimTV (1080p)
-https://foxkidstv.be:3369/stream/play.m3u8
+#EXTINF:1820 tvg-name="Jamais sans toi mon toit [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/0156d796-25fe-4498-bc06-00b553976389.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Jamais sans toi mon toit [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/bd39b2c3-7b9b-4450-a560-8bad4f2b50ac | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/bd39b2c3-7b9b-4450-a560-8bad4f2b50ac/51ba40b0-5ce8-4074-b588-64f3720afa88-576.m3u8
 #EXTINF:672 tvg-name="La nuit, je marche [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/a629615d-04d8-4f58-814a-12e941bf0a06.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",La nuit, je marche [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/e2d00f38-222b-4cdf-8673-58fc738c1a60 | Attribution - Non Commercial - No Derivatives
 https://videos.domainepublic.net/static/streaming-playlists/hls/e2d00f38-222b-4cdf-8673-58fc738c1a60/0e31a6a7-f627-4ed5-a2d9-b3bae94596fb-720.m3u8
@@ -624,6 +590,9 @@ https://jmp2.uk/stvp-FRBD41000124S
 https://broadlio.com/hls/tv/kaback-tv.m3u8
 #EXTINF:-1 tvg-id="KajouTV.us" tvg-logo="https://i.imgur.com/2XzghdT.png" group-title="40 - AUTRES FRANCOPHONES",Kajou TV (720p) [Not 24/7]
 https://video1.getstreamhosting.com:1936/8055/8055/playlist.m3u8
+#EXTINF:693 tvg-name="Kankouran [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/bf7cf5a7-bbce-430d-b646-d1080118b803.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Kankouran [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/b029f1df-d749-446c-b7d1-ccafbd862e0d | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/b029f1df-d749-446c-b7d1-ccafbd862e0d/07b39ac4-d194-486a-9137-85c1211bda67-360.m3u8
 #EXTINF:-1 tvg-id="KC2.rw" tvg-logo="https://i.imgur.com/PsYPzNc.png" group-title="99 - A VERIFIER LANGUE",KC2 (720p) [Not 24/7]
 http://197.243.19.131:1935/kc2/kc2/chunklist.m3u8
 #EXTINF:2062 tvg-name="L'aqua sala [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/bff35e15-0ffd-413c-acef-60d960ee0dcd.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",L'aqua sala [HorsCiné]
@@ -660,8 +629,6 @@ https://jmp2.uk/stvp-FR3900003Y7
 #EXTINF:1570 tvg-name="La vie de bergère [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/065956ae-5f5c-499c-b810-401a6db7ebb5.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",La vie de bergère [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/fb41edaa-c501-42fe-a1fc-9593713240ad | Attribution
 https://videos.domainepublic.net/static/streaming-playlists/hls/fb41edaa-c501-42fe-a1fc-9593713240ad/1ee112d5-b7e2-4c4b-8780-5698ae6ae1de-720.m3u8
-#EXTINF:-1 tvg-id="LaayouneTV.ma@SD" tvg-logo="https://www.snrt.ma/sites/default/files/2023-04/laayoune.png" group-title="General",Laayoune TV (720p)
-http://edge02.cdn.omxx.net/live/ar/ma/xx/laayoune/index.m3u8
 #EXTINF:-1 tvg-id="LCI.fr" tvg-logo="https://i.imgur.com/DED8EXs.png" group-title="02 - INFOS",LCI HD (1080p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="LCP.fr@SD" tvg-logo="https://i.imgur.com/k7UImOJ.png" group-title="Legislative",LCP (720p)
@@ -672,12 +639,6 @@ https://videos.domainepublic.net/static/streaming-playlists/hls/505749b9-9a1d-47
 #EXTINF:3140 tvg-name="Le dernier souffle [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/172b80fc-29ab-4b3a-803b-2dc619b12fc0.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Le dernier souffle [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/a39ebcb5-c75b-4708-931e-f31bfb57f2c5 | Attribution - Non Commercial
 https://videos.domainepublic.net/static/streaming-playlists/hls/a39ebcb5-c75b-4708-931e-f31bfb57f2c5/e6c8de74-4672-4fc0-99f3-942cf82a32ec-720.m3u8
-#EXTINF:633 tvg-name="Le dessous des images – Quand l'IA multiplie les charlatans de la médecine [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/z92pHweeekgRLpaRtz9dhE/940x530" group-title="50 - REPLAY ARTE - Enquêtes et société" type="movie",Le dessous des images – Quand l'IA multiplie les charlatans de la médecine [ARTE]
-#SOURCE: https://www.arte.tv/fr/videos/127395-099-A/le-dessous-des-images/ | disponibilité annoncée jusqu'au 2031-10-11
-https://manifest-arte.akamaized.net/api/manifest/v1/Generate/abf57b7f-2d2d-4a9c-a15f-42ea2076b8e4/fr/XQ+KS+CHEV1/127395-099-A.m3u8
-#EXTINF:641 tvg-name="Le dessous des images – Quand le Salvador exporte sa ”prison témoin” [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/xC5jRoR6qQYJ4EfpmGiegQ/940x530" group-title="50 - REPLAY ARTE - Enquêtes et société" type="movie",Le dessous des images – Quand le Salvador exporte sa ”prison témoin” [ARTE]
-#SOURCE: https://www.arte.tv/fr/videos/127395-119-A/le-dessous-des-images/ | disponibilité annoncée jusqu'au 2031-11-14
-https://manifest-arte.akamaized.net/api/manifest/v1/Generate/10c9daa4-ecfa-425f-832f-290c762247bb/fr/XQ+KS+CHEV1/127395-119-A.m3u8
 #EXTINF:2975 tvg-name="Le dossier Plogoff [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/61570569-ebfb-410c-80e3-a69382305137.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Le dossier Plogoff [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/ffde1009-64f5-4d79-a702-2695c5778a4c | Attribution - Non Commercial - No Derivatives
 https://videos.domainepublic.net/static/streaming-playlists/hls/ffde1009-64f5-4d79-a702-2695c5778a4c/de1368a1-f68b-4aef-aae9-2045b0e5e00e-720.m3u8
@@ -686,9 +647,6 @@ https://figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8
 #EXTINF:4908 tvg-name="Le grand ordinaire [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/8b08fce4-008c-4de4-aa9c-b02f38f0cc30.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Le grand ordinaire [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/768d5acd-8314-4500-8b8c-943fc0feaf1b | Attribution - Non Commercial - No Derivatives
 https://videos.domainepublic.net/static/streaming-playlists/hls/768d5acd-8314-4500-8b8c-943fc0feaf1b/5981177e-1e51-4937-8487-5ec15e04ad7e-720.m3u8
-#EXTINF:5338 tvg-name="Solitude, le mal d’une génération [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/VYhJpbAJrYqZmWDx2drLKW/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Solitude, le mal d’une génération [ARTE]
-#SOURCE: https://www.arte.tv/fr/videos/123953-000-A/solitude-le-mal-d-une-generation/ | disponibilité annoncée jusqu'au 2029-08-13
-https://manifest-arte.akamaized.net/api/manifest/v1/Generate/6de515dc-6df2-41a4-a0fd-f348d6792412/fr/XQ+KS+CHEV1/123953-000-A.m3u8
 #EXTINF:-1 tvg-id="Lemiracledelamour.us@France" tvg-logo="https://i.imgur.com/3Xz4hjD.png" group-title="31 - PLUTO TV FR",Le miracle de l'amour
 https://jmp2.uk/plu-60549c238c3f21000753d3e0.m3u8
 #EXTINF:764 tvg-name="Le Nobel chevelu [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/3cde4338-df7b-446b-aa21-21b3910b3967.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Le Nobel chevelu [HorsCiné]
@@ -703,18 +661,19 @@ https://videos.domainepublic.net/static/streaming-playlists/hls/cc3f771f-487b-4d
 #EXTINF:4846 tvg-name="Le père noël contre les martiens [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/fea9626d-a65d-40d6-8ef2-017c5da8a2e3.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Le père noël contre les martiens [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/c6449c3a-2724-4f1f-a23e-171516e46f3b | Public Domain Dedication
 https://videos.domainepublic.net/static/streaming-playlists/hls/c6449c3a-2724-4f1f-a23e-171516e46f3b/25b49cd0-bee0-47f9-8c54-499a855b4995-720.m3u8
+#EXTINF:731 tvg-name="Carnaval à Crest, le réveil du monstre ! [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/b416b45f-08cd-4835-bc0a-f84c072e1130.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Carnaval à Crest, le réveil du monstre ! [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/5c55e7e0-5fb2-4b01-889d-af05c8498e02 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/5c55e7e0-5fb2-4b01-889d-af05c8498e02/1ff684cb-4818-4ac0-9e21-666a744a4c54-720.m3u8
 #EXTINF:4171 tvg-name="Le sens de l'effort [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/36f8a041-f472-480b-93ce-affb27f290ab.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Le sens de l'effort [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/a4e9acf5-04b8-48ee-bcd1-7deada295f33 | Attribution - No Derivatives
 https://videos.domainepublic.net/static/streaming-playlists/hls/a4e9acf5-04b8-48ee-bcd1-7deada295f33/ab53b9a8-f420-4d37-aca2-8f6c0590e9d1-360.m3u8
-#EXTINF:1486 tvg-name="Le Vortex – Sommes-nous aveugles à nos propres préjugés ? [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/rCTALM4qxtZGGvaWfWLdFE/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Le Vortex – Sommes-nous aveugles à nos propres préjugés ? [ARTE]
-#SOURCE: https://www.arte.tv/fr/videos/121342-001-A/le-vortex/ | disponibilité annoncée jusqu'au 2028-04-06
-https://manifest-arte.akamaized.net/api/manifest/v1/Generate/0c3587da-08c2-41de-a5be-f9286815d54b/fr/XQ+KS+CHEV1/121342-001-A.m3u8
-#EXTINF:-1 tvg-id="LemanBleu.ch" tvg-logo="https://i.imgur.com/6ijbSTr.png" group-title="20 - SUISSE FR",Léman Bleu (1080p)
-http://livevideo.infomaniak.com/streaming/livecast/naxoo/playlist.m3u8
 #EXTINF:-1 channel-id="66b228d4cd0d3100085d27b7" tvg-id="66b228d4cd0d3100085d27b7" tvg-chno="705" tvg-name="Les Anges" tvg-logo="https://images.pluto.tv/channels/66b228d4cd0d3100085d27b7/colorLogoPNG_1731835601654.png" group-title="31 - PLUTO TV FR",Les Anges
 https://jmp2.uk/plu-66b228d4cd0d3100085d27b7.m3u8
 #EXTINF:-1 tvg-id="LesAnneesfac.us@France" tvg-logo="https://i.imgur.com/M1OjaB0.png" group-title="31 - PLUTO TV FR",Les Années fac
 https://jmp2.uk/plu-60afae68a7fc50000737186d.m3u8
+#EXTINF:2303 tvg-name="Nous, les domestiques modernes [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/4bb9389d-1cc8-42eb-961c-4e9227a2b0f5.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Nous, les domestiques modernes [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/eaf29c97-40eb-4500-a205-60fabc0d6790 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/eaf29c97-40eb-4500-a205-60fabc0d6790/2f8ee3f4-f3ac-41de-86aa-d42084b010a0-720.m3u8
 #EXTINF:365 tvg-name="Les éphémères [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/20057ca3-d3f6-429e-842c-5d77e53f4580.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Les éphémères [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/d64c50ee-7740-47d0-aec4-f6721a1c28fa | Attribution - Non Commercial
 https://videos.domainepublic.net/static/streaming-playlists/hls/d64c50ee-7740-47d0-aec4-f6721a1c28fa/375fcf64-52ba-4b9f-aa28-37012ce5bb58-720.m3u8
@@ -730,9 +689,6 @@ https://videos.domainepublic.net/static/streaming-playlists/hls/0623029b-868b-4e
 https://videos.domainepublic.net/static/streaming-playlists/hls/00d98c95-c8b5-401a-9b96-06f8f706bdf1/67598cb7-5abb-45f7-913a-536c12649964-720.m3u8
 #EXTINF:-1 channel-id="FRBD2300002CM" tvg-id="FRBD2300002CM" tvg-chno="4801" tvg-name="Les Lapins Crétins" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD2300002CM_20260224T030940SQUARE.png" group-title="32 - SAMSUNG TV PLUS FR",Les Lapins Crétins
 https://jmp2.uk/stvp-FRBD2300002CM
-#EXTINF:3125 tvg-name="360° Reportage – Népal, les mandalas de sable [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/KFjHrgbXCSZSeJtvzioS7n/940x530" group-title="50 - REPLAY ARTE - Voyages et vie pratique" type="movie",360° Reportage – Népal, les mandalas de sable [ARTE]
-#SOURCE: https://www.arte.tv/fr/videos/117728-003-F/360-reportage/ | disponibilité annoncée jusqu'au 2027-09-05
-https://manifest-arte.akamaized.net/api/manifest/v1/Generate/e49bdc21-fb1a-4a92-af65-0718527e1882/fr/XQ+KS+CHEV1/117728-003-F.m3u8
 #EXTINF:-1 tvg-id="LesNouveauxDetectives.us@France" tvg-logo="https://i.imgur.com/ego8ozn.png" group-title="31 - PLUTO TV FR",Les Nouveaux Detectives
 https://jmp2.uk/plu-5f8edb6df1ebb800072edf10.m3u8
 #EXTINF:1555 tvg-name="Les petits scénarios [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/05c24532-413a-40d1-aabb-8ca1c7c9eb73.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Les petits scénarios [HorsCiné]
@@ -748,6 +704,12 @@ https://jmp2.uk/plu-68b16d2282862c1f067dc763.m3u8
 https://jmp2.uk/plu-691b33ae8a64bd1811e923f2.m3u8
 #EXTINF:-1 channel-id="652d0b756208700008d758ad" tvg-id="652d0b756208700008d758ad" tvg-chno="620" tvg-name="Les Z'amours" tvg-logo="https://images.pluto.tv/channels/652d0b756208700008d758ad/colorLogoPNG.png" group-title="31 - PLUTO TV FR",Les Z'amours
 https://jmp2.uk/plu-652d0b756208700008d758ad.m3u8
+#EXTINF:-1 tvg-id="BFMLyon.fr" tvg-logo="https://i.imgur.com/0uiiZRo.png" http-user-agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - INFOS",BFM Lyon (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_LYON/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 tvg-id="BFMTechCo.fr" tvg-logo="https://i.imgur.com/FQ0FpXV.png" http-user-agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - INFOS",BFM Tech & Co (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?end=END&start=LIVE
 #EXTINF:-1 tvg-id="ORTBTV.bj@SD" tvg-logo="https://i.imgur.com/o6zAR88.png" http-user-agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36" group-title="General",ORTB TV (1080i)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36
 https://strhls.streamakaci.tv/ortb/ortb1-multi/playlist.m3u8
@@ -760,9 +722,15 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u
 #EXTINF:-1 tvg-id="Gulli.fr" tvg-logo="https://i.imgur.com/kqYssbW.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="01 - TNT & GENERALISTES",Gulli
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://99.27.51.147:8080/Gulli/index.m3u8
+#EXTINF:-1 tvg-id="M6.fr" tvg-logo="https://i.imgur.com/7GVp3fW.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="01 - TNT & GENERALISTES",M6 (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://99.27.51.147:8080/M6/index.m3u8
 #EXTINF:-1 tvg-id="NouvelleCaledonie1ere.nc@SD" tvg-logo="https://i.imgur.com/BJgNq21.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="General",Nouvelle Caledonie 1ere (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/nouvelle-caledonie-1ere.m3u8
+#EXTINF:2216 tvg-name="Livrer bataille [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/684cb7a8-1742-4c62-b2f6-f3d09c65b771.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Livrer bataille [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/0d3b48bf-d00d-42f2-813b-58d9c2d72ca5 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/0d3b48bf-d00d-42f2-813b-58d9c2d72ca5/9fabdcaf-f3ab-46fe-b9ba-63d273e5c657-720.m3u8
 #EXTINF:-1 tvg-id="LougaTV.sn" tvg-logo="https://i.ibb.co/xXZ5kFy/unnamed.jpg" group-title="25 - AFRIQUE FRANCOPHONE",Louga TV (480p)
 https://stream.sen-gt.com/Mbacke/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="LouisLaBrocante.us@France" tvg-logo="https://i.imgur.com/I1w7rFb.png" group-title="31 - PLUTO TV FR",Louis La Brocante
@@ -770,16 +738,14 @@ https://jmp2.uk/plu-5f8ed6d569d2d4000864a976.m3u8
 #EXTINF:742 tvg-name="Lutte des corps [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/473429cd-3fa3-4d24-bece-e6145423d3f5.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Lutte des corps [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/54216674-d24a-43bd-afdd-d892c9ee4e6d | Attribution - Share Alike
 https://videos.domainepublic.net/static/streaming-playlists/hls/54216674-d24a-43bd-afdd-d892c9ee4e6d/84a64ff7-5c57-4e74-87b8-9c8353e9f2ca-720.m3u8
-#EXTINF:-1 tvg-id="M6.fr@SD" tvg-logo="https://i.imgur.com/7GVp3fW.png" group-title="Entertainment",M6 SD (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/m6_international/index.m3u8
-#EXTINF:-1 tvg-id="M6Music.fr@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/68/M6music-95cde0867d.svg/revision/latest?cb=20200412210630" group-title="Music",M6 Music (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/m6/index.m3u8
 #EXTINF:-1 tvg-id="M6Music.fr" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/c9/M6_Music_%282012%29.png" group-title="01 - TNT & GENERALISTES",M6 Music (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="MacGyver.de@FR" tvg-logo="https://images.pluto.tv/channels/6245ccd0c6cdb800074632e4/colorLogoPNG.png" group-title="31 - PLUTO TV FR",MacGyver
 https://jmp2.uk/plu-6245ccd0c6cdb800074632e4.m3u8
 #EXTINF:-1 tvg-id="MadrasFMTV.gp@SD" tvg-logo="https://i.imgur.com/spGg1CZ.png" group-title="Music",Madras FM TV (1080p)
 https://edge12.vedge.infomaniak.com/livecast/ik:madrasfmtv/manifest.m3u8
+#EXTINF:-1 tvg-id="ManaEgliseOnline.pt" tvg-logo="https://i.imgur.com/xQYly8O.png" group-title="17 - SPIRITUALITE",Maná Église Online (1080p) [Not 24/7]
+https://w2.manasat.com/eglise-online/smil:eglise-online.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Mangas.fr@SD" tvg-logo="https://i.imgur.com/wmmEOza.png" group-title="Animation",Mangas (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8
 #EXTINF:3885 tvg-name="Marges de manœuvre [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/07e68106-ca72-4852-9937-62eb63773dae.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Marges de manœuvre [HorsCiné]
@@ -793,8 +759,6 @@ https://jmp2.uk/plu-686e74b0e48af72bc266e798.m3u8
 https://cdn.katapy.io/cache/stream/katapytv/dieu/playlist.m3u8
 #EXTINF:-1 channel-id="686e74c777ed3360cb6908bf" tvg-id="686e74c777ed3360cb6908bf" tvg-chno="606" tvg-name="Mayday: Catastrophe Aérienne" tvg-logo="https://images.pluto.tv/channels/686e74c777ed3360cb6908bf/colorLogoPNG_1763054802465.png" group-title="20 - SUISSE FR",Mayday: Catastrophe Aérienne
 https://jmp2.uk/plu-686e74c777ed3360cb6908bf.m3u8
-#EXTINF:-1 tvg-id="MCMTop.fr" tvg-logo="https://i.imgur.com/EVtWQLd.png" group-title="14 - MUSIQUE",MCM Top (1080p)
-http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
 #EXTINF:-1 tvg-id="MDL.fr" tvg-logo="https://i.imgur.com/REN30bx.png" group-title="06 - VOYAGE & DECOUVERTE",MDL (720p)
 http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Medi1TVMaghreb.ma" tvg-logo="https://i.imgur.com/F5OFQsp.jpeg" group-title="40 - AUTRES FRANCOPHONES",Medi 1 TV Maghreb (1080p)
@@ -809,8 +773,6 @@ https://streaming.meteonews.net/hls/stream.m3u8
 #EXTINF:1127 tvg-name="Météores [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/5ba4e52a-0552-4f3b-bf6d-271cd115a5db.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Météores [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/ae2ed47d-abf5-4ed5-b4ab-73ee894198d9 | Attribution - Share Alike
 https://videos.domainepublic.net/static/streaming-playlists/hls/ae2ed47d-abf5-4ed5-b4ab-73ee894198d9/ea31e034-4573-468d-864e-a92ea0de2e74-720.m3u8
-#EXTINF:-1 tvg-id="Mezzo.fr@SD" tvg-logo="https://i.imgur.com/auNdGeW.png" group-title="Music",Mezzo (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8
 #EXTINF:-1 tvg-id="MGGTV.fr@SD" tvg-logo="https://i.imgur.com/TFXXcIB.png" group-title="Sports",MGG TV (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="MiracleTVPlus.ci" tvg-logo="https://i.imgur.com/AQ60OYO.png" group-title="17 - SPIRITUALITE",Miracle TV+ (720p)
@@ -865,13 +827,13 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u
 https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NauticalChannel.it" tvg-logo="https://i.imgur.com/2ByDyzL.png" group-title="12 - SPORT",Nautical Channel (720p)
 https://a-cdn.klowdtv.com/live2/nautical_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="NessmaElJadida.tn@SD" tvg-logo="https://i.imgur.com/66CJtdz.png" group-title="General",Nessma El Jadida (720p)
-http://edge02.cdn.omxx.net/live/ar/tn/xx/nessma_ejdida/index.m3u8
 #EXTINF:658 tvg-name="Neuvième génération [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/0745badc-a841-4734-bbc6-e588907cc43c.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Neuvième génération [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/960b915b-42e2-42d5-a8ae-2fb3c50b2159 | Attribution - Non Commercial - Share Alike
 https://videos.domainepublic.net/static/streaming-playlists/hls/960b915b-42e2-42d5-a8ae-2fb3c50b2159/eec1afa6-faec-4162-9db2-485178316e20-720.m3u8
 #EXTINF:-1 channel-id="plex-68b9f5a3d60e5dd29263c7ac" tvg-id="68b9f5a3d60e5dd29263c7ac" tvg-name="NEW KFOOD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/6aedfb80-69ab-4b5d-a34b-8e720a753673/NEW_KFOOD_Color_Logo-Dark_Background.png" group-title="07 - CUISINE",NEW KFOOD
 https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-68b9f5a3d60e5dd29263c7ac/?X-Plex-Token=2jhWPgagJLTh-Q6zyx_d
+#EXTINF:-1 channel-id="plex-68b9f5a3d60e5dd29263c7ac" tvg-id="68b9f5a3d60e5dd29263c7ac" tvg-name="NEW KFOOD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/6aedfb80-69ab-4b5d-a34b-8e720a753673/NEW_KFOOD_Color_Logo-Dark_Background.png" group-title="07 - CUISINE",NEW KFOOD
+https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-68b9f5a3d60e5dd29263c7ac/?X-Plex-Token=ySevn_W7wHp6cC2fpePs
 #EXTINF:-1 channel-id="FR1700002OZ" tvg-id="FR1700002OZ" tvg-chno="4749" tvg-name="NEW KPOP" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1700002OZ_20251013T054040SQUARE.png" group-title="32 - SAMSUNG TV PLUS FR",NEW KPOP
 https://jmp2.uk/stvp-FR1700002OZ
 #EXTINF:-1 channel-id="6a6a02bd93ac783fe20d1bf7" tvg-id="6a6a02bd93ac783fe20d1bf7" tvg-chno="9" tvg-name="NFL Channel" tvg-logo="https://images.pluto.tv/channels/6a6a02bd93ac783fe20d1bf7/colorLogoPNG_1785333415249.png" group-title="20 - SUISSE FR",NFL Channel
@@ -905,8 +867,6 @@ https://videos.domainepublic.net/static/streaming-playlists/hls/eaee7866-d209-4e
 #EXTINF:348 tvg-name="Nous voulons du chômage [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/a470d868-5c24-4e16-bde7-a37317ed32aa.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Nous voulons du chômage [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/9737a63c-7ee7-421d-b135-29e0d0003d47 | Attribution
 https://videos.domainepublic.net/static/streaming-playlists/hls/9737a63c-7ee7-421d-b135-29e0d0003d47/ea92919e-6c95-43a8-aa73-a1dc4d1c2350-480.m3u8
-#EXTINF:-1 tvg-id="NovelasTV.fr@SD" tvg-logo="https://i.imgur.com/HZw19jM.png" group-title="Series",Novelas TV (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8
 #EXTINF:-1 tvg-id="NOVO19.fr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_NOVO19_-_2025.svg/960px-Logo_NOVO19_-_2025.svg.png" group-title="General",NOVO19 (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="NTV.ci" tvg-logo="https://i.imgur.com/qqLXdHz.png" group-title="25 - AFRIQUE FRANCOPHONE",NTV Afrique (1080p) [Not 24/7]
@@ -915,6 +875,9 @@ https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8
 https://jmp2.uk/stvp-FR1800009U0
 #EXTINF:-1 channel-id="662a63275a402e00086bc8a5" tvg-id="662a63275a402e00086bc8a5" tvg-chno="535" tvg-name="Olive & Tom" tvg-logo="https://images.pluto.tv/channels/662a63275a402e00086bc8a5/colorLogoPNG.png" group-title="31 - PLUTO TV FR",Olive & Tom
 https://jmp2.uk/plu-662a63275a402e00086bc8a5.m3u8
+#EXTINF:459 tvg-name="On a les épinards mais il nous manque le beurre [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/3a63dae9-b78a-4e9b-b233-7b4d47da0f90.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",On a les épinards mais il nous manque le beurre [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/b1e136c7-69e2-474d-89c6-d900f0155cce | Attribution - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/b1e136c7-69e2-474d-89c6-d900f0155cce/57c75a03-e614-4e98-8749-b939dbba8af6-720.m3u8
 #EXTINF:-1 tvg-id="OnePiece.us@FR" tvg-logo="https://i.imgur.com/XsvbAWR.png" group-title="31 - PLUTO TV FR",One Piece
 https://jmp2.uk/plu-6380c94947c72b0007ee9a13.m3u8
 #EXTINF:1799 tvg-name="Otium vitae [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/82027e87-f0dc-4626-9800-850363b1e21f.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Otium vitae [HorsCiné]
@@ -938,6 +901,9 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playli
 #EXTINF:3846 tvg-name="Pas res nos arresta [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/59592b51-5e3f-4893-bff1-2bb1ca86786e.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Pas res nos arresta [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/f6a75a70-e9be-4583-84c6-e06c874cac87 | Attribution - Non Commercial - Share Alike
 https://videos.domainepublic.net/static/streaming-playlists/hls/f6a75a70-e9be-4583-84c6-e06c874cac87/64e7d26f-2c5c-4041-9386-daf888a8b57c-720.m3u8
+#EXTINF:2251 tvg-name="Pas sans elles [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/18b87df5-e87c-4d57-877b-e67a4601b766.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Pas sans elles [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/ac64d1ec-993d-48e3-a81c-8a37f084e665 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/ac64d1ec-993d-48e3-a81c-8a37f084e665/cf971284-e435-483b-8431-030a0d754d36-720.m3u8
 #EXTINF:801 tvg-name="Pascale [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/510857c1-6576-4a63-9df4-7a0653d5d2c2.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Pascale [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/fd0ef8c4-396a-4d37-899c-e2552fd00dc6 | Attribution - Non Commercial - No Derivatives
 https://videos.domainepublic.net/static/streaming-playlists/hls/fd0ef8c4-396a-4d37-899c-e2552fd00dc6/847dc89c-fc2a-4cf3-b8ef-0fa8c71f53af-720.m3u8
@@ -953,16 +919,11 @@ https://videos.domainepublic.net/static/streaming-playlists/hls/733c394c-734d-4e
 #EXTINF:551 tvg-name="Physique et caféine [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/475ae97a-32f2-443c-ac7d-e6c284237bd9.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Physique et caféine [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/b8627dae-fe50-4c39-b57d-73c60d196757 | Attribution - Non Commercial - Share Alike
 https://videos.domainepublic.net/static/streaming-playlists/hls/b8627dae-fe50-4c39-b57d-73c60d196757/6592a28b-9960-4bf6-9ad0-deadd5166208-720.m3u8
-#EXTINF:-1 tvg-id="PiwiPlus.fr@SD" tvg-logo="https://i.imgur.com/Ahckjj2.png" group-title="Undefined",Piwi+ (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8
+#EXTINF:4771 tvg-name="Pied de biche [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/dbfa2649-b92d-41b5-8928-049f654b0d8b.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Pied de biche [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/3959e375-3954-4dc3-9621-a5f2e7c44366 | Attribution - Non Commercial - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/3959e375-3954-4dc3-9621-a5f2e7c44366/b441567a-7069-43f0-8c85-87b078ba6424-720.m3u8
 #EXTINF:-1 channel-id="692ec71425eaa17b6daf2a11" tvg-id="692ec71425eaa17b6daf2a11" tvg-chno="22" tvg-name="PJ" tvg-logo="https://images.pluto.tv/channels/692ec71425eaa17b6daf2a11/colorLogoPNG_1778222500950.png" group-title="31 - PLUTO TV FR",PJ
 https://jmp2.uk/plu-692ec71425eaa17b6daf2a11.m3u8
-#EXTINF:-1 tvg-id="PlanetePlus.fr@SD" tvg-logo="https://i.imgur.com/RMbMGMg.png" group-title="Undefined",Planete+ (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8
-#EXTINF:-1 tvg-id="PlanetePlusAventure.fr@SD" tvg-logo="https://i.imgur.com/h09sbN0.png" group-title="Undefined",Planete+ Aventure (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/planete_a_e_hd/index.m3u8
-#EXTINF:-1 tvg-id="PlanetePlusCrime.fr@SD" tvg-logo="https://i.imgur.com/xGGBbun.png" group-title="Series",Planete+ Crime (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8
 #EXTINF:-1 tvg-id="PlayTV.cm" tvg-logo="https://i.imgur.com/1dmBqpf.png" group-title="40 - AUTRES FRANCOPHONES",Play TV (720p) [Not 24/7]
 http://connectiktv.ddns.net:5000/playtv/@playtv/playlist.m3u8
 #EXTINF:-1 tvg-id="PLEXTV.cm" tvg-logo="https://i.ibb.co/H4VktvG/Plex-TV-237.jpg" group-title="40 - AUTRES FRANCOPHONES",PLEX TV
@@ -1045,9 +1006,9 @@ https://videos.domainepublic.net/static/streaming-playlists/hls/3161f3ca-3515-44
 https://videos.domainepublic.net/static/streaming-playlists/hls/da554bb9-9854-4c3b-9a78-235d740d2e4a/53b5ebda-024e-43e9-a539-f895b51211fa-720.m3u8
 #EXTINF:-1 tvg-id="PressTVFrench.ir" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png" group-title="02 - INFOS",Press TV French (1080p)
 https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8
-#EXTINF:1591 tvg-name="Psycho – Moi et l'obésité [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/UQzJ24Q7gUDmt6EpE9VfHA/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Psycho – Moi et l'obésité [ARTE]
-#SOURCE: https://www.arte.tv/fr/videos/128784-004-A/psycho/ | disponibilité annoncée jusqu'au 2033-10-31
-https://manifest-arte.akamaized.net/api/manifest/v1/Generate/b8fdc1e1-c28d-4772-b2ac-602b1659b37e/fr/XQ+KS+CHEV1/128784-004-A.m3u8
+#EXTINF:385 tvg-name="Pub partout ! [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/333f8800-1e29-484e-9b54-8b2278f36ab7.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Pub partout ! [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/89039c35-933e-4c88-81b4-5a5a83d1be31 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/89039c35-933e-4c88-81b4-5a5a83d1be31/65df7511-eb85-4760-986a-bb64a127f4e8-720.m3u8
 #EXTINF:-1 tvg-id="PuissanceTV.fr" tvg-logo="https://pbs.twimg.com/profile_images/1274572654016675842/A6v8Qo_X_400x400.jpg" group-title="23 - FRANCE REGIONS",Puissance TV
 https://event.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8
 #EXTINF:1091 tvg-name="Quand sonne la nuit [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/90fcada0-06eb-4474-ad33-10d0179933e7.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Quand sonne la nuit [HorsCiné]
@@ -1062,18 +1023,17 @@ https://jmp2.uk/plu-652d0b9ceb72580008a4ea5b.m3u8
 https://uni01rtmp.tulix.tv/4vehtv/4vehtv-firetv/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioTeleEvangileSansLimite.ca" tvg-logo="https://i.imgur.com/CL32kFA.png" group-title="14 - MUSIQUE",Radio Tele Evangile Sans Limite
 https://5790d294af2dc.streamlock.net/8124/8124/chunklist.m3u8
-#EXTINF:-1 tvg-id="RadioTeleGinen.ht" tvg-logo="https://i.imgur.com/ESlt16G.png" group-title="14 - MUSIQUE",Radio Tele Ginen
-http://teleginen.srfms.com:1935/teleginen/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioTeleFullGospel.ht" tvg-logo="https://i.imgur.com/WbwIp9y.jpeg" group-title="14 - MUSIQUE",Radio Tele Full Gospel
+https://f-tx-edge-87.christianworldmedia.com/EJCFG/mp4:EJCFG/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioTeleHit.ht" tvg-logo="https://i.ibb.co/Gt2QDgf/cropped-transparent2-103x70.png" group-title="14 - MUSIQUE",Radio Télé Hit (480p)
 https://59d39900ebfb8.streamlock.net/RadioTelehit/RadioTelehit/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioTeleSentinel.us" tvg-logo="https://i.imgur.com/hy3BJxj.png" group-title="14 - MUSIQUE",Radio Tele Sentinel
-https://59d39900ebfb8.streamlock.net/radiotelesentinel/radiotelesentinel/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioTVBasseTerre.gp" tvg-logo="https://i.imgur.com/OvnRplq.png" group-title="05 - ANIMAUX & NATURE",Radio TV Basse-Terre (720p)
-https://vdo.ssl-stream.com:3412/stream/play.m3u8
+#EXTINF:-1 tvg-id="RadioTelePlanetCompas.ht" tvg-logo="https://i.imgur.com/ddb4lsa.png" group-title="14 - MUSIQUE",Radio Tele Planet Compas (720p) [Not 24/7]
+https://5dcab9aed5331.streamlock.net/mrcompas1/livestream/playlist.m3u8
 #EXTINF:-1 channel-id="FR1800007VM" tvg-id="FR1800007VM" tvg-chno="4765" tvg-name="Rainy Day Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1800007VM_20260528T055433SQUARE.png" group-title="32 - SAMSUNG TV PLUS FR",Rainy Day Vibes
 https://jmp2.uk/stvp-FR1800007VM
-#EXTINF:-1 tvg-id="RFMTV.fr" tvg-logo="https://i.imgur.com/FVDTJxW.png" group-title="14 - MUSIQUE",RFM TV [Not 24/7]
-http://edge02.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8
+#EXTINF:1789 tvg-name="Rêves en place [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/3cb1ad3d-af83-457c-8c31-3f7a2e906710.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Rêves en place [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/ba1df406-0448-49c9-8028-290fe09264c8 | Attribution - Non Commercial - No Derivatives
+https://videos.domainepublic.net/static/streaming-playlists/hls/ba1df406-0448-49c9-8028-290fe09264c8/e6fd167f-2120-4c9e-a429-34a6853a71a0-720.m3u8
 #EXTINF:783 tvg-name="Rhône [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/8c1363e8-27d4-4299-8894-b9fb043618b3.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Rhône [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/4515fc41-8287-4791-89c4-5072262c3ffb | Attribution - Non Commercial - No Derivatives
 https://videos.domainepublic.net/static/streaming-playlists/hls/4515fc41-8287-4791-89c4-5072262c3ffb/4f760bec-be47-44bc-8083-746935ab363e-720.m3u8
@@ -1095,8 +1055,6 @@ https://jmp2.uk/stvp-FR4000003O1
 https://jmp2.uk/stvp-FR300003ZB
 #EXTINF:-1 channel-id="FR300006GF" tvg-id="FR300006GF" tvg-chno="4034" tvg-name="RMC MYSTERE" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR300006GF_20241106T142644SQUARE.png" group-title="32 - SAMSUNG TV PLUS FR",RMC MYSTERE
 https://jmp2.uk/stvp-FR300006GF
-#EXTINF:-1 tvg-id="RMCSport1.fr@SD" tvg-logo="https://i.imgur.com/NsFTG7u.png" group-title="Sports",RMC Sport 1 (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
 #EXTINF:-1 tvg-id="RMCStory.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/43/Logo_RMC_Story_2025.png/960px-Logo_RMC_Story_2025.png" group-title="Undefined",RMC Story (1080p)
 https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8
 #EXTINF:-1 channel-id="FRBD41000097I" tvg-id="FRBD41000097I" tvg-chno="4008" tvg-name="RMC Story" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD41000097I_20251209T004435SQUARE.png" group-title="32 - SAMSUNG TV PLUS FR",RMC Story
@@ -1112,12 +1070,16 @@ https://videos.domainepublic.net/static/streaming-playlists/hls/c9348c3a-478a-40
 https://rt-fra.rttv.com/dvr/rtfrance/playlist.m3u8
 #EXTINF:-1 tvg-id="RTJVA.tg" tvg-logo="https://i.imgur.com/Ja3HVLB.jpg" group-title="40 - AUTRES FRANCOPHONES",RT JVA (720p) [Not 24/7]
 https://cdn140m.panaccess.com/HLS/RTVJA/index.m3u8
+#EXTINF:-1 tvg-id="RTB.bf" tvg-logo="https://i.imgur.com/BFfLV0y.png" group-title="25 - AFRIQUE FRANCOPHONE",RTB (360p) [Not 24/7]
+https://edge12.vedge.infomaniak.com/livecast/ik:rtblive1_8/manifest.m3u8
 #EXTINF:-1 tvg-id="RTHTV2Gospel.us" tvg-logo="https://i.imgur.com/4z0FiEA.png" group-title="17 - SPIRITUALITE",RTH-TV2 Gospel (720p)
 https://2-fss-2.streamhoster.com/pl_120/amlst:206708-4202592/playlist.m3u8
 #EXTINF:-1 tvg-id="RTLZwee.lu" tvg-logo="https://i.imgur.com/7SmCtyy.png" group-title="40 - AUTRES FRANCOPHONES",RTL Zwee (1080p)
 https://live-edge.rtl.lu/channel2/smil:channel2/playlist.m3u8
 #EXTINF:-1 tvg-id="RTL9.lu" tvg-logo="https://i.imgur.com/nFqjVNW.png" group-title="09 - CINEMA & SERIES",RTL9 (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="RTNBDivertissement.bi@SD" tvg-logo="https://i.imgur.com/vNCVLuO.png" group-title="Entertainment",RTNB Divertissement
+https://tv2-stream.rtnb.bi/hls/master.m3u8
 #EXTINF:-1 tvg-id="RTS1.ch@SD" tvg-logo="https://i.imgur.com/OP5lHv9.png" group-title="Undefined",RTS 1 (Switzerland) (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rts_un/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="RwandaTV.rw" tvg-logo="https://i.imgur.com/4nbGvxW.png" group-title="25 - AFRIQUE FRANCOPHONE",RTV Rwanda (480p) [Not 24/7]
@@ -1146,6 +1108,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playli
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
 #EXTINF:-1 channel-id="FRBB4600002K5" tvg-id="FRBB4600002K5" tvg-chno="4949" tvg-name="Scream'IN" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBB4600002K5_20251111T011332SQUARE.png" group-title="20 - SUISSE FR",Scream'IN
 https://jmp2.uk/stvp-FRBB4600002K5
+#EXTINF:-1 tvg-id="SenewebTV.sn" tvg-logo="https://i.imgur.com/i9P2qjs.png" group-title="25 - AFRIQUE FRANCOPHONE",Seneweb TV [Geo-blocked]
+https://vdo2.pro-fhi.net:3297/stream/play.m3u8
 #EXTINF:-1 tvg-id="SenJeunesTV.sn" tvg-logo="https://i.imgur.com/MeCSPsI.jpg" group-title="11 - EMISSIONS & DIVERTISSEMENT",SenJeunes TV (480p) [Not 24/7]
 https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="SerieClub.fr" tvg-logo="https://i.imgur.com/V8wRRg5.png" group-title="10 - SERIES",Serie Club (720p)
@@ -1173,9 +1137,6 @@ https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/
 https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8
 #EXTINF:-1 tvg-id="SophiaTVFrancais.de" tvg-logo="https://i.imgur.com/T2JPCq2.png" group-title="17 - SPIRITUALITE",Sophia TV Français (720p)
 https://bild-und-ton.stream/sophiatv-fr/smil:sophia-tv-fr.smil/playlist.m3u8
-#EXTINF:1239 tvg-name="Sources – La milice hindoue de la terreur [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/NN3wcqFaxehfnt6wUbaaxN/940x530" group-title="50 - REPLAY ARTE - Enquêtes et société" type="movie",Sources – La milice hindoue de la terreur [ARTE]
-#SOURCE: https://www.arte.tv/fr/videos/129302-007-A/sources/ | disponibilité annoncée jusqu'au 2030-07-05
-https://manifest-arte.akamaized.net/api/manifest/v1/Generate/67683908-74dc-4525-b441-dfd433234905/fr/XQ+KS+CHEV1/129302-007-A.m3u8
 #EXTINF:1137 tvg-name="Sous les paillettes la marge [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/502d59d6-35db-46f7-9f2f-0fc63fbd3d83.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Sous les paillettes la marge [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/b50676a4-5bf4-4dcb-b2ee-725350671f48 | Attribution - Share Alike
 https://videos.domainepublic.net/static/streaming-playlists/hls/b50676a4-5bf4-4dcb-b2ee-725350671f48/6f9ab55c-763e-433d-87ef-d51cb5eaf0a4-720.m3u8
@@ -1190,19 +1151,21 @@ https://jmp2.uk/stvp-FR1800010TC
 https://videos.domainepublic.net/static/streaming-playlists/hls/3321ad7f-5254-41f3-82cd-d2c59bd0a124/e525bbca-3296-4b64-886f-8d1801e3a937-720.m3u8
 #EXTINF:-1 tvg-id="StingrayClassica.ca" tvg-logo="https://i.imgur.com/nh1k5RC.png" group-title="14 - MUSIQUE",Stingray Classica (1080p)
 https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 channel-id="plex-61aa97d4113e1e5137fd5325" tvg-id="61aa97d4113e1e5137fd5325" tvg-name="Stingray Greatest Hits" tvg-logo="https://provider-static.plex.tv/epg/cms/production/40e1a688-aa45-4510-8110-53f3657e01d4/13212_SM_Plex_Logos_Greatest-Hits_1500x1000_V01-white_-_Olivia_bronfman.png" group-title="20 - SUISSE FR",Stingray Greatest Hits
+https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-61aa97d4113e1e5137fd5325/?X-Plex-Token=Hss1ULyR-2MDkbyfwbhg
 #EXTINF:-1 channel-id="FR1900002I8" tvg-id="FR1900002I8" tvg-chno="4764" tvg-name="Storm Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1900002I8_20260528T055512SQUARE.png" group-title="32 - SAMSUNG TV PLUS FR",Storm Vibes
 https://jmp2.uk/stvp-FR1900002I8
 #EXTINF:-1 tvg-id="StoryChannelTV.ma" tvg-logo="https://i.imgur.com/ZBV6xph.png" group-title="40 - AUTRES FRANCOPHONES",StoryChannel TV (720p)
 https://136044159.r.cdnsun.net/storychannel.m3u8
 #EXTINF:-1 tvg-id="Sud1ere.fr@SD" tvg-logo="https://i.imgur.com/kBlGH1K.png" group-title="Undefined",Sud1ere (1080p)
 https://edge20.vedge.infomaniak.com/livecast/ik:33dm08/manifest.m3u8
+#EXTINF:-1 channel-id="FRBD5100002NL" tvg-id="FRBD5100002NL" tvg-chno="4809" tvg-name="SuperToons TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD5100002NL_20250729T045525SQUARE.png" group-title="32 - SAMSUNG TV PLUS FR",SuperToons TV
+https://jmp2.uk/stvp-FRBD5100002NL
 #EXTINF:626 tvg-name="Genre, t’es qui là ? [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/40fa8698-25eb-4d2a-9a27-7db05639b0a8.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Genre, t’es qui là ? [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/f0ca1d5f-1fc0-4438-b5bd-526588bfb853 | Attribution - Non Commercial - No Derivatives
 https://videos.domainepublic.net/static/streaming-playlists/hls/f0ca1d5f-1fc0-4438-b5bd-526588bfb853/933b2673-1ee2-4b3c-8aa5-253049dd88e9-720.m3u8
 #EXTINF:-1 tvg-id="T18.fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Logo_de_la_chaine_T18.svg/500px-Logo_de_la_chaine_T18.svg.png" group-title="23 - FRANCE REGIONS",T18 (1080p)
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u8
-#EXTINF:-1 tvg-id="TCMCinema.fr@SD" tvg-logo="https://i.imgur.com/fT4XxM6.png" group-title="Movies",TCM Cinema (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
 #EXTINF:-1 tvg-id="TebeoTV.fr" tvg-name="Tebeo TV" group-title="23 - FRANCE REGIONS",Tebeo TV
 #SOURCE: Flux public référencé par iptv-org ; manifeste accessible le 26-12-2026
 https://tebeo.streamakaci.tv/tebeo/tebeo-multi/playlist.m3u8
@@ -1214,8 +1177,6 @@ https://jmp2.uk/plu-62f3f05505e621000783df2f.m3u8
 https://tv2.fastcast4u.com:3238/live/radiotelebostonlive.m3u8
 #EXTINF:-1 tvg-id="TeleLouange.ht" tvg-logo="https://i.imgur.com/DjnMUuL.png" group-title="17 - SPIRITUALITE",Tele Louange (1080p)
 https://5790d294af2dc.streamlock.net/8124/8124/playlist.m3u8
-#EXTINF:-1 tvg-id="TeleMaroc.ma@SD" tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Tele_Maroc_900x800_ffdee4d2e4.png" group-title="Culture;Entertainment;News",Tele Maroc (1080p)
-http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8
 #EXTINF:-1 channel-id="FRBC14000010C" tvg-id="FRBC14000010C" tvg-chno="4267" tvg-name="Tele.Novela" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC14000010C_20241015T042852SQUARE.png" group-title="32 - SAMSUNG TV PLUS FR",Tele.Novela
 https://jmp2.uk/stvp-FRBC14000010C
 #EXTINF:-1 tvg-id="TelePeyi.gf" tvg-logo="https://i.imgur.com/LJ9sXaB.png" group-title="24 - OUTRE-MER & CARAIBES",Télé Péyi (720p)
@@ -1230,8 +1191,6 @@ https://haititivi.com/haiti/telemix1/index.m3u8
 https://zkpywrbgdbeg-hls-live.mariatvcdn.it/teleradiopace2/254c9b5c52a73a94ef0f6169cbd05dc2.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Telepace4.it" tvg-logo="https://i.imgur.com/JKHEL1H.png" group-title="14 - MUSIQUE",Telepace 4 (1080p)
 https://j78dpr7nyq5r-hls-live.mariatvcdn.it/teleradiopace4/13d74f2cfe921bfbc262697203d47d8f.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="TeletoonPlus.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png" group-title="Animation;Kids",Teletoon+ (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8
 #EXTINF:-1 tvg-id="TelevisionEspoir47.tg" tvg-logo="https://i.imgur.com/utBh0xL.png" group-title="17 - SPIRITUALITE",Television Espoir 47 (720p)
 https://cdn140m.panaccess.com/HLS/Espoir47/index.m3u8
 #EXTINF:-1 channel-id="6a43ab7bfd93e35b5dadb67e" tvg-id="6a43ab7bfd93e35b5dadb67e" tvg-chno="8" tvg-name="Tennis Channel" tvg-logo="https://images.pluto.tv/channels/6a43ab7bfd93e35b5dadb67e/colorLogoPNG_1782819767954.png" group-title="32 - SAMSUNG TV PLUS FR",Tennis Channel
@@ -1246,14 +1205,10 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/play
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
 #EXTINF:-1 channel-id="5f8ece1a89d79800072510e6" tvg-id="5f8ece1a89d79800072510e6" tvg-chno="350" tvg-name="The Asylum" tvg-logo="https://images.pluto.tv/channels/5f8ece1a89d79800072510e6/colorLogoPNG.png" group-title="31 - PLUTO TV FR",The Asylum
 https://jmp2.uk/plu-5f8ece1a89d79800072510e6.m3u8
-#EXTINF:-1 tvg-id="TiJi.fr@SD" tvg-logo="https://i.imgur.com/ZjsfAGb.png" group-title="Kids",TiJi (France) (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
 #EXTINF:-1 tvg-id="Tipik.be" tvg-logo="https://i.imgur.com/LKLjnrp.png" group-title="21 - BELGIQUE FR",Tipik (720p)
 http://41.205.93.154/TIPIK/index.m3u8
 #EXTINF:-1 tvg-id="TMA.gp" tvg-logo="https://i.imgur.com/1iOAl2j.png" group-title="40 - AUTRES FRANCOPHONES",TMA (1080p)
 http://hls.tmacaraibes.com/live/index.m3u8
-#EXTINF:-1 tvg-id="TMC.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/54/TMC_logo.svg/960px-TMC_logo.svg.png" group-title="General",TMC (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/tmc/index.m3u8
 #EXTINF:1833 tvg-name="Tonus confiance [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/0ea15fa9-eba3-4c80-a03e-39944d323fe9.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Tonus confiance [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/2cd0b4bd-bb0d-45d2-b604-ae6ff6de539e | Attribution - Non Commercial - Share Alike
 https://videos.domainepublic.net/static/streaming-playlists/hls/2cd0b4bd-bb0d-45d2-b604-ae6ff6de539e/4006f731-1756-4015-8472-505f1e1455ea-720.m3u8
@@ -1277,21 +1232,15 @@ https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TraceUrban.fr" tvg-logo="https://i.imgur.com/DLIbUMx.png" group-title="14 - MUSIQUE",Trace Urban (Australia) (1080p)
 https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 channel-id="plex-61d738b5a7b7c7f703418514" tvg-id="61d738b5a7b7c7f703418514" tvg-name="Trailers From Hell" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2a86a06c-8a32-4a88-bf69-831a26032698/trailers-from-hellCircle.png" group-title="02 - INFOS",Trailers From Hell
-https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-61d738b5a7b7c7f703418514/?X-Plex-Token=2jhWPgagJLTh-Q6zyx_d
+https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-61d738b5a7b7c7f703418514/?X-Plex-Token=ySevn_W7wHp6cC2fpePs
 #EXTINF:2367 tvg-name="Travailler dans le noir [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/ac81bcc7-22d0-42ad-94c2-f58a29931419.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Travailler dans le noir [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/b786f91f-62ce-4ba6-bd92-72a5c43ecef2 | Attribution - Non Commercial - No Derivatives
 https://videos.domainepublic.net/static/streaming-playlists/hls/b786f91f-62ce-4ba6-bd92-72a5c43ecef2/4da457fa-075e-406d-b58c-5e7a4b950187-720.m3u8
 #EXTINF:-1 channel-id="5f914f4b36d67d0007a91a04" tvg-id="5f914f4b36d67d0007a91a04" tvg-chno="310" tvg-name="True Crime by Pluto TV" tvg-logo="https://images.pluto.tv/channels/5f914f4b36d67d0007a91a04/colorLogoPNG.png" group-title="03 - CRIME & ENQUETES",True Crime by Pluto TV
 https://jmp2.uk/plu-5f914f4b36d67d0007a91a04.m3u8
-#EXTINF:-1 channel-id="plex-614398a08f30fa61e0da7c97" tvg-id="614398a08f30fa61e0da7c97" tvg-name="True History" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f37684ab-5eb6-48dd-8999-fbb6345689d4/1500x1000-DarkBG.png" group-title="04 - REPORTAGES & DOCS",True History
-https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-614398a08f30fa61e0da7c97/?X-Plex-Token=2jhWPgagJLTh-Q6zyx_d
 #EXTINF:4802 tvg-name="Tu t'occuperas des chiens [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/f43b6578-2b53-4d22-bca8-be8a0062231a.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Tu t'occuperas des chiens [HorsCiné]
 #SOURCE: https://videos.domainepublic.net/videos/watch/3fc7cba9-c629-4c5f-896a-5fe2a602368c | Attribution - No Derivatives
 https://videos.domainepublic.net/static/streaming-playlists/hls/3fc7cba9-c629-4c5f-896a-5fe2a602368c/7ee53bd9-4bfd-49eb-a2a5-2d74c8f7440f-720.m3u8
-#EXTINF:-1 tvg-id="TunisnaTV.tn@SD" tvg-logo="https://i.imgur.com/EePmh2R.png" group-title="General",Tunisna TV (576p)
-http://edge02.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8
-#EXTINF:-1 tvg-id="Turkmenistan.tm" tvg-logo="https://i.imgur.com/iBBpBx4.png" group-title="40 - AUTRES FRANCOPHONES",Türkmenistan (406p) [Not 24/7]
-https://alpha.tv.online.tm/hls/ch007.m3u8
 #EXTINF:-1 tvg-id="TVAlsace.fr@HD" tvg-logo="https://academie.kasumay.international/ico/radioalsace.png" group-title="General",TV Alsace (1080p)
 https://tvs.kasumay.international/hls/radioalsace.m3u8
 #EXTINF:-1 tvg-id="TVAlsace.fr" tvg-logo="https://academie.kasumay.international/ico/radioalsace.png" group-title="14 - MUSIQUE",TV Alsace (1080p)
@@ -1306,14 +1255,10 @@ https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-
 https://tvs.kasumay.international/hls/radiomulhouse.m3u8
 #EXTINF:-1 tvg-id="TVMulhouse.fr" tvg-logo="https://academie.kasumay.international/ico/radiomulhouse.png" group-title="14 - MUSIQUE",TV Mulhouse (1080p)
 http://194.163.157.137:8080/hls/radiomulhouse.m3u8
-#EXTINF:-1 tvg-id="TV1.dz@SD" tvg-logo="https://i.imgur.com/F0DOrxX.png" group-title="General",TV1 (Algeria) (720p)
-http://edge02.cdn.omxx.net/live/ar/dz/xx/program_national/index.m3u8
 #EXTINF:-1 tvg-id="TV2.dz" tvg-logo="https://i.imgur.com/VEb631f.png" group-title="40 - AUTRES FRANCOPHONES",TV2 (1080p)
 http://185.9.2.18/chid_347/index.m3u8
 #EXTINF:-1 tvg-id="TV3V.fr" tvg-logo="https://i.ibb.co/X2yd0zL/logo-tv3v.jpg" group-title="23 - FRANCE REGIONS",TV3V (720p)
 https://tv3v.live-kd.com/live/tv3v/livestream/index.m3u8
-#EXTINF:-1 tvg-id="TV5Monde.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_TV5_Monde_-_2021.svg/960px-Logo_TV5_Monde_-_2021.svg.png" group-title="Undefined",TV5 Monde (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8
 #EXTINF:-1 channel-id="FR1300003HM" tvg-id="FR1300003HM" tvg-chno="4527" tvg-name="TV5 MONDE+ Chefs" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1300003HM_20251013T054012SQUARE.png" group-title="07 - CUISINE",TV5 MONDE+ Chefs
 https://jmp2.uk/stvp-FR1300003HM
 #EXTINF:-1 channel-id="FR1800005X0" tvg-id="FR1800005X0" tvg-chno="4561" tvg-name="TV5 Monde Info" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1800005X0_20251013T054015SQUARE.png" group-title="32 - SAMSUNG TV PLUS FR",TV5 Monde Info
@@ -1339,6 +1284,9 @@ https://jmp2.uk/plu-67921b78b83355184c667770.m3u8
 https://videos.domainepublic.net/static/streaming-playlists/hls/c2875c87-2654-493c-8981-5b5a7133ba5f/dde30b18-8e5f-4475-96ff-a499a5cfdfd8-720.m3u8
 #EXTINF:-1 channel-id="FR3600001R1" tvg-id="FR3600001R1" tvg-chno="4005" tvg-name="Un si grand soleil" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3600001R1_20260707T051816SQUARE.png" group-title="09 - CINEMA",Un si grand soleil
 https://jmp2.uk/stvp-FR3600001R1
+#EXTINF:572 tvg-name="Un Soir [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/6a144e40-29a0-4065-8539-78b6ec2ab6b3.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Un Soir [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/4c86ad8f-f6e1-4ce2-8ae6-cebf2cbb0d41 | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/4c86ad8f-f6e1-4ce2-8ae6-cebf2cbb0d41/74b3600e-d535-4849-9359-60c79434438d-720.m3u8
 #EXTINF:-1 channel-id="6304f2e2eb10450007298023" tvg-id="6304f2e2eb10450007298023" tvg-chno="215" tvg-name="Un Village Français" tvg-logo="https://images.pluto.tv/channels/6304f2e2eb10450007298023/colorLogoPNG.png" group-title="20 - SUISSE FR",Un Village Français
 https://jmp2.uk/plu-6304f2e2eb10450007298023.m3u8
 #EXTINF:3431 tvg-name="LoL – Logiciel libre, une affaire sérieuse [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/b2cb3d26-b82c-423d-b695-bb5708376249.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",LoL – Logiciel libre, une affaire sérieuse [HorsCiné]
@@ -1348,6 +1296,9 @@ https://videos.domainepublic.net/static/streaming-playlists/hls/cd3e9b26-0ad8-44
 https://jmp2.uk/plu-62f3ece7b09fd6000783bfb9.m3u8
 #EXTINF:-1 tvg-id="UshuaiaTV.fr@SD" tvg-logo="https://i.imgur.com/WjjlqbP.png" group-title="Undefined",Ushuaia TV (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8
+#EXTINF:700 tvg-name="Varsovie [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/01462efd-5009-4c76-b416-e62091e72019.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Varsovie [HorsCiné]
+#SOURCE: https://videos.domainepublic.net/videos/watch/7cb13d6d-c80f-46ab-b91a-8d16507f758d | Attribution - Share Alike
+https://videos.domainepublic.net/static/streaming-playlists/hls/7cb13d6d-c80f-46ab-b91a-8d16507f758d/8eb65411-474b-46bf-a25e-35a962ec572b-720.m3u8
 #EXTINF:-1 tvg-id="VaticanMedia.va@SD" tvg-logo="https://i.imgur.com/9cUUx8H.png" group-title="Undefined",Vatican Media (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/vatican_media_europa/live.livx/playlist.m3u8
 #EXTINF:1116 tvg-name="Veille [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/5dce7fd1-6a78-4d29-a5bb-c41fe2c92537.jpg" group-title="52 - FILMS LIBRES FR" type="movie",Veille [HorsCiné]
@@ -1371,21 +1322,14 @@ https://videos.domainepublic.net/static/streaming-playlists/hls/a6178ad3-d1da-48
 https://videos.domainepublic.net/static/streaming-playlists/hls/8c2d6f11-fdce-47e4-bed2-edcb22ba95a5/2e5c0d1a-0e7b-4a51-a1c0-865d3d562376-720.m3u8
 #EXTINF:-1 tvg-id="VosgesTV.fr" tvg-logo="https://i.imgur.com/7y7ancc.png" group-title="23 - FRANCE REGIONS",Vosges Télévision (576p) [Not 24/7]
 https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8
-#EXTINF:647 tvg-name="Voyages au pays des maths – L’hypothèse de Riemann [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/RnJjnCwNPrwD3APS9WnU5H/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Voyages au pays des maths – L’hypothèse de Riemann [ARTE]
-#SOURCE: https://www.arte.tv/fr/videos/097454-011-A/voyages-au-pays-des-maths/ | disponibilité annoncée jusqu'au 2028-04-05
-https://manifest-arte.akamaized.net/api/manifest/v1/Generate/ff33c7fd-4b51-4d3f-9b6a-4c8a83217b49/fr/XQ+KS+CHEV1/097454-011-A.m3u8
 #EXTINF:-1 channel-id="680291e38e1ff89c2427aefd" tvg-id="680291e38e1ff89c2427aefd" tvg-chno="930" tvg-name="Voyages & Saveurs" tvg-logo="https://images.pluto.tv/channels/680291e38e1ff89c2427aefd/colorLogoPNG_1749650211442.png" group-title="04 - REPORTAGES & DOCS",Voyages & Saveurs
 https://jmp2.uk/plu-680291e38e1ff89c2427aefd.m3u8
-#EXTINF:-1 tvg-id="W9.fr@SD" tvg-logo="https://i.imgur.com/reYeMuE.png" group-title="Entertainment",W9 (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/w9/index.m3u8
 #EXTINF:-1 tvg-id="W9.fr" tvg-logo="https://i.imgur.com/reYeMuE.png" group-title="01 - TNT & GENERALISTES",W9 (1080p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="WalkerTexasRanger.us@France" tvg-logo="https://i.imgur.com/0N7EhuD.png" group-title="Series",Walker Texas Ranger
 https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8
 #EXTINF:-1 channel-id="60afa749ac7f3200078adb40" tvg-id="60afa749ac7f3200078adb40" tvg-chno="35" tvg-name="Walker Texas Ranger" tvg-logo="https://images.pluto.tv/channels/60afa749ac7f3200078adb40/colorLogoPNG.png" group-title="31 - PLUTO TV FR",Walker Texas Ranger
 https://jmp2.uk/plu-60afa749ac7f3200078adb40.m3u8
-#EXTINF:-1 tvg-id="WarnerTV.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" group-title="Movies",Warner TV (France) (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
 #EXTINF:-1 channel-id="5f8ecfb9db6c180007a6d1b0" tvg-id="5f8ecfb9db6c180007a6d1b0" tvg-chno="1225" tvg-name="WPT" tvg-logo="https://images.pluto.tv/channels/5f8ecfb9db6c180007a6d1b0/colorLogoPNG.png" group-title="31 - PLUTO TV FR",WPT
 https://jmp2.uk/plu-5f8ecfb9db6c180007a6d1b0.m3u8
 #EXTINF:-1 channel-id="612e044c970e6f00083bcf3b" tvg-id="612e044c970e6f00083bcf3b" tvg-chno="630" tvg-name="Y'a que la vérité qui compte" tvg-logo="https://images.pluto.tv/channels/612e044c970e6f00083bcf3b/colorLogoPNG.png" group-title="31 - PLUTO TV FR",Y'a que la vérité qui compte
