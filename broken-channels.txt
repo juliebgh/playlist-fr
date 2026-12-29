@@ -1,15 +1,20 @@
 TIMEOUT | 01 - TNT & GENERALISTES | arte (720p)
-FAIL | 01 - TNT & GENERALISTES | C Star (1080p)
 FAIL | 01 - TNT & GENERALISTES | Clubbing TV France
 TIMEOUT | 01 - TNT & GENERALISTES | France 3 Lorraine (1080p)
+TIMEOUT | 01 - TNT & GENERALISTES | France 4
+TIMEOUT | 01 - TNT & GENERALISTES | France 5 (720p)
+TIMEOUT | 01 - TNT & GENERALISTES | like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="01 - TNT & GENERALISTES",France 3
 404 | 01 - TNT & GENERALISTES | like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="01 - TNT & GENERALISTES",TF1 (576p)
 TIMEOUT | 01 - TNT & GENERALISTES | like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="01 - TNT & GENERALISTES",TMC (1080p)
+TIMEOUT | 01 - TNT & GENERALISTES | TFX (720p)
 FAIL | 01 - TNT & GENERALISTES | TVM 3 (1080p)
-FAIL | 01 - TNT & GENERALISTES | W9 (1080p)
+TIMEOUT | 01 - TNT & GENERALISTES | W9 (1080p)
+TIMEOUT | 02 - INFOS | Africanews French (720p)
 403 | 02 - INFOS | CNA (360p) [Not 24/7]
-TIMEOUT | 02 - INFOS | CNews (1080p)
 FAIL | 02 - INFOS | CNEWS PRIME (1080p)
 403 | 02 - INFOS | Euronews
+404 | 02 - INFOS | Filinfo TV (1080p)
+TIMEOUT | 02 - INFOS | LCI HD (1080p)
 403 | 02 - INFOS | like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - INFOS",BFM Alsace (1080p)
 403 | 02 - INFOS | like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - INFOS",BFM DICI Alpes du Sud (1080p)
 403 | 02 - INFOS | like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - INFOS",BFM DICI Haute-Provence (1080p)
@@ -24,22 +29,35 @@ FAIL | 02 - INFOS | CNEWS PRIME (1080p)
 403 | 02 - INFOS | NW Info FR (576p)
 403 | 02 - INFOS | Trailers From Hell
 403 | 03 - CRIME & ENQUETES | Crime Beat TV
+TIMEOUT | 03 - CRIME & ENQUETES | Crime - Rakuten TV
 403 | 03 - CRIME & ENQUETES | Crime Scene TV
 404 | 03 - CRIME & ENQUETES | Enquêtes Criminelles
-TIMEOUT | 03 - CRIME & ENQUETES | IntoCrime
 FAIL | 03 - CRIME & ENQUETES | Love Crime & History
+FAIL | 03 - CRIME & ENQUETES | Pluto TV Brigade Criminelle
+FAIL | 03 - CRIME & ENQUETES | RMC alerte secours
+FAIL | 03 - CRIME & ENQUETES | True Crime by Pluto TV
 FAIL | 04 - REPORTAGES & DOCS | 100% Docs Crime
 TIMEOUT | 04 - REPORTAGES & DOCS | Alberta : forever Canadians – ARTE Reportage [ARTE]
-404 | 04 - REPORTAGES & DOCS | Culture Pub
+FAIL | 04 - REPORTAGES & DOCS | BFM Grands Reportages
+FAIL | 04 - REPORTAGES & DOCS | Culture Pub
+FAIL | 04 - REPORTAGES & DOCS | Destination Nature
+FAIL | 04 - REPORTAGES & DOCS | Docs & enquêtes by Society+
 403 | 04 - REPORTAGES & DOCS | Documentary+
 FAIL | 04 - REPORTAGES & DOCS | Evasion TV
+FAIL | 04 - REPORTAGES & DOCS | Invitation au voyage
+FAIL | 04 - REPORTAGES & DOCS | J'irai dormir chez vous
 FAIL | 04 - REPORTAGES & DOCS | Les secrets de nos régions
 FAIL | 04 - REPORTAGES & DOCS | NatureTime
+FAIL | 04 - REPORTAGES & DOCS | Pluto TV Animaux
+FAIL | 04 - REPORTAGES & DOCS | Pluto TV Histoire (720p)
 403 | 04 - REPORTAGES & DOCS | Popular Science
+FAIL | 04 - REPORTAGES & DOCS | RMC Découverte
 403 | 04 - REPORTAGES & DOCS | Stingray Naturescape
 TIMEOUT | 04 - REPORTAGES & DOCS | Syrie : filmer après Assad – ARTE Reportage [ARTE]
 403 | 04 - REPORTAGES & DOCS | True History
+FAIL | 04 - REPORTAGES & DOCS | TV5 Monde Voyage
 403 | 04 - REPORTAGES & DOCS | TV5MONDE Voyage
+FAIL | 04 - REPORTAGES & DOCS | Voyages & Saveurs
 403 | 04 - REPORTAGES & DOCS | WildEarth
 FAIL | 05 - ANIMAUX & NATURE | Cap Terre
 403 | 05 - ANIMAUX & NATURE | Ici Radio-Canada Télé Terre-Neuve-et-Labrador (CBAFT-DT) [Geo-blocked]
@@ -53,34 +71,64 @@ TIMEOUT | 06 - VOYAGE & DECOUVERTE | TV5Monde Europe (1080p)
 FAIL | 06 - VOYAGE & DECOUVERTE | TV5Monde Info (1080p) [Geo-blocked]
 TIMEOUT | 06 - VOYAGE & DECOUVERTE | TV5Monde Latin America (720p)
 403 | 06 - VOYAGE & DECOUVERTE | TV5Monde Pacifique (1080p) [Geo-blocked]
+TIMEOUT | 06 - VOYAGE & DECOUVERTE | TV5Monde Style (1080p) [Geo-blocked]
 FAIL | 07 - CUISINE | Ça Chauffe en Cuisine
 403 | 07 - CUISINE | Cooking Panda
 403 | 07 - CUISINE | NEW KFOOD
+FAIL | 07 - CUISINE | Pluto TV Cuisine
+FAIL | 07 - CUISINE | TV5 MONDE+ Chefs
 403 | 07 - CUISINE | TV5MONDE Chefs
 403 | 08 - MAISON BRICOLAGE DECO | 123GO!
 403 | 08 - MAISON BRICOLAGE DECO | 5-Minute Crafts
 403 | 08 - MAISON BRICOLAGE DECO | CraftsyTV
 403 | 08 - MAISON BRICOLAGE DECO | Creator Television
+FAIL | 08 - MAISON BRICOLAGE DECO | La maison France 5
 403 | 08 - MAISON BRICOLAGE DECO | Million Dollar Dream Home
 FAIL | 09 - CINEMA | 100% Cinema
 FAIL | 09 - CINEMA | 100% Comedy
+FAIL | 09 - CINEMA | Action Club
 403 | 09 - CINEMA | Action Hollywood Movies
-404 | 09 - CINEMA | Action Totale
+FAIL | 09 - CINEMA | Action Totale
+FAIL | 09 - CINEMA | Allociné
+FAIL | 09 - CINEMA | Box Office Action
+FAIL | 09 - CINEMA | Box Office Thriller
+FAIL | 09 - CINEMA | Brefcinema
 TIMEOUT | 09 - CINEMA | Canal+ Cinemas (720p)
+FAIL | 09 - CINEMA | Ciné 666 by Pluto TV
+FAIL | 09 - CINEMA | Ciné Action by Pluto TV
+FAIL | 09 - CINEMA | Ciné by Pluto TV
+FAIL | 09 - CINEMA | Ciné Catastrophe by Pluto TV
+FAIL | 09 - CINEMA | Ciné Charme by Pluto TV
+FAIL | 09 - CINEMA | Ciné d'Asie by Pluto TV
 FAIL | 09 - CINEMA | Cine+ Emotion (720p)
+FAIL | 09 - CINEMA | Ciné Horreur by Pluto TV
+FAIL | 09 - CINEMA | Ciné Nanar
+FAIL | 09 - CINEMA | Ciné Rétro by Pluto TV
+FAIL | 09 - CINEMA | Ciné Romance by Pluto TV
+FAIL | 09 - CINEMA | Ciné Sci-Fi by Pluto TV
+FAIL | 09 - CINEMA | Ciné Thrillers by Pluto TV
+FAIL | 09 - CINEMA | Ciné Western
+FAIL | 09 - CINEMA | Ciné Western by Pluto TV
 403 | 09 - CINEMA | CINEPRIDE
+FAIL | 09 - CINEMA | Comédies - Rakuten TV
 403 | 09 - CINEMA | Death Valley Days
 403 | 09 - CINEMA | Dick Van Dyke
 403 | 09 - CINEMA | FilmRise Série Populaire
+FAIL | 09 - CINEMA | Films d'action - Rakuten TV
+FAIL | 09 - CINEMA | Films Romantiques - Rakuten TV
+FAIL | 09 - CINEMA | Grjngo - Films De Western
 403 | 09 - CINEMA | Grjngo - Western Movies
 403 | 09 - CINEMA | Hot Ones
 TIMEOUT | 09 - CINEMA | like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="09 - CINEMA",Cine+ Classic
 TIMEOUT | 09 - CINEMA | like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="09 - CINEMA",Cine+ Frisson (1080p)
 403 | 09 - CINEMA | Maverick Black Cinema
 403 | 09 - CINEMA | Movie Music by Stingray
-403 | 09 - CINEMA | Moviesphere
+FAIL | 09 - CINEMA | Moviesphere
 403 | 09 - CINEMA | MOVIESPHERE
 FAIL | 09 - CINEMA | MyTime Movie Network
+FAIL | 09 - CINEMA | Pluto TV Ciné
+FAIL | 09 - CINEMA | Pluto TV Comédie
+FAIL | 09 - CINEMA | Pluto TV Comédies Cultes
 FAIL | 09 - CINEMA | Sony One Action HITS
 FAIL | 09 - CINEMA | Sony One HITS Comédie
 403 | 09 - CINEMA | Sony One | Séries Comédie
@@ -88,39 +136,66 @@ FAIL | 09 - CINEMA | Sony One HITS Comédie
 403 | 09 - CINEMA | Surf Cinema
 403 | 09 - CINEMA | The Wiggles
 FAIL | 09 - CINEMA | Top Action
+FAIL | 09 - CINEMA | Top Films - Rakuten TV
+FAIL | 09 - CINEMA | Un si grand soleil
 FAIL | 09 - CINEMA | Zylo Ciné Western (1080p)
 TIMEOUT | 09 - CINEMA & SERIES | like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="09 - CINEMA & SERIES",Syfy
 403 | 09 - CINEMA & SERIES | Nollywood TV (720p)
 404 | 09 - CINEMA & SERIES | Novela Channel (720p) [Not 24/7]
+TIMEOUT | 09 - CINEMA & SERIES | SciFi (720p)
 FAIL | 09 - CINEMA & SERIES | Zylo Emotion' L (1080p)
 FAIL | 09 - CINEMA & SERIES | Zylo ScreamIN (1080p)
 403 | 10 - SERIES | Asian Drama
 FAIL | 10 - SERIES | Banijay Mr Bean Animé (1080p)
+FAIL | 10 - SERIES | Box Office Drama
+FAIL | 10 - SERIES | chien flic" tvg-logo="https://images.pluto.tv/channels/691b332aa4385c191ee44b57/colorLogoPNG_1771923791904.png" group-title="10 - SERIES",Rex chien flic
+FAIL | 10 - SERIES | femme flic" tvg-logo="https://images.pluto.tv/channels/6671b26836a2f90008d9333c/colorLogoPNG.png" group-title="10 - SERIES",Diane femme flic
+FAIL | 10 - SERIES | Fréquence Novelas
+FAIL | 10 - SERIES | Génération Sitcoms
 403 | 10 - SERIES | Génération Sitcoms TV
+FAIL | 10 - SERIES | K-Drama+
+FAIL | 10 - SERIES | MODUS Super Series Darts
+FAIL | 10 - SERIES | Passion Novelas
+FAIL | 10 - SERIES | Pluto TV Séries Fantastiques
+TIMEOUT | 10 - SERIES | Serie Club (720p)
 404 | 10 - SERIES | Serie Max
+FAIL | 10 - SERIES | Series by Pluto TV
 403 | 10 - SERIES | Soap
 FAIL | 10 - SERIES | Zylo Fréquence Novelas (1080p)
 403 | 11 - EMISSIONS & DIVERTISSEMENT | Animation+
+FAIL | 11 - EMISSIONS & DIVERTISSEMENT | Beyblade
+FAIL | 11 - EMISSIONS & DIVERTISSEMENT | Bob l’éponge
 TIMEOUT | 11 - EMISSIONS & DIVERTISSEMENT | Boss Brothers TV (1080p)
 FAIL | 11 - EMISSIONS & DIVERTISSEMENT | Caillou
 TIMEOUT | 11 - EMISSIONS & DIVERTISSEMENT | Disney Jr. (1080p)
 FAIL | 11 - EMISSIONS & DIVERTISSEMENT | Le Meilleur des Jeux TV
+FAIL | 11 - EMISSIONS & DIVERTISSEMENT | Mattel Junior
+FAIL | 11 - EMISSIONS & DIVERTISSEMENT | Pluto TV Junior (720p)
+FAIL | 11 - EMISSIONS & DIVERTISSEMENT | Pluto TV Kids Classics (720p)
+FAIL | 11 - EMISSIONS & DIVERTISSEMENT | Pluto TV Kids Club
+FAIL | 11 - EMISSIONS & DIVERTISSEMENT | Pluto TV Reality
+FAIL | 11 - EMISSIONS & DIVERTISSEMENT | Pluto TV Super Kids
 403 | 11 - EMISSIONS & DIVERTISSEMENT | TG Junior
+FAIL | 12 - SPORT | AFTER FOOT TV
 TIMEOUT | 12 - SPORT | Equidia (1080p)
 403 | 12 - SPORT | Foot+
 403 | 12 - SPORT | FTF Sports
 403 | 12 - SPORT | GFN Football TV
 403 | 12 - SPORT | like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="12 - SPORT",RMC Sport 1
 404 | 12 - SPORT | like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="12 - SPORT",Canal+ Sport 360
+FAIL | 12 - SPORT | Motor Racing
 403 | 12 - SPORT | Poker Night TV
 403 | 12 - SPORT | PokerGO
 403 | 12 - SPORT | Racing America
+FAIL | 12 - SPORT | So Foot+
 403 | 12 - SPORT | SportsGrid
 403 | 12 - SPORT | The World Poker Tour
 403 | 12 - SPORT | The World Poker Tour
 403 | 12 - SPORT | Women's Sports Network
+FAIL | 12 - SPORT | World Poker Tour
 TIMEOUT | 14 - MUSIQUE | Congo Planet Télévision (1080p) [Not 24/7]
 403 | 14 - MUSIQUE | Couleur 3 (720p)
+TIMEOUT | 14 - MUSIQUE | Fun Vision
 403 | 14 - MUSIQUE | Ici Radio-Canada Télé Colombie-Britannique/Yukon (CBUFT-DT) [Geo-blocked]
 403 | 14 - MUSIQUE | Ici Radio-Canada Télé Est du Québec (CJBR-DT) [Geo-blocked]
 403 | 14 - MUSIQUE | Ici Radio-Canada Télé Estrie (CKSH-DT) [Geo-blocked]
@@ -143,6 +218,7 @@ FAIL | 14 - MUSIQUE | Radio Contact (1080p)
 TIMEOUT | 14 - MUSIQUE | Radio Télé Amen FM (360p) [Not 24/7]
 404 | 14 - MUSIQUE | Radio Télé Kajou (480p) [Not 24/7]
 403 | 14 - MUSIQUE | Radio Tele Puissance
+FAIL | 14 - MUSIQUE | Radio Tele Sentinel
 404 | 14 - MUSIQUE | Radio Télé Wisdom (360p) [Not 24/7]
 FAIL | 14 - MUSIQUE | Radio Télévision Shilo (720p) [Not 24/7]
 FAIL | 14 - MUSIQUE | RFM TV [Not 24/7]
@@ -156,15 +232,19 @@ TIMEOUT | 16 - LIFESTYLE & BIEN-ETRE | Le Nouveau Manager TV
 TIMEOUT | 16 - LIFESTYLE & BIEN-ETRE | Luxe TV (1080p)
 FAIL | 17 - SPIRITUALITE | Dynamic Gospel TV (480p) [Not 24/7]
 404 | 17 - SPIRITUALITE | Ecclesia TV
+TIMEOUT | 17 - SPIRITUALITE | Iqraa Quran (1080p)
 403 | 17 - SPIRITUALITE | KTO (504p)
 403 | 17 - SPIRITUALITE | Miracle TV+ (720p)
 TIMEOUT | 17 - SPIRITUALITE | MTA1 World (720p)
-FAIL | 17 - SPIRITUALITE | MTA2 Europe (720p)
+TIMEOUT | 17 - SPIRITUALITE | MTA2 Europe (720p)
+TIMEOUT | 17 - SPIRITUALITE | MTA4 Africa (1080p)
+TIMEOUT | 17 - SPIRITUALITE | MTA5 Africa (1080p)
 403 | 17 - SPIRITUALITE | Trace Gospel Africa Franco (1080p)
 403 | 17 - SPIRITUALITE | Trace Gospel Southern Africa (1080p)
 403 | 20 - SUISSE FR | 21 Jump Street
 403 | 20 - SUISSE FR | ACL Cornhole TV
 403 | 20 - SUISSE FR | AddictaTV
+FAIL | 20 - SUISSE FR | Adrenaline Spica Life
 403 | 20 - SUISSE FR | AfroLandTV
 403 | 20 - SUISSE FR | Alerte à Malibu TV
 403 | 20 - SUISSE FR | Alternative
@@ -180,6 +260,10 @@ FAIL | 17 - SPIRITUALITE | MTA2 Europe (720p)
 403 | 20 - SUISSE FR | C4 en Alerta
 403 | 20 - SUISSE FR | Camp Spoopy
 403 | 20 - SUISSE FR | Canal 9 en Français (1080p)
+TIMEOUT | 20 - SUISSE FR | Canal Alpha Jura
+TIMEOUT | 20 - SUISSE FR | Canal Alpha Neuchatel
+TIMEOUT | 20 - SUISSE FR | Carac 4 (1080p)
+TIMEOUT | 20 - SUISSE FR | Carac 5
 403 | 20 - SUISSE FR | CBC News
 403 | 20 - SUISSE FR | Cesar's Pack Leader TV
 403 | 20 - SUISSE FR | Classic Rock
@@ -225,12 +309,14 @@ FAIL | 20 - SUISSE FR | INTER 24/7
 403 | 20 - SUISSE FR | Lone Star
 403 | 20 - SUISSE FR | Lucha Plus
 403 | 20 - SUISSE FR | Made In Hollywood
-403 | 20 - SUISSE FR | Metal.Rocks
+FAIL | 20 - SUISSE FR | Mayday: Catastrophe Aérienne
+FAIL | 20 - SUISSE FR | Metal.Rocks
 403 | 20 - SUISSE FR | Monster Jam
 403 | 20 - SUISSE FR | More U
 403 | 20 - SUISSE FR | MOTUS La Chaine
 403 | 20 - SUISSE FR | Newsmax2
 403 | 20 - SUISSE FR | NewsWorld
+FAIL | 20 - SUISSE FR | NFL Channel
 403 | 20 - SUISSE FR | NHRA TV
 403 | 20 - SUISSE FR | Nolly Africa HD
 403 | 20 - SUISSE FR | Nosey
@@ -256,6 +342,8 @@ FAIL | 20 - SUISSE FR | INTER 24/7
 403 | 20 - SUISSE FR | Robot Wars by Mech+
 403 | 20 - SUISSE FR | RTS 3 (720p)
 403 | 20 - SUISSE FR | RTS Info (1080p)
+FAIL | 20 - SUISSE FR | Runtime
+FAIL | 20 - SUISSE FR | Scream'IN
 403 | 20 - SUISSE FR | Shemaroo Bollywood
 403 | 20 - SUISSE FR | SKWAD
 403 | 20 - SUISSE FR | SLOPES
@@ -271,6 +359,7 @@ FAIL | 20 - SUISSE FR | INTER 24/7
 403 | 20 - SUISSE FR | Stingray Karaoke
 403 | 20 - SUISSE FR | Stingray Soul Storm
 403 | 20 - SUISSE FR | Strongman Champions
+FAIL | 20 - SUISSE FR | Tennis+
 403 | 20 - SUISSE FR | The Bob Ross Channel
 403 | 20 - SUISSE FR | The Bold and the Beautiful
 403 | 20 - SUISSE FR | The Carol Burnett Show
@@ -289,6 +378,8 @@ FAIL | 20 - SUISSE FR | Top Sci-Fi
 403 | 20 - SUISSE FR | TRACE UK
 403 | 20 - SUISSE FR | TV5Monde France Belgique Suisse Monaco (1080p) [Geo-blocked]
 403 | 20 - SUISSE FR | TV5MONDE Info
+FAIL | 20 - SUISSE FR | UFC
+FAIL | 20 - SUISSE FR | Un Village Français
 403 | 20 - SUISSE FR | Unbeaten
 403 | 20 - SUISSE FR | USA TODAY
 FAIL | 20 - SUISSE FR | Wasabi
@@ -303,6 +394,8 @@ FAIL | 20 - SUISSE FR | Wasabi
 403 | 20 - SUISSE FR | Y2K
 403 | 20 - SUISSE FR | Ya Que La Vérité La Chaine
 403 | 20 - SUISSE FR | Yahoo Finance
+FAIL | 20 - SUISSE FR | Yu-Gi-Oh!
+FAIL | 20 - SUISSE FR | Z Nation
 403 | 20 - SUISSE FR | ZenLIFE by Stingray
 TIMEOUT | 21 - BELGIQUE FR | ACTV (504p)
 FAIL | 21 - BELGIQUE FR | Bel RTL (1080p)
@@ -314,17 +407,21 @@ TIMEOUT | 21 - BELGIQUE FR | Bouke (504p)
 FAIL | 21 - BELGIQUE FR | RTL-TVI (1080p) [Not 24/7]
 403 | 21 - BELGIQUE FR | TeleMB (1080p)
 TIMEOUT | 21 - BELGIQUE FR | Telesambre (504p)
+404 | 21 - BELGIQUE FR | Tipik (720p)
 403 | 21 - BELGIQUE FR | TVcom (1080p)
 403 | 21 - BELGIQUE FR | Vedia (1080p)
 404 | 21 - BELGIQUE FR | ViàMatélé (1080p)
+FAIL | 22 - QUEBEC | Pluto TV ANIME GO!
+FAIL | 22 - QUEBEC | Pluto TV Aventure
 TIMEOUT | 22 - QUEBEC | TV5 Quebec Canada (1080p)
 403 | 22 - QUEBEC | TVA [Geo-blocked]
 403 | 22 - QUEBEC & CANADA FR | LCN [Geo-blocked]
-FAIL | 22 - QUEBEC & CANADA FR | Legislative Assembly of Ontario
 TIMEOUT | 22 - QUEBEC & CANADA FR | TV5 Unis
 FAIL | 23 - FRANCE REGIONS | 20 Minutes TV (1080p)
 403 | 23 - FRANCE REGIONS | ILTV (720p)
+TIMEOUT | 23 - FRANCE REGIONS | Puissance TV
 403 | 23 - FRANCE REGIONS | Rhône TV (1080p) [Geo-blocked]
+TIMEOUT | 23 - FRANCE REGIONS | T18 (1080p)
 404 | 23 - FRANCE REGIONS | TéléGohelle
 TIMEOUT | 23 - FRANCE REGIONS | TV78 (720p)
 TIMEOUT | 23 - FRANCE REGIONS | TVR (Bretagne) (720p)
@@ -350,7 +447,6 @@ TIMEOUT | 25 - AFRIQUE FRANCOPHONE | DRTV International
 404 | 25 - AFRIQUE FRANCOPHONE | Exploits TV
 TIMEOUT | 25 - AFRIQUE FRANCOPHONE | Francophonie24 (1080p)
 TIMEOUT | 25 - AFRIQUE FRANCOPHONE | Impact TV
-FAIL | 25 - AFRIQUE FRANCOPHONE | Kalac TV (1080p)
 404 | 25 - AFRIQUE FRANCOPHONE | KassouaTV (720p)
 FAIL | 25 - AFRIQUE FRANCOPHONE | Kemet TV
 TIMEOUT | 25 - AFRIQUE FRANCOPHONE | Kin24
@@ -371,39 +467,157 @@ FAIL | 25 - AFRIQUE FRANCOPHONE | Tele Sahel (1080p)
 403 | 25 - AFRIQUE FRANCOPHONE | Trace Teranga (1080p)
 403 | 25 - AFRIQUE FRANCOPHONE | Trace Urban Africa Franco (1080p)
 403 | 25 - AFRIQUE FRANCOPHONE | TVC Bénin (720p)
-404 | 31 - PLUTO TV FR | Echappées Belles & Co
-404 | 31 - PLUTO TV FR | Incroyables Transformations
-404 | 31 - PLUTO TV FR | Les Marseillais
-404 | 31 - PLUTO TV FR | Turbo (720p)
-404 | 31 - PLUTO TV FR | Zone Interdite
+FAIL | 31 - PLUTO TV FR | Cut
+FAIL | 31 - PLUTO TV FR | Daria
+FAIL | 31 - PLUTO TV FR | Dawson
+FAIL | 31 - PLUTO TV FR | DAZN Ringside
+FAIL | 31 - PLUTO TV FR | Degrassi
+FAIL | 31 - PLUTO TV FR | Detective Conan France (720p)
+FAIL | 31 - PLUTO TV FR | Digimon Adventure
+FAIL | 31 - PLUTO TV FR | Doraemon
+FAIL | 31 - PLUTO TV FR | Dossiers FBI
+FAIL | 31 - PLUTO TV FR | Echappées Belles & Co
+FAIL | 31 - PLUTO TV FR | Faites entrer l'accusé
+FAIL | 31 - PLUTO TV FR | Flashpoint
+FAIL | 31 - PLUTO TV FR | Hélène et les garçons
+FAIL | 31 - PLUTO TV FR | House of Creators
+FAIL | 31 - PLUTO TV FR | iCarly TV
+404 | 31 - PLUTO TV FR | INA 70
+FAIL | 31 - PLUTO TV FR | Incroyables Transformations
+FAIL | 31 - PLUTO TV FR | Instant Saga
+FAIL | 31 - PLUTO TV FR | JAG
+FAIL | 31 - PLUTO TV FR | Juste pour Rire GAGS
+FAIL | 31 - PLUTO TV FR | La Moderna
+FAIL | 31 - PLUTO TV FR | Le miracle de l'amour
+FAIL | 31 - PLUTO TV FR | Les Anges
+FAIL | 31 - PLUTO TV FR | Les Années fac
+FAIL | 31 - PLUTO TV FR | Les filles d'à côté
+FAIL | 31 - PLUTO TV FR | Les Marseillais
+FAIL | 31 - PLUTO TV FR | Les Nouveaux Detectives
+FAIL | 31 - PLUTO TV FR | Les Routes du Paradis
+FAIL | 31 - PLUTO TV FR | Les Schtroumpfs
+FAIL | 31 - PLUTO TV FR | Les vacances de l'amour
+FAIL | 31 - PLUTO TV FR | Les Z'amours
+FAIL | 31 - PLUTO TV FR | Louis La Brocante
+FAIL | 31 - PLUTO TV FR | MacGyver
+FAIL | 31 - PLUTO TV FR | Mission Impossible
+FAIL | 31 - PLUTO TV FR | Most Haunted
+FAIL | 31 - PLUTO TV FR | Nina
+FAIL | 31 - PLUTO TV FR | Olive & Tom
+FAIL | 31 - PLUTO TV FR | One Piece
+FAIL | 31 - PLUTO TV FR | Pêche à haut risque
+FAIL | 31 - PLUTO TV FR | PJ
+FAIL | 31 - PLUTO TV FR | Plus Belle la Vie 2
+FAIL | 31 - PLUTO TV FR | Pluto TV 90's Classics
+FAIL | 31 - PLUTO TV FR | Pluto TV Anime Retro
+FAIL | 31 - PLUTO TV FR | Pluto TV Dating (720p)
+FAIL | 31 - PLUTO TV FR | Pluto TV French Collection
+FAIL | 31 - PLUTO TV FR | Pluto TV Girls Club
+FAIL | 31 - PLUTO TV FR | Pluto TV Inside
+FAIL | 31 - PLUTO TV FR | Pluto TV Paranormal
+FAIL | 31 - PLUTO TV FR | Pluto TV Polar
+FAIL | 31 - PLUTO TV FR | Pluto TV Retro Toons
+FAIL | 31 - PLUTO TV FR | Pluto TV Snooker 900 (720p)
+FAIL | 31 - PLUTO TV FR | Pluto TV Stand Up
+FAIL | 31 - PLUTO TV FR | Pluto TV Teen (720p)
+FAIL | 31 - PLUTO TV FR | Pluto TV Téléréalité France
+FAIL | 31 - PLUTO TV FR | Pluto TV Toons
+FAIL | 31 - PLUTO TV FR | Qui veut gagner des millions?
+FAIL | 31 - PLUTO TV FR | Ridiculousness (720p)
+FAIL | 31 - PLUTO TV FR | Si près de chez vous
+FAIL | 31 - PLUTO TV FR | Space Live
+FAIL | 31 - PLUTO TV FR | Teen Mom (720p)
+FAIL | 31 - PLUTO TV FR | The Asylum
+FAIL | 31 - PLUTO TV FR | Top Gear
+FAIL | 31 - PLUTO TV FR | Tortues Ninja TV (720p)
+FAIL | 31 - PLUTO TV FR | Tout le monde déteste Chris
+FAIL | 31 - PLUTO TV FR | Turbo (720p)
+FAIL | 31 - PLUTO TV FR | une fille" tvg-logo="https://images.pluto.tv/channels/62f3ece7b09fd6000783bfb9/colorLogoPNG.png" group-title="31 - PLUTO TV FR",Un gars une fille
+FAIL | 31 - PLUTO TV FR | vendu !" tvg-logo="https://images.pluto.tv/channels/64bab8ba5dc1660008969b5a/colorLogoPNG.png" group-title="31 - PLUTO TV FR",Adjugé vendu !
+FAIL | 31 - PLUTO TV FR | Walker Texas Ranger
+FAIL | 31 - PLUTO TV FR | WPT
+FAIL | 31 - PLUTO TV FR | Y'a que la vérité qui compte
+FAIL | 31 - PLUTO TV FR | Zone Interdite
 FAIL | 32 - SAMSUNG TV PLUS FR | 100% Kidz
-TIMEOUT | 32 - SAMSUNG TV PLUS FR | Dhar Mann TV
-404 | 32 - SAMSUNG TV PLUS FR | Émotion
+FAIL | 32 - SAMSUNG TV PLUS FR | 750g
+FAIL | 32 - SAMSUNG TV PLUS FR | ADN
+FAIL | 32 - SAMSUNG TV PLUS FR | Ardivision
+FAIL | 32 - SAMSUNG TV PLUS FR | Au coeur du danger
+FAIL | 32 - SAMSUNG TV PLUS FR | Bons Plans et Arnaques
+FAIL | 32 - SAMSUNG TV PLUS FR | Brut.
+FAIL | 32 - SAMSUNG TV PLUS FR | CJ ENM K-POP
+FAIL | 32 - SAMSUNG TV PLUS FR | Cool Summer Channel
+FAIL | 32 - SAMSUNG TV PLUS FR | Cozy Vibes
+FAIL | 32 - SAMSUNG TV PLUS FR | Dhar Mann TV
+FAIL | 32 - SAMSUNG TV PLUS FR | Dragon TV
+FAIL | 32 - SAMSUNG TV PLUS FR | Drames - Rakuten TV
+FAIL | 32 - SAMSUNG TV PLUS FR | Émotion
+FAIL | 32 - SAMSUNG TV PLUS FR | Epicurieux avec Jamy
+FAIL | 32 - SAMSUNG TV PLUS FR | Famille - Rakuten TV
 FAIL | 32 - SAMSUNG TV PLUS FR | Familles en Scène
+FAIL | 32 - SAMSUNG TV PLUS FR | Fireplace Vibes
+FAIL | 32 - SAMSUNG TV PLUS FR | iCarly
+FAIL | 32 - SAMSUNG TV PLUS FR | Incroyables Fortunes
+FAIL | 32 - SAMSUNG TV PLUS FR | Island Vibes
+FAIL | 32 - SAMSUNG TV PLUS FR | Jodha Akbar
+FAIL | 32 - SAMSUNG TV PLUS FR | Juste Pour Rire
 FAIL | 32 - SAMSUNG TV PLUS FR | L'effet papillon
+FAIL | 32 - SAMSUNG TV PLUS FR | L'Equipe
+FAIL | 32 - SAMSUNG TV PLUS FR | La Vie
 FAIL | 32 - SAMSUNG TV PLUS FR | Le meilleur d'Arthur
 FAIL | 32 - SAMSUNG TV PLUS FR | Le Meilleur de la TV Réalité
+FAIL | 32 - SAMSUNG TV PLUS FR | Les Lapins Crétins
+FAIL | 32 - SAMSUNG TV PLUS FR | Les riches pleurent aussi
 FAIL | 32 - SAMSUNG TV PLUS FR | Les Télétubbies
-404 | 32 - SAMSUNG TV PLUS FR | Masha et Michka
+FAIL | 32 - SAMSUNG TV PLUS FR | Masha et Michka
 FAIL | 32 - SAMSUNG TV PLUS FR | Motus
-TIMEOUT | 32 - SAMSUNG TV PLUS FR | Red Bull TV
+FAIL | 32 - SAMSUNG TV PLUS FR | Mr Bean Animated
+FAIL | 32 - SAMSUNG TV PLUS FR | NEW KPOP
+FAIL | 32 - SAMSUNG TV PLUS FR | Ocean Vibes
+FAIL | 32 - SAMSUNG TV PLUS FR | Passion Bollywood
+FAIL | 32 - SAMSUNG TV PLUS FR | Plus belle la vie
+FAIL | 32 - SAMSUNG TV PLUS FR | Pocoyo
+FAIL | 32 - SAMSUNG TV PLUS FR | Quantum Makers
+FAIL | 32 - SAMSUNG TV PLUS FR | Rainy Day Vibes
+FAIL | 32 - SAMSUNG TV PLUS FR | Red Bull TV
+FAIL | 32 - SAMSUNG TV PLUS FR | RMC Life
+FAIL | 32 - SAMSUNG TV PLUS FR | RMC MECANIC
+FAIL | 32 - SAMSUNG TV PLUS FR | RMC MYSTERE
+FAIL | 32 - SAMSUNG TV PLUS FR | RMC Story
+FAIL | 32 - SAMSUNG TV PLUS FR | RMC TALK INFO
+FAIL | 32 - SAMSUNG TV PLUS FR | RMC Wow
 FAIL | 32 - SAMSUNG TV PLUS FR | Rolling Stones Takeover
-403 | 32 - SAMSUNG TV PLUS FR | Rookie Blue
-404 | 32 - SAMSUNG TV PLUS FR | Show ! Variété
+FAIL | 32 - SAMSUNG TV PLUS FR | Rookie Blue
+FAIL | 32 - SAMSUNG TV PLUS FR | Sci-Fi - Rakuten TV
+FAIL | 32 - SAMSUNG TV PLUS FR | Shadowz
+FAIL | 32 - SAMSUNG TV PLUS FR | Shark TV
+FAIL | 32 - SAMSUNG TV PLUS FR | Show ! Variété
 FAIL | 32 - SAMSUNG TV PLUS FR | Skyrock
 FAIL | 32 - SAMSUNG TV PLUS FR | SMTOWN
-403 | 32 - SAMSUNG TV PLUS FR | Top Barça
+FAIL | 32 - SAMSUNG TV PLUS FR | Spring Vibes
+FAIL | 32 - SAMSUNG TV PLUS FR | Storm Vibes
+FAIL | 32 - SAMSUNG TV PLUS FR | SuperToons TV
+FAIL | 32 - SAMSUNG TV PLUS FR | Tech & Co
+FAIL | 32 - SAMSUNG TV PLUS FR | Tele.Novela
+FAIL | 32 - SAMSUNG TV PLUS FR | Tennis Channel
+FAIL | 32 - SAMSUNG TV PLUS FR | Top Barça
+FAIL | 32 - SAMSUNG TV PLUS FR | Tortues Ninja
 FAIL | 32 - SAMSUNG TV PLUS FR | Trailers
+FAIL | 32 - SAMSUNG TV PLUS FR | TV5 Monde Info
+FAIL | 32 - SAMSUNG TV PLUS FR | Vevo Hip-Hop & R&B
+FAIL | 32 - SAMSUNG TV PLUS FR | Vevo Pop
+FAIL | 32 - SAMSUNG TV PLUS FR | Vevo Rétro
+FAIL | 32 - SAMSUNG TV PLUS FR | Zee One
 TIMEOUT | 40 - AUTRES FRANCOPHONES | Antenne A
 403 | 40 - AUTRES FRANCOPHONES | Canal 3
-404 | 40 - AUTRES FRANCOPHONES | Chandel TV (720p)
 404 | 40 - AUTRES FRANCOPHONES | Ev-tele (720p)
+404 | 40 - AUTRES FRANCOPHONES | My TV Channel (720p) [Not 24/7]
 TIMEOUT | 40 - AUTRES FRANCOPHONES | Natural TV (720p) [Not 24/7]
 403 | 40 - AUTRES FRANCOPHONES | NW Economie (576p)
 403 | 40 - AUTRES FRANCOPHONES | NW Magazine (576p)
 404 | 40 - AUTRES FRANCOPHONES | One Nation TV (720p) [Not 24/7]
 TIMEOUT | 40 - AUTRES FRANCOPHONES | PSTV HD (480p) [Not 24/7]
-TIMEOUT | 40 - AUTRES FRANCOPHONES | REFLET TV (1080p)
+FAIL | 40 - AUTRES FRANCOPHONES | REFLET TV (1080p)
 TIMEOUT | 40 - AUTRES FRANCOPHONES | RT France (1080p) [Geo-blocked]
 FAIL | 40 - AUTRES FRANCOPHONES | RTH-TV1 (1080p)
 TIMEOUT | 40 - AUTRES FRANCOPHONES | RTVS1
@@ -419,7 +633,6 @@ TIMEOUT | 40 - AUTRES FRANCOPHONES | TM1 (360p) [Not 24/7]
 403 | 40 - AUTRES FRANCOPHONES | Trends Z (1080p)
 TIMEOUT | 40 - AUTRES FRANCOPHONES | Türkmenistan (406p) [Not 24/7]
 403 | 40 - AUTRES FRANCOPHONES | TV Lux (1080p)
-403 | 40 - AUTRES FRANCOPHONES | TV2 (1080p)
 TIMEOUT | 40 - AUTRES FRANCOPHONES | TVT (720p) [Not 24/7]
 TIMEOUT | 50 - REPLAY ARTE - Enquêtes et société | ARTE Regards – La cocaïne dans le viseur de l’Europe [ARTE]
 TIMEOUT | 50 - REPLAY ARTE - Enquêtes et société | ARTE Regards – Sur la piste des personnes disparues [ARTE]
@@ -437,6 +650,7 @@ TIMEOUT | 50 - REPLAY ARTE - Histoire et découvertes | la menace fantôme – L
 TIMEOUT | 50 - REPLAY ARTE - Histoire et découvertes | Sapiens et le pouvoir des histoires [ARTE]
 TIMEOUT | 50 - REPLAY ARTE - Nature, animaux et jardin | animaux et jardin" type="movie",ARTE Regards – Des légumes géants dans le potager [ARTE]
 TIMEOUT | 50 - REPLAY ARTE - Nature, animaux et jardin | animaux et jardin" type="movie",La mort au bout des crocs – Serpents venimeux d’Afrique [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Nature, animaux et jardin | animaux et jardin" type="movie",La pieuvre géante du Pacifique [ARTE]
 TIMEOUT | 50 - REPLAY ARTE - Nature, animaux et jardin | animaux et jardin" type="movie",Le caniche [ARTE]
 TIMEOUT | 50 - REPLAY ARTE - Nature, animaux et jardin | animaux et jardin" type="movie",Les métamorphoses des glaces polaires – Un défi pour les écosystèmes [ARTE]
 TIMEOUT | 50 - REPLAY ARTE - Nature, animaux et jardin | animaux et jardin" type="movie",Sur les traces des castors de nos rivières [ARTE]
@@ -449,6 +663,7 @@ TIMEOUT | 50 - REPLAY ARTE - Psychologie et sciences | Idée 3D – Neuroscience
 TIMEOUT | 50 - REPLAY ARTE - Psychologie et sciences | le mal d’une génération [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/VYhJpbAJrYqZmWDx2drLKW/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Solitude, le mal d’une génération [ARTE]
 TIMEOUT | 50 - REPLAY ARTE - Psychologie et sciences | Le Vortex – Sommes-nous aveugles à nos propres préjugés ? [ARTE]
 TIMEOUT | 50 - REPLAY ARTE - Psychologie et sciences | Psycho – Moi et l'obésité [ARTE]
+TIMEOUT | 50 - REPLAY ARTE - Psychologie et sciences | Que gagne-t-on à ne plus faire ? – Les Idées larges avec Aurélien Berlan [ARTE]
 TIMEOUT | 50 - REPLAY ARTE - Psychologie et sciences | résilient [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/QjcrcRoF6e8RxV3GFyQbWh/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Psycho – Moi, résilient [ARTE]
 TIMEOUT | 50 - REPLAY ARTE - Psychologie et sciences | sans attache [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/zHVJnrvejftdbCwQ8xRBEe/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Psycho – Moi, sans attache [ARTE]
 TIMEOUT | 50 - REPLAY ARTE - Psychologie et sciences | Unhappy – Sentir et toucher [ARTE]
@@ -456,14 +671,13 @@ TIMEOUT | 50 - REPLAY ARTE - Psychologie et sciences | Voyages au pays des maths
 TIMEOUT | 50 - REPLAY ARTE - Voyages et vie pratique | ARTE Regards – Championnat du monde de la frite à Arras [ARTE]
 TIMEOUT | 50 - REPLAY ARTE - Voyages et vie pratique | les mandalas de sable [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/KFjHrgbXCSZSeJtvzioS7n/940x530" group-title="50 - REPLAY ARTE - Voyages et vie pratique" type="movie",360° Reportage – Népal, les mandalas de sable [ARTE]
 TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Carnaval Indépendant de la Plaine et Noailles 2019 [HorsCiné]
-TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Kankouran [HorsCiné]
-TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | L'or gris [HorsCiné]
+TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Démocratie(s) ? [HorsCiné]
+TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Jamais sans toi mon toit [HorsCiné]
 TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Le Jour d'après - Une histoire du bidonville de Metz [HorsCiné]
-TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | les domestiques modernes [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/4bb9389d-1cc8-42eb-961c-4e9227a2b0f5.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Nous, les domestiques modernes [HorsCiné]
 TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Livrer bataille [HorsCiné]
-TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Pied de biche [HorsCiné]
 TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Pub partout ! [HorsCiné]
 TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Un Soir [HorsCiné]
+TIMEOUT | 52 - FILMS LIBRES FR | De rien [HorsCiné]
 FAIL | 53 - DOCUMENTAIRES ET REPORTAGES LIBRES | Diplomates en action – sur tous les terrains en Ukraine
 FAIL | 53 - DOCUMENTAIRES ET REPORTAGES LIBRES | J’y crois : la décentralisation au Mali
 FAIL | 53 - DOCUMENTAIRES ET REPORTAGES LIBRES | La mer : merveilleuse et menacée
@@ -482,4 +696,3 @@ TIMEOUT | 99 - A VERIFIER LANGUE | Laura Dave Media TV (720p)
 TIMEOUT | 99 - A VERIFIER LANGUE | Mikuba TV (480p) [Not 24/7]
 FAIL | 99 - A VERIFIER LANGUE | NETALKOLE TV (720p) [Not 24/7]
 TIMEOUT | 99 - A VERIFIER LANGUE | ONE-TV (720p) [Not 24/7]
-404 | 99 - A VERIFIER LANGUE | Speedline TV
