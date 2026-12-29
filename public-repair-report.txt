@@ -1,60 +1,21 @@
 NO_REPLACEMENT | arte (720p)
-TEST | C Star (1080p) | https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8 | OK | audio
-video,960,540
-
-audio
-video,1280,720
-
-audio
-video,960,540
-
-audio
-video,640,360
-
-audio
-video,960,540
-audio
-video,1280,720
-audio
-video,960,540
-audio
-video,640,360
-APPLIED | C Star (1080p) | http://edge02.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8 -> https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
 NO_REPLACEMENT | Clubbing TV France
 NO_REPLACEMENT | France 3 Lorraine (1080p)
+NO_REPLACEMENT | France 4
+NO_REPLACEMENT | France 5 (720p)
+NO_REPLACEMENT | like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="01 - TNT & GENERALISTES",France 3
 NO_REPLACEMENT | like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="01 - TNT & GENERALISTES",TF1 (576p)
 NO_REPLACEMENT | like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="01 - TNT & GENERALISTES",TMC (1080p)
+NO_REPLACEMENT | TFX (720p)
 NO_REPLACEMENT | TVM 3 (1080p)
-TEST | W9 (1080p) | https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8 | OK | audio
-video,960,540
-
-audio
-video,1920,1080
-
-audio
-video,1280,720
-
-audio
-video,960,540
-
-audio
-video,640,360
-
-audio
-video,960,540
-audio
-video,1920,1080
-audio
-video,1280,720
-audio
-video,960,540
-audio
-vid
-APPLIED | W9 (1080p) | http://edge02.cdn.omxx.net/live/fr/fr/unit/w9/index.m3u8 -> https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
+NO_REPLACEMENT | W9 (1080p)
+NO_REPLACEMENT | Africanews French (720p)
 NO_REPLACEMENT | CNA (360p) [Not 24/7]
-NO_REPLACEMENT | CNews (1080p)
 NO_REPLACEMENT | CNEWS PRIME (1080p)
 NO_REPLACEMENT | Euronews
+NO_REPLACEMENT | Filinfo TV (1080p)
+TEST | LCI HD (1080p) | http://151.80.18.177:86/LCI_HD/index.m3u8 | FAIL | 
+NO_REPLACEMENT | LCI HD (1080p)
 NO_REPLACEMENT | like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - INFOS",BFM Alsace (1080p)
 NO_REPLACEMENT | like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - INFOS",BFM DICI Alpes du Sud (1080p)
 NO_REPLACEMENT | like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - INFOS",BFM DICI Haute-Provence (1080p)
@@ -69,21 +30,55 @@ NO_REPLACEMENT | like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - I
 NO_REPLACEMENT | NW Info FR (576p)
 NO_REPLACEMENT | Trailers From Hell
 NO_REPLACEMENT | Crime Beat TV
+NO_REPLACEMENT | Crime - Rakuten TV
 NO_REPLACEMENT | Crime Scene TV
 NO_REPLACEMENT | Enquêtes Criminelles
-NO_REPLACEMENT | IntoCrime
 NO_REPLACEMENT | Love Crime & History
+NO_REPLACEMENT | Pluto TV Brigade Criminelle
+NO_REPLACEMENT | RMC alerte secours
+NO_REPLACEMENT | True Crime by Pluto TV
 NO_REPLACEMENT | 100% Docs Crime
 NO_REPLACEMENT | Alberta : forever Canadians – ARTE Reportage [ARTE]
+NO_REPLACEMENT | BFM Grands Reportages
 NO_REPLACEMENT | Culture Pub
+NO_REPLACEMENT | Destination Nature
+NO_REPLACEMENT | Docs & enquêtes by Society+
 NO_REPLACEMENT | Documentary+
 NO_REPLACEMENT | Evasion TV
+NO_REPLACEMENT | Invitation au voyage
+NO_REPLACEMENT | J'irai dormir chez vous
 NO_REPLACEMENT | Les secrets de nos régions
 NO_REPLACEMENT | NatureTime
+NO_REPLACEMENT | Pluto TV Animaux
+NO_REPLACEMENT | Pluto TV Histoire (720p)
 NO_REPLACEMENT | Popular Science
+TEST | RMC Découverte | https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8 | OK | video,1920,1080
+audio
+
+video,1280,720
+audio
+
+video,960,540
+audio
+
+video,640,360
+audio
+
+video,1920,1080
+audio
+video,1280,720
+audio
+video,960,540
+audio
+video,640,360
+audio
+APPLIED | RMC Découverte | https://jmp2.uk/stvp-FRBD4100008QS -> https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8
 NO_REPLACEMENT | Stingray Naturescape
 NO_REPLACEMENT | Syrie : filmer après Assad – ARTE Reportage [ARTE]
+NO_REPLACEMENT | True History
+NO_REPLACEMENT | TV5 Monde Voyage
 NO_REPLACEMENT | TV5MONDE Voyage
+NO_REPLACEMENT | Voyages & Saveurs
 NO_REPLACEMENT | WildEarth
 NO_REPLACEMENT | Cap Terre
 NO_REPLACEMENT | Ici Radio-Canada Télé Terre-Neuve-et-Labrador (CBAFT-DT) [Geo-blocked]
@@ -96,9 +91,12 @@ NO_REPLACEMENT | TV5Monde Europe (1080p)
 NO_REPLACEMENT | TV5Monde Info (1080p) [Geo-blocked]
 NO_REPLACEMENT | TV5Monde Latin America (720p)
 NO_REPLACEMENT | TV5Monde Pacifique (1080p) [Geo-blocked]
+TEST | TV5Monde Style (1080p) [Geo-blocked] | http://103.190.232.129/stream/tvb/style/master.m3u8?p=967e33767f592e1aaf3d4019f38f380bf784e113b193d89c412d047059d6300d&u=Oleg | FAIL | 
+NO_REPLACEMENT | TV5Monde Style (1080p) [Geo-blocked]
 NO_REPLACEMENT | Ça Chauffe en Cuisine
 NO_REPLACEMENT | Cooking Panda
 NO_REPLACEMENT | NEW KFOOD
+NO_REPLACEMENT | TV5 MONDE+ Chefs
 TEST | TV5MONDE Chefs | https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8 | OK | video,1920,1080
 audio
 data
@@ -120,7 +118,7 @@ audio
 data
 data
 sub
-APPLIED | TV5MONDE Chefs | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-68b74890b5b437bf872b6b72/?X-Plex-Token=ySevn_W7wHp6cC2fpePs -> https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
+APPLIED | TV5MONDE Chefs | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-68b74890b5b437bf872b6b72/?X-Plex-Token=Vms1Gb98xkJrxsYzeRx3 -> https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
 NO_REPLACEMENT | 123GO!
 NO_REPLACEMENT | 5-Minute Crafts
 NO_REPLACEMENT | CraftsyTV
@@ -128,14 +126,61 @@ NO_REPLACEMENT | Creator Television
 NO_REPLACEMENT | Million Dollar Dream Home
 NO_REPLACEMENT | 100% Cinema
 NO_REPLACEMENT | 100% Comedy
+NO_REPLACEMENT | Action Club
 NO_REPLACEMENT | Action Hollywood Movies
 NO_REPLACEMENT | Action Totale
+NO_REPLACEMENT | Box Office Action
+NO_REPLACEMENT | Box Office Thriller
+NO_REPLACEMENT | Brefcinema
 NO_REPLACEMENT | Canal+ Cinemas (720p)
+NO_REPLACEMENT | Ciné 666 by Pluto TV
+NO_REPLACEMENT | Ciné Action by Pluto TV
+NO_REPLACEMENT | Ciné by Pluto TV
+NO_REPLACEMENT | Ciné Catastrophe by Pluto TV
+NO_REPLACEMENT | Ciné Charme by Pluto TV
+NO_REPLACEMENT | Ciné d'Asie by Pluto TV
 NO_REPLACEMENT | Cine+ Emotion (720p)
+NO_REPLACEMENT | Ciné Horreur by Pluto TV
+TEST | Ciné Nanar | https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8 | OK | video,1920,1080
+audio
+
+video,1280,720
+audio
+
+video,854,480
+audio
+
+video,640,360
+audio
+
+video,426,240
+audio
+
+video,1920,1080
+audio
+video,1280,720
+audio
+video,854,480
+audio
+video,640,360
+audio
+video,426
+APPLIED | Ciné Nanar | https://jmp2.uk/stvp-FRBB39000020C -> https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
+NO_REPLACEMENT | Ciné Rétro by Pluto TV
+NO_REPLACEMENT | Ciné Romance by Pluto TV
+NO_REPLACEMENT | Ciné Sci-Fi by Pluto TV
+NO_REPLACEMENT | Ciné Thrillers by Pluto TV
+TEST | Ciné Western | https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8 | FAIL | 
+NO_REPLACEMENT | Ciné Western
+NO_REPLACEMENT | Ciné Western by Pluto TV
 NO_REPLACEMENT | CINEPRIDE
+NO_REPLACEMENT | Comédies - Rakuten TV
 NO_REPLACEMENT | Death Valley Days
 NO_REPLACEMENT | Dick Van Dyke
 NO_REPLACEMENT | FilmRise Série Populaire
+NO_REPLACEMENT | Films d'action - Rakuten TV
+NO_REPLACEMENT | Films Romantiques - Rakuten TV
+NO_REPLACEMENT | Grjngo - Films De Western
 NO_REPLACEMENT | Grjngo - Western Movies
 NO_REPLACEMENT | Hot Ones
 NO_REPLACEMENT | like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="09 - CINEMA",Cine+ Classic
@@ -144,6 +189,9 @@ NO_REPLACEMENT | Maverick Black Cinema
 NO_REPLACEMENT | Moviesphere
 NO_REPLACEMENT | MOVIESPHERE
 NO_REPLACEMENT | MyTime Movie Network
+NO_REPLACEMENT | Pluto TV Ciné
+NO_REPLACEMENT | Pluto TV Comédie
+NO_REPLACEMENT | Pluto TV Comédies Cultes
 NO_REPLACEMENT | Sony One Action HITS
 TEST | Sony One HITS Comédie | https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8 | OK | video,1920,1080
 audio
@@ -181,40 +229,65 @@ NO_REPLACEMENT | Sony One | Séries Thriller
 NO_REPLACEMENT | Surf Cinema
 NO_REPLACEMENT | The Wiggles
 NO_REPLACEMENT | Top Action
+NO_REPLACEMENT | Top Films - Rakuten TV
 NO_REPLACEMENT | Zylo Ciné Western (1080p)
 NO_REPLACEMENT | like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="09 - CINEMA & SERIES",Syfy
 NO_REPLACEMENT | Nollywood TV (720p)
 NO_REPLACEMENT | Novela Channel (720p) [Not 24/7]
+NO_REPLACEMENT | SciFi (720p)
 NO_REPLACEMENT | Zylo Emotion' L (1080p)
 NO_REPLACEMENT | Zylo ScreamIN (1080p)
 NO_REPLACEMENT | Asian Drama
 NO_REPLACEMENT | Banijay Mr Bean Animé (1080p)
+NO_REPLACEMENT | Box Office Drama
+NO_REPLACEMENT | chien flic" tvg-logo="https://images.pluto.tv/channels/691b332aa4385c191ee44b57/colorLogoPNG_1771923791904.png" group-title="10 - SERIES",Rex chien flic
+NO_REPLACEMENT | femme flic" tvg-logo="https://images.pluto.tv/channels/6671b26836a2f90008d9333c/colorLogoPNG.png" group-title="10 - SERIES",Diane femme flic
+TEST | Fréquence Novelas | https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8 | FAIL | 
+NO_REPLACEMENT | Fréquence Novelas
+NO_REPLACEMENT | Génération Sitcoms
 NO_REPLACEMENT | Génération Sitcoms TV
+NO_REPLACEMENT | K-Drama+
+NO_REPLACEMENT | MODUS Super Series Darts
+NO_REPLACEMENT | Passion Novelas
+NO_REPLACEMENT | Pluto TV Séries Fantastiques
+NO_REPLACEMENT | Serie Club (720p)
 NO_REPLACEMENT | Serie Max
+NO_REPLACEMENT | Series by Pluto TV
 NO_REPLACEMENT | Soap
 NO_REPLACEMENT | Zylo Fréquence Novelas (1080p)
 NO_REPLACEMENT | Animation+
+NO_REPLACEMENT | Beyblade
 NO_REPLACEMENT | Boss Brothers TV (1080p)
 TEST | Caillou | https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8 | FAIL | 
 NO_REPLACEMENT | Caillou
 NO_REPLACEMENT | Disney Jr. (1080p)
 NO_REPLACEMENT | Le Meilleur des Jeux TV
+NO_REPLACEMENT | Mattel Junior
+NO_REPLACEMENT | Pluto TV Junior (720p)
+NO_REPLACEMENT | Pluto TV Kids Classics (720p)
+NO_REPLACEMENT | Pluto TV Kids Club
+NO_REPLACEMENT | Pluto TV Reality
+NO_REPLACEMENT | Pluto TV Super Kids
 NO_REPLACEMENT | TG Junior
+NO_REPLACEMENT | AFTER FOOT TV
 NO_REPLACEMENT | Equidia (1080p)
 NO_REPLACEMENT | Foot+
-NO_REPLACEMENT | FTF Sports
 NO_REPLACEMENT | GFN Football TV
 NO_REPLACEMENT | like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21" group-title="12 - SPORT",RMC Sport 1
 NO_REPLACEMENT | like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="12 - SPORT",Canal+ Sport 360
+NO_REPLACEMENT | Motor Racing
 NO_REPLACEMENT | Poker Night TV
 NO_REPLACEMENT | PokerGO
 NO_REPLACEMENT | Racing America
+NO_REPLACEMENT | So Foot+
 NO_REPLACEMENT | SportsGrid
 NO_REPLACEMENT | The World Poker Tour
 NO_REPLACEMENT | The World Poker Tour
 NO_REPLACEMENT | Women's Sports Network
+NO_REPLACEMENT | World Poker Tour
 NO_REPLACEMENT | Congo Planet Télévision (1080p) [Not 24/7]
 NO_REPLACEMENT | Couleur 3 (720p)
+NO_REPLACEMENT | Fun Vision
 NO_REPLACEMENT | Ici Radio-Canada Télé Colombie-Britannique/Yukon (CBUFT-DT) [Geo-blocked]
 NO_REPLACEMENT | Ici Radio-Canada Télé Est du Québec (CJBR-DT) [Geo-blocked]
 NO_REPLACEMENT | Ici Radio-Canada Télé Estrie (CKSH-DT) [Geo-blocked]
@@ -239,6 +312,7 @@ NO_REPLACEMENT | Radio Contact (1080p)
 NO_REPLACEMENT | Radio Télé Amen FM (360p) [Not 24/7]
 NO_REPLACEMENT | Radio Télé Kajou (480p) [Not 24/7]
 NO_REPLACEMENT | Radio Tele Puissance
+NO_REPLACEMENT | Radio Tele Sentinel
 NO_REPLACEMENT | Radio Télé Wisdom (360p) [Not 24/7]
 NO_REPLACEMENT | Radio Télévision Shilo (720p) [Not 24/7]
 NO_REPLACEMENT | RFM TV [Not 24/7]
@@ -246,6 +320,7 @@ NO_REPLACEMENT | Trace Latina (1080p)
 NO_REPLACEMENT | Trace Urban France (1080p)
 NO_REPLACEMENT | Trace Urban Southern Africa (1080p)
 NO_REPLACEMENT | TeleMusik Senegal (720p)
+TEST | FashionTV | https://samitaorigin.tangotv.in/FASHIONTV/SAMITAORIGIN/index.m3u8 | FAIL | 
 TEST | FashionTV | http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8 | FAIL | 
 NO_REPLACEMENT | FashionTV
 NO_REPLACEMENT | Guide Love TV (720p)
@@ -253,31 +328,162 @@ NO_REPLACEMENT | Le Nouveau Manager TV
 NO_REPLACEMENT | Luxe TV (1080p)
 NO_REPLACEMENT | Dynamic Gospel TV (480p) [Not 24/7]
 NO_REPLACEMENT | Ecclesia TV
+NO_REPLACEMENT | Iqraa Quran (1080p)
 TEST | KTO (504p) | https://live-kto.akamaized.net/hls/live/2033284/KTO/master.m3u8 | FAIL | 
 NO_REPLACEMENT | KTO (504p)
 NO_REPLACEMENT | Miracle TV+ (720p)
-NO_REPLACEMENT | MTA1 World (720p)
-NO_REPLACEMENT | MTA2 Europe (720p)
+TEST | MTA1 World (720p) | https://chlivemta1.akamaized.net/hls/live/2010556/mta3alarabia/playlist.m3u8 | OK | audio
+audio
+audio
+audio
+audio
+audio
+audio
+video,384,216
+
+audio
+audio
+audio
+audio
+audio
+audio
+audio
+video,512,288
+
+audio
+audio
+audio
+audio
+audio
+audio
+audio
+video,640,360
+
+audio
+audio
+audio
+audio
+audio
+APPLIED | MTA1 World (720p) | https://chlivemta1.akamaized.net/hls/live/2008145/mta1/playlist.m3u8 -> https://chlivemta1.akamaized.net/hls/live/2010556/mta3alarabia/playlist.m3u8
+TEST | MTA2 Europe (720p) | https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta2_europe/prod_mta2_europe-origin-v1/index-hls.m3u8 | OK | audio
+audio
+audio
+audio
+audio
+audio
+audio
+audio
+audio
+video,384,216
+
+audio
+audio
+audio
+audio
+audio
+audio
+audio
+audio
+audio
+video,512,288
+
+audio
+audio
+audio
+audio
+audio
+audio
+audio
+audio
+audio
+video,64
+APPLIED | MTA2 Europe (720p) | https://chlivemta1.akamaized.net/hls/live/2008145/mta2/playlist.m3u8 -> https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta2_europe/prod_mta2_europe-origin-v1/index-hls.m3u8
+TEST | MTA4 Africa (1080p) | https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta4_africa/prod_mta4_africa-origin-v1/index-hls.m3u8 | OK | audio
+audio
+audio
+audio
+audio
+video,384,216
+
+audio
+audio
+audio
+audio
+audio
+video,512,288
+
+audio
+audio
+audio
+audio
+audio
+video,640,360
+
+audio
+audio
+audio
+audio
+audio
+video,960,540
+
+audio
+audio
+audio
+au
+APPLIED | MTA4 Africa (1080p) | https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica1/playlist.m3u8 -> https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta4_africa/prod_mta4_africa-origin-v1/index-hls.m3u8
+TEST | MTA5 Africa (1080p) | https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta5_africa/prod_mta5_africa-origin-v1/index-hls.m3u8 | OK | audio
+audio
+audio
+audio
+audio
+video,384,216
+
+audio
+audio
+audio
+audio
+audio
+video,512,288
+
+audio
+audio
+audio
+audio
+audio
+video,640,360
+
+audio
+audio
+audio
+audio
+audio
+video,960,540
+
+audio
+audio
+audio
+au
+APPLIED | MTA5 Africa (1080p) | https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica2/playlist.m3u8 -> https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta5_africa/prod_mta5_africa-origin-v1/index-hls.m3u8
 NO_REPLACEMENT | Trace Gospel Africa Franco (1080p)
 NO_REPLACEMENT | Trace Gospel Southern Africa (1080p)
 NO_REPLACEMENT | 21 Jump Street
-NO_REPLACEMENT | ACL Cornhole TV
-NO_REPLACEMENT | AddictaTV
+NO_REPLACEMENT | Adrenaline Spica Life
 NO_REPLACEMENT | AfroLandTV
 NO_REPLACEMENT | Alerte à Malibu TV
-NO_REPLACEMENT | Alternative
 NO_REPLACEMENT | Baby Einstein
 NO_REPLACEMENT | Bassmaster
-NO_REPLACEMENT | Billiard TV
 NO_REPLACEMENT | Bizaar
 NO_REPLACEMENT | Blacklist
 NO_REPLACEMENT | Bondi Rescue
 NO_REPLACEMENT | BOOT
-NO_REPLACEMENT | Bowling TV
 NO_REPLACEMENT | Brat TV
 NO_REPLACEMENT | C4 en Alerta
 NO_REPLACEMENT | Camp Spoopy
 NO_REPLACEMENT | Canal 9 en Français (1080p)
+NO_REPLACEMENT | Canal Alpha Jura
+NO_REPLACEMENT | Canal Alpha Neuchatel
+NO_REPLACEMENT | Carac 4 (1080p)
+NO_REPLACEMENT | Carac 5
 NO_REPLACEMENT | CBC News
 NO_REPLACEMENT | Cesar's Pack Leader TV
 NO_REPLACEMENT | Classic Rock
@@ -319,22 +525,21 @@ NO_REPLACEMENT | Legacy
 NO_REPLACEMENT | Léman Bleu (1080p)
 NO_REPLACEMENT | Les filles d’à côtés TV
 NO_REPLACEMENT | Life Down Under
+NO_REPLACEMENT | Lone Star
 NO_REPLACEMENT | Lucha Plus
 NO_REPLACEMENT | Made In Hollywood
+NO_REPLACEMENT | Mayday: Catastrophe Aérienne
 NO_REPLACEMENT | MOTUS La Chaine
 NO_REPLACEMENT | Newsmax2
 NO_REPLACEMENT | NewsWorld
+NO_REPLACEMENT | NFL Channel
 NO_REPLACEMENT | NHRA TV
 NO_REPLACEMENT | Nolly Africa HD
 NO_REPLACEMENT | Nosey
 NO_REPLACEMENT | Nosey Escándalos
-NO_REPLACEMENT | Nothin' But 90s
-NO_REPLACEMENT | Novelisima
 NO_REPLACEMENT | Operation Repo
 NO_REPLACEMENT | Pac-12 Insider
 NO_REPLACEMENT | PeliMex
-NO_REPLACEMENT | People are Awesome
-NO_REPLACEMENT | PFL MMA
 NO_REPLACEMENT | PickleTV
 NO_REPLACEMENT | Pitufo TV
 NO_REPLACEMENT | PLL Network
@@ -349,6 +554,8 @@ NO_REPLACEMENT | Revry
 NO_REPLACEMENT | Robot Wars by Mech+
 NO_REPLACEMENT | RTS 3 (720p)
 NO_REPLACEMENT | RTS Info (1080p)
+NO_REPLACEMENT | Runtime
+NO_REPLACEMENT | Scream'IN
 NO_REPLACEMENT | Shemaroo Bollywood
 NO_REPLACEMENT | SKWAD
 NO_REPLACEMENT | SLOPES
@@ -364,6 +571,7 @@ NO_REPLACEMENT | Stingray Hot Country
 NO_REPLACEMENT | Stingray Karaoke
 NO_REPLACEMENT | Stingray Soul Storm
 NO_REPLACEMENT | Strongman Champions
+NO_REPLACEMENT | Tennis+
 NO_REPLACEMENT | The Bob Ross Channel
 NO_REPLACEMENT | The Bold and the Beautiful
 NO_REPLACEMENT | The Carol Burnett Show
@@ -384,17 +592,23 @@ NO_REPLACEMENT | TRACE UK
 NO_REPLACEMENT | TV5Monde France Belgique Suisse Monaco (1080p) [Geo-blocked]
 TEST | TV5MONDE Info | http://91.235.255.32:8001/1:0:1:2CA:14B4:13E:820000:0:0:0 | FAIL | 
 NO_REPLACEMENT | TV5MONDE Info
+NO_REPLACEMENT | Un Village Français
 NO_REPLACEMENT | Unbeaten
 NO_REPLACEMENT | USA TODAY
 NO_REPLACEMENT | Wasabi
 NO_REPLACEMENT | Watch it Kid
+NO_REPLACEMENT | Watch it SCREAM
 NO_REPLACEMENT | Waypoint TV
 NO_REPLACEMENT | WeatherSpy
 NO_REPLACEMENT | Wired2Fish
+NO_REPLACEMENT | World Billiards TV
 NO_REPLACEMENT | World Surf League 24/7
 NO_REPLACEMENT | XFC TV
+NO_REPLACEMENT | Y2K
 NO_REPLACEMENT | Ya Que La Vérité La Chaine
 NO_REPLACEMENT | Yahoo Finance
+NO_REPLACEMENT | Yu-Gi-Oh!
+NO_REPLACEMENT | Z Nation
 NO_REPLACEMENT | ZenLIFE by Stingray
 NO_REPLACEMENT | ACTV (504p)
 NO_REPLACEMENT | Bel RTL (1080p)
@@ -406,24 +620,21 @@ NO_REPLACEMENT | Qu4tre (1080p)
 NO_REPLACEMENT | RTL-TVI (1080p) [Not 24/7]
 NO_REPLACEMENT | TeleMB (1080p)
 NO_REPLACEMENT | Telesambre (504p)
+NO_REPLACEMENT | Tipik (720p)
 NO_REPLACEMENT | TVcom (1080p)
 NO_REPLACEMENT | Vedia (1080p)
 NO_REPLACEMENT | ViàMatélé (1080p)
+NO_REPLACEMENT | Pluto TV ANIME GO!
+NO_REPLACEMENT | Pluto TV Aventure
 NO_REPLACEMENT | TV5 Quebec Canada (1080p)
 NO_REPLACEMENT | TVA [Geo-blocked]
 NO_REPLACEMENT | LCN [Geo-blocked]
-TEST | Legislative Assembly of Ontario | https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8 | OK | data
-video,1280,720
-audio
-
-data
-video,1280,720
-audio
-APPLIED | Legislative Assembly of Ontario | https://temp3.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8 -> https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8
 NO_REPLACEMENT | TV5 Unis
 NO_REPLACEMENT | 20 Minutes TV (1080p)
 NO_REPLACEMENT | ILTV (720p)
+NO_REPLACEMENT | Puissance TV
 NO_REPLACEMENT | Rhône TV (1080p) [Geo-blocked]
+NO_REPLACEMENT | T18 (1080p)
 NO_REPLACEMENT | TéléGohelle
 NO_REPLACEMENT | TV78 (720p)
 NO_REPLACEMENT | TVR (Bretagne) (720p)
@@ -449,7 +660,6 @@ NO_REPLACEMENT | DRTV International
 NO_REPLACEMENT | Exploits TV
 NO_REPLACEMENT | Francophonie24 (1080p)
 NO_REPLACEMENT | Impact TV
-NO_REPLACEMENT | Kalac TV (1080p)
 NO_REPLACEMENT | KassouaTV (720p)
 NO_REPLACEMENT | Kemet TV
 NO_REPLACEMENT | Kin24
@@ -471,33 +681,206 @@ NO_REPLACEMENT | Trace Muzika (1080p)
 NO_REPLACEMENT | Trace Teranga (1080p)
 NO_REPLACEMENT | Trace Urban Africa Franco (1080p)
 NO_REPLACEMENT | TVC Bénin (720p)
+NO_REPLACEMENT | Cut
+NO_REPLACEMENT | Daria
+NO_REPLACEMENT | Dawson
+NO_REPLACEMENT | DAZN Ringside
+NO_REPLACEMENT | Degrassi
+NO_REPLACEMENT | Detective Conan France (720p)
+NO_REPLACEMENT | Digimon Adventure
+NO_REPLACEMENT | Doraemon
+NO_REPLACEMENT | Dossiers FBI
 NO_REPLACEMENT | Echappées Belles & Co
+NO_REPLACEMENT | Flashpoint
+NO_REPLACEMENT | Hélène et les garçons
+NO_REPLACEMENT | iCarly TV
+NO_REPLACEMENT | INA 70
 NO_REPLACEMENT | Incroyables Transformations
+NO_REPLACEMENT | Instant Saga
+NO_REPLACEMENT | JAG
+NO_REPLACEMENT | Juste pour Rire GAGS
+NO_REPLACEMENT | La Moderna
+NO_REPLACEMENT | Le miracle de l'amour
+NO_REPLACEMENT | Les Anges
+NO_REPLACEMENT | Les Années fac
 NO_REPLACEMENT | Les Marseillais
+NO_REPLACEMENT | Les Nouveaux Detectives
+NO_REPLACEMENT | Les Routes du Paradis
+NO_REPLACEMENT | Les Schtroumpfs
+NO_REPLACEMENT | Les vacances de l'amour
+NO_REPLACEMENT | Les Z'amours
+NO_REPLACEMENT | Louis La Brocante
+NO_REPLACEMENT | MacGyver
+NO_REPLACEMENT | Mission Impossible
+NO_REPLACEMENT | Most Haunted
+NO_REPLACEMENT | Nina
+NO_REPLACEMENT | Olive & Tom
+NO_REPLACEMENT | One Piece
+NO_REPLACEMENT | Pêche à haut risque
+NO_REPLACEMENT | PJ
+NO_REPLACEMENT | Plus Belle la Vie 2
+NO_REPLACEMENT | Pluto TV 90's Classics
+NO_REPLACEMENT | Pluto TV Anime Retro
+NO_REPLACEMENT | Pluto TV Dating (720p)
+NO_REPLACEMENT | Pluto TV French Collection
+NO_REPLACEMENT | Pluto TV Girls Club
+NO_REPLACEMENT | Pluto TV Inside
+NO_REPLACEMENT | Pluto TV Paranormal
+NO_REPLACEMENT | Pluto TV Retro Toons
+NO_REPLACEMENT | Pluto TV Stand Up
+NO_REPLACEMENT | Pluto TV Teen (720p)
+NO_REPLACEMENT | Pluto TV Téléréalité France
+NO_REPLACEMENT | Qui veut gagner des millions?
+NO_REPLACEMENT | Ridiculousness (720p)
+NO_REPLACEMENT | Si près de chez vous
+NO_REPLACEMENT | Teen Mom (720p)
+NO_REPLACEMENT | The Asylum
+NO_REPLACEMENT | Top Gear
+NO_REPLACEMENT | Tortues Ninja TV (720p)
+NO_REPLACEMENT | Tout le monde déteste Chris
 NO_REPLACEMENT | Turbo (720p)
+NO_REPLACEMENT | une fille" tvg-logo="https://images.pluto.tv/channels/62f3ece7b09fd6000783bfb9/colorLogoPNG.png" group-title="31 - PLUTO TV FR",Un gars une fille
+NO_REPLACEMENT | vendu !" tvg-logo="https://images.pluto.tv/channels/64bab8ba5dc1660008969b5a/colorLogoPNG.png" group-title="31 - PLUTO TV FR",Adjugé vendu !
+TEST | Walker Texas Ranger | https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8 | OK | subtitle,N/A,N/A
+audio
+audio
+video,1024,576
+
+subtitle,N/A,N/A
+audio
+audio
+video,1024,576
+
+subtitle,N/A,N/A
+audio
+audio
+video,1024,576
+
+subtitle,N/A,N/A
+audio
+audio
+video,1216,684
+
+subtitle,N/A,N/A
+aud
+APPLIED | Walker Texas Ranger | https://jmp2.uk/plu-60afa749ac7f3200078adb40.m3u8 -> https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8
+NO_REPLACEMENT | WPT
+NO_REPLACEMENT | Y'a que la vérité qui compte
 NO_REPLACEMENT | Zone Interdite
 NO_REPLACEMENT | 100% Kidz
+NO_REPLACEMENT | 750g
+NO_REPLACEMENT | ADN
+NO_REPLACEMENT | Ardivision
+NO_REPLACEMENT | Au coeur du danger
+NO_REPLACEMENT | Bons Plans et Arnaques
+NO_REPLACEMENT | Brut.
+NO_REPLACEMENT | CJ ENM K-POP
+NO_REPLACEMENT | Cool Summer Channel
+NO_REPLACEMENT | Cozy Vibes
 NO_REPLACEMENT | Dhar Mann TV
+NO_REPLACEMENT | Dragon TV
+NO_REPLACEMENT | Drames - Rakuten TV
 NO_REPLACEMENT | Émotion
+NO_REPLACEMENT | Epicurieux avec Jamy
+NO_REPLACEMENT | Famille - Rakuten TV
 NO_REPLACEMENT | Familles en Scène
+NO_REPLACEMENT | Fireplace Vibes
+NO_REPLACEMENT | iCarly
+NO_REPLACEMENT | Incroyables Fortunes
+NO_REPLACEMENT | Island Vibes
+NO_REPLACEMENT | Jodha Akbar
+NO_REPLACEMENT | Juste Pour Rire
 NO_REPLACEMENT | L'effet papillon
+NO_REPLACEMENT | L'Equipe
+NO_REPLACEMENT | La Vie
 NO_REPLACEMENT | Le meilleur d'Arthur
 NO_REPLACEMENT | Le Meilleur de la TV Réalité
+NO_REPLACEMENT | Les Lapins Crétins
+NO_REPLACEMENT | Les riches pleurent aussi
 NO_REPLACEMENT | Les Télétubbies
 NO_REPLACEMENT | Masha et Michka
 NO_REPLACEMENT | Motus
+NO_REPLACEMENT | Mr Bean Animated
+NO_REPLACEMENT | NEW KPOP
+NO_REPLACEMENT | Ocean Vibes
+NO_REPLACEMENT | Passion Bollywood
+NO_REPLACEMENT | Plus belle la vie
+NO_REPLACEMENT | Pocoyo
+NO_REPLACEMENT | Quantum Makers
+NO_REPLACEMENT | Rainy Day Vibes
 NO_REPLACEMENT | Red Bull TV
+TEST | RMC Life | https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8 | OK | video,1920,1080
+audio
+
+video,1280,720
+audio
+
+video,960,540
+audio
+
+video,640,360
+audio
+
+video,1920,1080
+audio
+video,1280,720
+audio
+video,960,540
+audio
+video,640,360
+audio
+APPLIED | RMC Life | https://jmp2.uk/stvp-FR4000003O1 -> https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8
+NO_REPLACEMENT | RMC MECANIC
+NO_REPLACEMENT | RMC MYSTERE
+TEST | RMC Story | https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8 | OK | video,1920,1080
+audio
+
+video,1280,720
+audio
+
+video,960,540
+audio
+
+video,640,360
+audio
+
+video,1920,1080
+audio
+video,1280,720
+audio
+video,960,540
+audio
+video,640,360
+audio
+APPLIED | RMC Story | https://jmp2.uk/stvp-FRBD41000097I -> https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8
+NO_REPLACEMENT | RMC TALK INFO
+NO_REPLACEMENT | RMC Wow
 NO_REPLACEMENT | Rolling Stones Takeover
 NO_REPLACEMENT | Rookie Blue
+NO_REPLACEMENT | Sci-Fi - Rakuten TV
+NO_REPLACEMENT | Shadowz
+NO_REPLACEMENT | Shark TV
 NO_REPLACEMENT | Show ! Variété
 NO_REPLACEMENT | Skyrock
 NO_REPLACEMENT | SMTOWN
+NO_REPLACEMENT | Spring Vibes
+NO_REPLACEMENT | Storm Vibes
+NO_REPLACEMENT | SuperToons TV
+NO_REPLACEMENT | Tech & Co
+NO_REPLACEMENT | Tele.Novela
+NO_REPLACEMENT | Tennis Channel
 NO_REPLACEMENT | Top Barça
+NO_REPLACEMENT | Tortues Ninja
 NO_REPLACEMENT | Trailers
+NO_REPLACEMENT | TV5 Monde Info
+NO_REPLACEMENT | Vevo Hip-Hop & R&B
+NO_REPLACEMENT | Vevo Pop
+NO_REPLACEMENT | Vevo Rétro
+NO_REPLACEMENT | Zee One
 NO_REPLACEMENT | Antenne A
 NO_REPLACEMENT | Canal 3
-NO_REPLACEMENT | Chandel TV (720p)
 NO_REPLACEMENT | Ev-tele (720p)
+NO_REPLACEMENT | My TV Channel (720p) [Not 24/7]
 NO_REPLACEMENT | Natural TV (720p) [Not 24/7]
 NO_REPLACEMENT | NW Economie (576p)
 NO_REPLACEMENT | NW Magazine (576p)
@@ -519,7 +902,6 @@ NO_REPLACEMENT | Trace Africa (1080p)
 NO_REPLACEMENT | Trends Z (1080p)
 NO_REPLACEMENT | Türkmenistan (406p) [Not 24/7]
 NO_REPLACEMENT | TV Lux (1080p)
-NO_REPLACEMENT | TV2 (1080p)
 NO_REPLACEMENT | TVT (720p) [Not 24/7]
 NO_REPLACEMENT | ARTE Regards – La cocaïne dans le viseur de l’Europe [ARTE]
 NO_REPLACEMENT | ARTE Regards – Sur la piste des personnes disparues [ARTE]
@@ -537,6 +919,7 @@ NO_REPLACEMENT | la menace fantôme – Les coulisses de l'histoire [ARTE]" tvg-
 NO_REPLACEMENT | Sapiens et le pouvoir des histoires [ARTE]
 NO_REPLACEMENT | animaux et jardin" type="movie",ARTE Regards – Des légumes géants dans le potager [ARTE]
 NO_REPLACEMENT | animaux et jardin" type="movie",La mort au bout des crocs – Serpents venimeux d’Afrique [ARTE]
+NO_REPLACEMENT | animaux et jardin" type="movie",La pieuvre géante du Pacifique [ARTE]
 NO_REPLACEMENT | animaux et jardin" type="movie",Le caniche [ARTE]
 NO_REPLACEMENT | animaux et jardin" type="movie",Les métamorphoses des glaces polaires – Un défi pour les écosystèmes [ARTE]
 NO_REPLACEMENT | animaux et jardin" type="movie",Sur les traces des castors de nos rivières [ARTE]
@@ -549,6 +932,7 @@ NO_REPLACEMENT | Idée 3D – Neurosciences : que devient l’inconscient ? [ART
 NO_REPLACEMENT | le mal d’une génération [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/VYhJpbAJrYqZmWDx2drLKW/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Solitude, le mal d’une génération [ARTE]
 NO_REPLACEMENT | Le Vortex – Sommes-nous aveugles à nos propres préjugés ? [ARTE]
 NO_REPLACEMENT | Psycho – Moi et l'obésité [ARTE]
+NO_REPLACEMENT | Que gagne-t-on à ne plus faire ? – Les Idées larges avec Aurélien Berlan [ARTE]
 NO_REPLACEMENT | résilient [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/QjcrcRoF6e8RxV3GFyQbWh/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Psycho – Moi, résilient [ARTE]
 NO_REPLACEMENT | sans attache [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/zHVJnrvejftdbCwQ8xRBEe/940x530" group-title="50 - REPLAY ARTE - Psychologie et sciences" type="movie",Psycho – Moi, sans attache [ARTE]
 NO_REPLACEMENT | Unhappy – Sentir et toucher [ARTE]
@@ -556,14 +940,13 @@ NO_REPLACEMENT | Voyages au pays des maths – L’hypothèse de Riemann [ARTE]
 NO_REPLACEMENT | ARTE Regards – Championnat du monde de la frite à Arras [ARTE]
 NO_REPLACEMENT | les mandalas de sable [ARTE]" tvg-logo="https://api-cdn.arte.tv/img/v2/image/KFjHrgbXCSZSeJtvzioS7n/940x530" group-title="50 - REPLAY ARTE - Voyages et vie pratique" type="movie",360° Reportage – Népal, les mandalas de sable [ARTE]
 NO_REPLACEMENT | Carnaval Indépendant de la Plaine et Noailles 2019 [HorsCiné]
-NO_REPLACEMENT | Kankouran [HorsCiné]
-NO_REPLACEMENT | L'or gris [HorsCiné]
+NO_REPLACEMENT | Démocratie(s) ? [HorsCiné]
+NO_REPLACEMENT | Jamais sans toi mon toit [HorsCiné]
 NO_REPLACEMENT | Le Jour d'après - Une histoire du bidonville de Metz [HorsCiné]
-NO_REPLACEMENT | les domestiques modernes [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/4bb9389d-1cc8-42eb-961c-4e9227a2b0f5.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Nous, les domestiques modernes [HorsCiné]
 NO_REPLACEMENT | Livrer bataille [HorsCiné]
-NO_REPLACEMENT | Pied de biche [HorsCiné]
 NO_REPLACEMENT | Pub partout ! [HorsCiné]
 NO_REPLACEMENT | Un Soir [HorsCiné]
+NO_REPLACEMENT | De rien [HorsCiné]
 NO_REPLACEMENT | Diplomates en action – sur tous les terrains en Ukraine
 NO_REPLACEMENT | J’y crois : la décentralisation au Mali
 NO_REPLACEMENT | La mer : merveilleuse et menacée
@@ -582,4 +965,3 @@ NO_REPLACEMENT | LBFD RTV (1080p)
 NO_REPLACEMENT | Mikuba TV (480p) [Not 24/7]
 NO_REPLACEMENT | NETALKOLE TV (720p) [Not 24/7]
 NO_REPLACEMENT | ONE-TV (720p) [Not 24/7]
-NO_REPLACEMENT | Speedline TV
