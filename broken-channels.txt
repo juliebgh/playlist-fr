@@ -12,7 +12,6 @@ TIMEOUT | 01 - TNT & GENERALISTES | M6 Music (720p)
 TIMEOUT | 01 - TNT & GENERALISTES | TFX (720p)
 FAIL | 01 - TNT & GENERALISTES | TVM 3 (1080p)
 TIMEOUT | 01 - TNT & GENERALISTES | W9 (1080p)
-TIMEOUT | 02 - INFOS | Africanews French (720p)
 403 | 02 - INFOS | CNA (360p) [Not 24/7]
 FAIL | 02 - INFOS | CNEWS PRIME (1080p)
 404 | 02 - INFOS | Filinfo TV (1080p)
@@ -29,9 +28,9 @@ TIMEOUT | 02 - INFOS | LCI HD (1080p)
 403 | 02 - INFOS | like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - INFOS",BFM Tech & Co (1080p)
 403 | 02 - INFOS | like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="02 - INFOS",BFM Toulon Var (1080p)
 403 | 02 - INFOS | NW Info FR (576p)
+FAIL | 02 - INFOS | Press TV French (1080p)
 403 | 02 - INFOS | Trailers From Hell
 403 | 03 - CRIME & ENQUETES | Crime Beat TV
-TIMEOUT | 03 - CRIME & ENQUETES | Crime - Rakuten TV
 403 | 03 - CRIME & ENQUETES | Crime Scene TV
 404 | 03 - CRIME & ENQUETES | Enquêtes Criminelles
 FAIL | 03 - CRIME & ENQUETES | Enquêtes de Choc
@@ -67,7 +66,6 @@ FAIL | 05 - ANIMAUX & NATURE | Cap Terre
 403 | 05 - ANIMAUX & NATURE | Nature Time
 404 | 05 - ANIMAUX & NATURE | Radio TV Basse-Terre (720p)
 403 | 05 - ANIMAUX & NATURE | Trace Urban Caribbean and Indian Ocean (1080p)
-FAIL | 06 - VOYAGE & DECOUVERTE | 2M Monde +1 (1080p)
 404 | 06 - VOYAGE & DECOUVERTE | Le Monde en 24h
 403 | 06 - VOYAGE & DECOUVERTE | TiVi5 Monde [Geo-blocked]
 FAIL | 06 - VOYAGE & DECOUVERTE | TV5Monde Asia (1080p)
@@ -143,9 +141,12 @@ FAIL | 09 - CINEMA | Top Action
 FAIL | 09 - CINEMA | Top Films - Rakuten TV
 FAIL | 09 - CINEMA | Un Si Grand Soleil
 FAIL | 09 - CINEMA | Zylo Ciné Western (1080p)
+TIMEOUT | 09 - CINEMA & SERIES | AB1 (720p)
 TIMEOUT | 09 - CINEMA & SERIES | like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="09 - CINEMA & SERIES",Syfy
 403 | 09 - CINEMA & SERIES | Nollywood TV (720p)
 404 | 09 - CINEMA & SERIES | Novela Channel (720p) [Not 24/7]
+FAIL | 09 - CINEMA & SERIES | Sony One Favoris (1080p)
+TIMEOUT | 09 - CINEMA & SERIES | TV Breizh (1080p)
 FAIL | 09 - CINEMA & SERIES | Zylo Emotion' L (1080p)
 FAIL | 09 - CINEMA & SERIES | Zylo ScreamIN (1080p)
 403 | 10 - SERIES | Asian Drama
@@ -167,7 +168,7 @@ FAIL | 10 - SERIES | Series by Pluto TV
 FAIL | 10 - SERIES | Zylo Fréquence Novelas (1080p)
 403 | 11 - EMISSIONS & DIVERTISSEMENT | Animation+
 FAIL | 11 - EMISSIONS & DIVERTISSEMENT | Beyblade
-FAIL | 11 - EMISSIONS & DIVERTISSEMENT | Bob l'éponge
+FAIL | 11 - EMISSIONS & DIVERTISSEMENT | Bob l’éponge
 TIMEOUT | 11 - EMISSIONS & DIVERTISSEMENT | Boss Brothers TV (1080p)
 FAIL | 11 - EMISSIONS & DIVERTISSEMENT | Caillou
 TIMEOUT | 11 - EMISSIONS & DIVERTISSEMENT | Disney Jr. (1080p)
@@ -181,7 +182,8 @@ FAIL | 11 - EMISSIONS & DIVERTISSEMENT | Pluto TV Reality
 FAIL | 11 - EMISSIONS & DIVERTISSEMENT | Pluto TV Super Kids
 403 | 11 - EMISSIONS & DIVERTISSEMENT | TG Junior
 FAIL | 12 - SPORT | AFTER FOOT TV
-FAIL | 12 - SPORT | Equidia (1080p)
+FAIL | 12 - SPORT | Champion TV
+TIMEOUT | 12 - SPORT | Equidia (1080p)
 403 | 12 - SPORT | Foot+
 403 | 12 - SPORT | FTF Sports
 403 | 12 - SPORT | GFN Football TV
@@ -194,6 +196,7 @@ FAIL | 12 - SPORT | like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC
 403 | 12 - SPORT | The World Poker Tour
 403 | 12 - SPORT | The World Poker Tour
 403 | 12 - SPORT | Women's Sports Network
+FAIL | 12 - SPORT | World Poker Tour
 TIMEOUT | 14 - MUSIQUE | Congo Planet Télévision (1080p) [Not 24/7]
 403 | 14 - MUSIQUE | Couleur 3 (720p)
 TIMEOUT | 14 - MUSIQUE | Fun Vision
@@ -217,7 +220,9 @@ FAIL | 14 - MUSIQUE | NRJ Hits
 403 | 14 - MUSIQUE | Qello Concerts
 FAIL | 14 - MUSIQUE | Radio Contact (1080p)
 TIMEOUT | 14 - MUSIQUE | Radio Télé Amen FM (360p) [Not 24/7]
+403 | 14 - MUSIQUE | Radio Tele Full Gospel
 404 | 14 - MUSIQUE | Radio Télé Kajou (480p) [Not 24/7]
+404 | 14 - MUSIQUE | Radio Tele Planet Compas (720p) [Not 24/7]
 403 | 14 - MUSIQUE | Radio Tele Puissance
 404 | 14 - MUSIQUE | Radio Tele Sentinel
 404 | 14 - MUSIQUE | Radio Télé Wisdom (360p) [Not 24/7]
@@ -230,6 +235,7 @@ FAIL | 14 - MUSIQUE | RFM TV [Not 24/7]
 403 | 16 - LIFESTYLE & BIEN-ETRE | FashionTV
 404 | 16 - LIFESTYLE & BIEN-ETRE | Guide Love TV (720p)
 TIMEOUT | 16 - LIFESTYLE & BIEN-ETRE | Luxe TV (1080p)
+TIMEOUT | 16 - LIFESTYLE & BIEN-ETRE | MyZen TV (1080p)
 FAIL | 17 - SPIRITUALITE | Dynamic Gospel TV (480p) [Not 24/7]
 404 | 17 - SPIRITUALITE | Ecclesia TV
 TIMEOUT | 17 - SPIRITUALITE | Iqraa Africa & Europe (1080p)
@@ -291,7 +297,6 @@ FAIL | 20 - SUISSE FR | H2O & Friends
 403 | 20 - SUISSE FR | Hunter
 403 | 20 - SUISSE FR | Ice Pilots NWT
 403 | 20 - SUISSE FR | Ideas En 5 Minutos
-FAIL | 20 - SUISSE FR | Inazuma Eleven
 FAIL | 20 - SUISSE FR | INTER 24/7
 403 | 20 - SUISSE FR | ITV Deportes
 403 | 20 - SUISSE FR | JAIL
@@ -396,7 +401,7 @@ FAIL | 20 - SUISSE FR | Wasabi
 FAIL | 20 - SUISSE FR | Yu-Gi-Oh!
 FAIL | 20 - SUISSE FR | Z Nation
 403 | 20 - SUISSE FR | ZenLIFE by Stingray
-TIMEOUT | 21 - BELGIQUE FR | ACTV (504p)
+404 | 21 - BELGIQUE FR | ACTV (504p)
 FAIL | 21 - BELGIQUE FR | Bel RTL (1080p)
 TIMEOUT | 21 - BELGIQUE FR | Bouke (504p)
 403 | 21 - BELGIQUE FR | Canal Zoom [Geo-blocked]
@@ -413,12 +418,12 @@ FAIL | 22 - QUEBEC | Pluto TV Aventure
 TIMEOUT | 22 - QUEBEC | TV5 Quebec Canada (1080p)
 403 | 22 - QUEBEC | TVA [Geo-blocked]
 403 | 22 - QUEBEC & CANADA FR | LCN [Geo-blocked]
-404 | 22 - QUEBEC & CANADA FR | TV5 Unis
+TIMEOUT | 22 - QUEBEC & CANADA FR | TV5 Unis
 FAIL | 23 - FRANCE REGIONS | 20 Minutes TV (1080p)
 403 | 23 - FRANCE REGIONS | ILTV (720p)
 TIMEOUT | 23 - FRANCE REGIONS | Puissance TV
 403 | 23 - FRANCE REGIONS | Rhône TV (1080p) [Geo-blocked]
-FAIL | 23 - FRANCE REGIONS | T18 (1080p)
+TIMEOUT | 23 - FRANCE REGIONS | T18 (1080p)
 404 | 23 - FRANCE REGIONS | TéléGohelle
 TIMEOUT | 23 - FRANCE REGIONS | TV78 (720p)
 TIMEOUT | 23 - FRANCE REGIONS | TVR (Bretagne) (720p)
@@ -465,6 +470,9 @@ FAIL | 25 - AFRIQUE FRANCOPHONE | Tele Sahel (1080p)
 403 | 25 - AFRIQUE FRANCOPHONE | Trace Urban Africa Franco (1080p)
 403 | 25 - AFRIQUE FRANCOPHONE | TVC Bénin (720p)
 404 | 31 - PLUTO TV FR | Blue Bloods
+FAIL | 31 - PLUTO TV FR | Cheers
+FAIL | 31 - PLUTO TV FR | Cut
+FAIL | 31 - PLUTO TV FR | Daria
 FAIL | 31 - PLUTO TV FR | Dawson
 FAIL | 31 - PLUTO TV FR | DAZN Ringside
 FAIL | 31 - PLUTO TV FR | Degrassi
@@ -606,14 +614,11 @@ FAIL | 32 - SAMSUNG TV PLUS FR | Vevo Rétro
 FAIL | 32 - SAMSUNG TV PLUS FR | Zee One
 TIMEOUT | 40 - AUTRES FRANCOPHONES | Antenne A
 403 | 40 - AUTRES FRANCOPHONES | Canal 3
-404 | 40 - AUTRES FRANCOPHONES | Chandel TV (720p)
 404 | 40 - AUTRES FRANCOPHONES | Ev-tele (720p)
-404 | 40 - AUTRES FRANCOPHONES | My TV Channel (720p) [Not 24/7]
 TIMEOUT | 40 - AUTRES FRANCOPHONES | Natural TV (720p) [Not 24/7]
 403 | 40 - AUTRES FRANCOPHONES | NW Economie (576p)
 403 | 40 - AUTRES FRANCOPHONES | NW Magazine (576p)
 404 | 40 - AUTRES FRANCOPHONES | One Nation TV (720p) [Not 24/7]
-404 | 40 - AUTRES FRANCOPHONES | PLEX TV
 TIMEOUT | 40 - AUTRES FRANCOPHONES | PSTV HD (480p) [Not 24/7]
 FAIL | 40 - AUTRES FRANCOPHONES | REFLET TV (1080p)
 FAIL | 40 - AUTRES FRANCOPHONES | RL PRO TV
@@ -673,17 +678,12 @@ TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | c’est pas ce que tu crois [HorsCiné]
 TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Carnaval Indépendant de la Plaine et Noailles 2019 [HorsCiné]
 TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Démocratie(s) ? [HorsCiné]
 TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Jamais sans toi mon toit [HorsCiné]
-TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Kankouran [HorsCiné]
+TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | La clandestine [HorsCiné]
 TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Le Jour d'après - Une histoire du bidonville de Metz [HorsCiné]
-TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | le réveil du monstre ! [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/b416b45f-08cd-4835-bc0a-f84c072e1130.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Carnaval à Crest, le réveil du monstre ! [HorsCiné]
-TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | les domestiques modernes [HorsCiné]" tvg-logo="https://videos.domainepublic.net/lazy-static/thumbnails/4bb9389d-1cc8-42eb-961c-4e9227a2b0f5.jpg" group-title="51 - DOCUMENTAIRES LIBRES FR" type="movie",Nous, les domestiques modernes [HorsCiné]
 TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Livrer bataille [HorsCiné]
-TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Pas sans elles [HorsCiné]
+TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | On a les épinards mais il nous manque le beurre [HorsCiné]
 TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Pied de biche [HorsCiné]
-TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Pub partout ! [HorsCiné]
 TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Un Soir [HorsCiné]
-TIMEOUT | 51 - DOCUMENTAIRES LIBRES FR | Varsovie [HorsCiné]
-TIMEOUT | 52 - FILMS LIBRES FR | De rien [HorsCiné]
 FAIL | 53 - DOCUMENTAIRES ET REPORTAGES LIBRES | Diplomates en action – sur tous les terrains en Ukraine
 FAIL | 53 - DOCUMENTAIRES ET REPORTAGES LIBRES | J’y crois : la décentralisation au Mali
 FAIL | 53 - DOCUMENTAIRES ET REPORTAGES LIBRES | La mer : merveilleuse et menacée
@@ -697,7 +697,6 @@ FAIL | 99 - A VERIFIER LANGUE | ATV (400p) [Not 24/7]
 404 | 99 - A VERIFIER LANGUE | Dega TV (720p) [Not 24/7]
 403 | 99 - A VERIFIER LANGUE | GTV (540p)
 FAIL | 99 - A VERIFIER LANGUE | HC2 TV
-TIMEOUT | 99 - A VERIFIER LANGUE | Laura Dave Media TV (720p)
 404 | 99 - A VERIFIER LANGUE | LBFD RTV (1080p)
 TIMEOUT | 99 - A VERIFIER LANGUE | Mikuba TV (480p) [Not 24/7]
 FAIL | 99 - A VERIFIER LANGUE | NETALKOLE TV (720p) [Not 24/7]
